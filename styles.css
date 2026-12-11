@@ -701,7 +701,7 @@ main,
   display: flex;
   flex-direction: column;
   gap: 10px;
-  margin-bottom: 0.6rem;
+  margin: 0 -0.7rem 0.6rem;
 }
 
 .dif-svg {

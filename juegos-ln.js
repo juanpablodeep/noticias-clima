@@ -516,81 +516,37 @@
 
   /* ---------- DIFERENCIAS ---------- */
 
-  // Objetos de la escena: posición, tamaño y dos emojis posibles.
-  const DIF_OBJETOS = [
-    { x: 262, y: 42, t: 40, o: ["☀️", "🌤️"] },
-    { x: 62, y: 40, t: 36, o: ["☁️", "⛅"] },
-    { x: 170, y: 62, t: 30, o: ["☁️", "🌥️"] },
-    { x: 132, y: 104, t: 26, o: ["🐦", "🕊️"], asim: true },
-    { x: 28, y: 104, t: 30, o: ["🎈", "🎁"] },
-    { x: 232, y: 100, t: 26, o: ["🦋", "🐝"], asim: true },
-    { x: 82, y: 150, t: 56, o: ["🏠", "🏡"] },
-    { x: 204, y: 146, t: 50, o: ["🌳", "🌲"] },
-    { x: 288, y: 150, t: 46, o: ["🌲", "🌴"] },
-    { x: 34, y: 206, t: 32, o: ["🌸", "🌼"] },
-    { x: 132, y: 214, t: 30, o: ["🌷", "🌹"] },
-    { x: 196, y: 208, t: 38, o: ["🐶", "🐱"], asim: true },
-    { x: 276, y: 208, t: 38, o: ["🚗", "🚕"], asim: true },
-    { x: 90, y: 224, t: 24, o: ["⚽", "🏀"] },
-  ];
-  const DIF_CANTIDAD = 6;
+  // Las escenas se dibujan en diferencias.js.
+  const DIF_CANTIDAD = 7;
 
   function renderDiferencias(cont, fecha, semilla) {
-    const rng = crearRng(semilla * 7919 + 13);
-    const cielo = elegir(rng, ["#bfe3ff", "#ffe6c2", "#e0d9ff"]);
-    const base = DIF_OBJETOS.map(() => (rng() < 0.5 ? 0 : 1));
-    const tipos = ["cambiar", "quitar", "achicar", "mover", "espejo"];
-    let quitar = 0;
-    const difs = barajar(rng, DIF_OBJETOS.map((_, i) => i))
-      .slice(0, DIF_CANTIDAD)
-      .map((i) => {
-        let t;
-        do t = elegir(rng, tipos);
-        while ((t === "espejo" && !DIF_OBJETOS[i].asim) || (t === "quitar" && quitar >= 2));
-        if (t === "quitar") quitar++;
-        return { i, t };
-      });
-
-    const clave = `${fecha}-diferencias`;
+    const escena = crearEscenaDiferencias(semilla, DIF_CANTIDAD);
+    const total = escena.difs.length;
+    const clave = `${fecha}-escena`;
     const guardado = leer(clave);
-    let encontradas = guardado && Array.isArray(guardado.e) ? guardado.e.filter((k) => Number.isInteger(k) && k >= 0 && k < DIF_CANTIDAD) : [];
+    const encontradas = guardado && Array.isArray(guardado.e) ? guardado.e.filter((k) => Number.isInteger(k) && k >= 0 && k < total) : [];
     let reveladas = !!(guardado && guardado.r);
     let mensaje = "";
 
-    function svgPanel(version) {
-      let h = `<svg viewBox="0 0 320 240" class="dif-svg" data-panel="${version}" role="img" aria-label="Imagen ${version}"><rect width="320" height="150" fill="${cielo}"/><rect y="150" width="320" height="90" fill="#9fd89f"/>`;
-      DIF_OBJETOS.forEach((s, i) => {
-        let emoji = s.o[base[i]];
-        let { x, y, t } = s;
-        let transform = "";
-        const d = version === "B" ? difs.find((q) => q.i === i) : null;
-        if (d) {
-          if (d.t === "quitar") return;
-          if (d.t === "cambiar") emoji = s.o[1 - base[i]];
-          else if (d.t === "achicar") t = Math.round(t * 0.62);
-          else if (d.t === "mover") {
-            x += x > 160 ? -16 : 16;
-            y -= 12;
-          } else if (d.t === "espejo") transform = ` transform="translate(${2 * x} 0) scale(-1 1)"`;
-        }
-        h += `<text x="${x}" y="${y}" font-size="${t}" text-anchor="middle" dy=".35em"${transform}>${emoji}</text>`;
-      });
-      encontradas.forEach((k) => {
-        const s = DIF_OBJETOS[difs[k].i];
-        h += `<circle cx="${s.x}" cy="${s.y}" r="${Math.max(24, Math.round(s.t * 0.75))}" fill="none" stroke="#e11d48" stroke-width="3.5"/>`;
-      });
-      return h + "</svg>";
+    function svgPanel(contenido, version) {
+      const marcas = encontradas
+        .map((k) => {
+          const d = escena.difs[k];
+          return `<circle cx="${d.x}" cy="${d.y}" r="${d.r}" fill="none" stroke="#ffffff" stroke-width="6"/><circle cx="${d.x}" cy="${d.y}" r="${d.r}" fill="none" stroke="#e11d48" stroke-width="3.5"/>`;
+        })
+        .join("");
+      return `<svg viewBox="0 0 ${escena.ancho} ${escena.alto}" class="dif-svg" role="img" aria-label="Imagen ${version}">${contenido}${marcas}</svg>`;
     }
 
     function dibujar() {
-      const termino = encontradas.length === DIF_CANTIDAD;
+      const termino = encontradas.length === total;
       const final = termino
         ? `<p class="juego-resultado">${reveladas ? "Estas eran las diferencias. Mañana hay otra imagen." : "¡Las encontraste todas! 🎉"}</p>`
         : "";
       cont.innerHTML = `
-        <p class="juego-progreso">Hay ${DIF_CANTIDAD} diferencias entre las dos imágenes. Tocá en cualquiera de las dos donde veas una.</p>
-        <p class="dif-contador">Encontradas: <b>${encontradas.length}</b> de ${DIF_CANTIDAD}</p>
-        <div class="dif-imagenes">${svgPanel("A")}${svgPanel("B")}</div>
+        <p class="juego-progreso">Hay ${total} diferencias entre las dos imágenes. Tocá en cualquiera de las dos donde veas una.</p>
+        <p class="dif-contador">Encontradas: <b>${encontradas.length}</b> de ${total}</p>
+        <div class="dif-imagenes">${svgPanel(escena.a, "A")}${svgPanel(escena.b, "B")}</div>
         <p class="juego-aviso" aria-live="polite">${mensaje}</p>
         ${final}
         ${termino ? "" : '<button type="button" class="juego-boton juego-boton-secundario" data-accion="mostrar">Mostrarme las que faltan</button>'}
@@ -598,9 +554,8 @@
     }
 
     cont.onclick = (e) => {
-      const boton = e.target.closest("[data-accion]");
-      if (boton) {
-        difs.forEach((_, k) => {
+      if (e.target.closest("[data-accion]")) {
+        escena.difs.forEach((_, k) => {
           if (!encontradas.includes(k)) encontradas.push(k);
         });
         reveladas = true;
@@ -610,15 +565,11 @@
         return;
       }
       const svg = e.target.closest(".dif-svg");
-      if (!svg || encontradas.length === DIF_CANTIDAD) return;
+      if (!svg || encontradas.length === total) return;
       const rect = svg.getBoundingClientRect();
-      const vx = ((e.clientX - rect.left) / rect.width) * 320;
-      const vy = ((e.clientY - rect.top) / rect.height) * 240;
-      const k = difs.findIndex((d, idx) => {
-        if (encontradas.includes(idx)) return false;
-        const s = DIF_OBJETOS[d.i];
-        return Math.hypot(vx - s.x, vy - s.y) <= Math.max(26, s.t * 0.8);
-      });
+      const vx = ((e.clientX - rect.left) / rect.width) * escena.ancho;
+      const vy = ((e.clientY - rect.top) / rect.height) * escena.alto;
+      const k = escena.difs.findIndex((d, i) => !encontradas.includes(i) && Math.hypot(vx - d.x, vy - d.y) <= d.r + 4);
       if (k >= 0) {
         encontradas.push(k);
         mensaje = "¡Muy bien, esa era una diferencia!";
