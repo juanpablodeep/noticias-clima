@@ -14,6 +14,8 @@ más durante el día, y es 100% gratis.
 - `bancos-trivia.js` y `bancos-palabras.js`: los datos con los que se arman las preguntas
   de trivia, las sopas de letras, los crucigramas y Palabra oculta. Para sumar contenido
   se agregan filas ahí (el formato está explicado arriba de cada tabla).
+- `duelo.js`: la competencia entre Mamá y Papá. Al terminar un juego aparece un botón
+  para avisarle al otro por WhatsApp con el resultado y el tiempo.
 - `diferencias.js`: dibuja las escenas de historieta de "Diferencias" (7 diferencias,
   distintas cada vez).
 - `juegos-ln.js`: la sección "Juegos La Nación" (Diferencias, Crucigrama y Palabra

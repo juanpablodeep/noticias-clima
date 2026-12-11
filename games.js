@@ -764,6 +764,7 @@ function renderTrivia(contenedor, ciclo) {
   }
 
   function dibujarResultado() {
+    Duelo.terminado("hoy", "Trivia", `acerté ${aciertos} de ${preguntas.length}`);
     contenedor.innerHTML = `
       <p class="juego-resultado">¡Listo! Acertaste ${aciertos} de ${preguntas.length} preguntas.</p>
       <button class="juego-boton" id="jugar-de-nuevo">Jugar de nuevo</button>
@@ -824,6 +825,7 @@ function renderSopa(contenedor, semilla, ciclo) {
       });
 
       if (encontradas.size === palabras.length) {
+        Duelo.terminado("hoy", "Sopa de letras", `encontré las ${palabras.length} palabras`);
         const felicitacion = document.createElement("p");
         felicitacion.className = "juego-resultado";
         felicitacion.textContent = "¡Encontraste todas las palabras! 🎉";
@@ -879,8 +881,8 @@ function renderSopa(contenedor, semilla, ciclo) {
 /* ---------- memoria ---------- */
 
 function renderMemoria(contenedor, semilla) {
-  function nuevoJuego() {
-    const rng = crearRng(Date.now() % 100000 || semilla);
+  function nuevoJuego(semillaCartas) {
+    const rng = crearRng(semillaCartas);
     const elegidos = barajar(rng, MEMORIA_POOL).slice(0, 12);
     const cartas = barajar(rng, [...elegidos, ...elegidos]).map((emoji, i) => ({
       id: i,
@@ -914,6 +916,7 @@ function renderMemoria(contenedor, semilla) {
       });
 
       if (cartas.every((c) => c.encontrada)) {
+        Duelo.terminado("hoy", "Memoria", `encontré todos los pares en ${intentos} intentos`);
         const felicitacion = document.createElement("p");
         felicitacion.className = "juego-resultado";
         felicitacion.textContent = `¡Ganaste! Encontraste todos los pares en ${intentos} intentos. 🎉`;
@@ -921,7 +924,7 @@ function renderMemoria(contenedor, semilla) {
         const botonNuevo = document.createElement("button");
         botonNuevo.className = "juego-boton";
         botonNuevo.textContent = "Jugar de nuevo";
-        botonNuevo.addEventListener("click", nuevoJuego);
+        botonNuevo.addEventListener("click", () => nuevoJuego(Date.now() % 100000));
         contenedor.appendChild(botonNuevo);
       }
     }
@@ -959,7 +962,7 @@ function renderMemoria(contenedor, semilla) {
     dibujar();
   }
 
-  nuevoJuego();
+  nuevoJuego(semilla * 131 + 5);
 }
 
 /* ---------- sudoku ---------- */
@@ -1001,6 +1004,10 @@ function renderSudoku(contenedor, { puzzle, solucion }) {
       </div>
       <p class="juego-resultado" id="sudoku-mensaje"></p>
     `;
+
+    if (valores.every((v, i) => v === Number(solucion[i]))) {
+      Duelo.terminado("hoy", "Sudoku", mostrandoSolucion ? "no salió, miré la solución" : "lo resolví");
+    }
 
     contenedor.querySelectorAll(".sudoku-celda:not(.fija)").forEach((celda) => {
       celda.addEventListener("click", () => {

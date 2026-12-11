@@ -140,6 +140,7 @@
       let final = "";
       if (gano()) final = `<p class="juego-resultado">¡Excelente! Era ${resp}. Lo lograste en ${intentos.length} ${intentos.length === 1 ? "intento" : "intentos"}. 🎉</p>`;
       else if (termino()) final = `<p class="juego-resultado">Se terminaron los intentos. La palabra era ${resp}. Mañana hay otra.</p>`;
+      if (termino()) Duelo.terminado("ln", "Palabra oculta", gano() ? `la adiviné en ${intentos.length} de ${INTENTOS_MAX} intentos` : "no la adiviné");
 
       cont.innerHTML = `
         <p class="juego-progreso">Adiviná la palabra de ${LARGO} letras en ${INTENTOS_MAX} intentos. Verde: letra bien puesta. Amarillo: está, pero en otro lugar. Gris: no está.</p>
@@ -426,6 +427,7 @@
           .join("");
 
       const completo = llenas() === totalCeldas && correctas() === totalCeldas;
+      if (completo) Duelo.terminado("ln", "Crucigrama", valores._s ? "no salió, miré la solución" : "lo completé");
 
       cont.innerHTML = `
         <p class="cru-barra"><b>${w.n} ${w.d === "H" ? "Horizontal" : "Vertical"}:</b> ${w.pista} <small>(${w.resp.length} letras)</small></p>
@@ -540,6 +542,7 @@
 
     function dibujar() {
       const termino = encontradas.length === total;
+      if (termino) Duelo.terminado("ln", "Diferencias", reveladas ? "pedí ayuda para terminar" : `encontré las ${total}`);
       const final = termino
         ? `<p class="juego-resultado">${reveladas ? "Estas eran las diferencias. Mañana hay otra imagen." : "¡Las encontraste todas! 🎉"}</p>`
         : "";
@@ -555,6 +558,7 @@
 
     cont.onclick = (e) => {
       if (e.target.closest("[data-accion]")) {
+        Duelo.terminado("ln", "Diferencias", `encontré ${encontradas.length} de ${total}`);
         escena.difs.forEach((_, k) => {
           if (!encontradas.includes(k)) encontradas.push(k);
         });

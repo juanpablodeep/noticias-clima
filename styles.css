@@ -714,6 +714,50 @@ main,
   touch-action: manipulation;
 }
 
+/* --- Competencia entre Mamá y Papá --- */
+
+.duelo {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 2px solid var(--borde);
+  border-radius: 16px;
+  background: var(--chip-fondo);
+  text-align: center;
+}
+
+.duelo-titulo {
+  margin: 0 0 0.4rem;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.duelo-resultado {
+  margin: 0 0 0.8rem;
+  font-size: 1.1rem;
+}
+
+.duelo-boton {
+  display: block;
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  background: #17703f;
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.duelo-cambiar {
+  margin-top: 0.7rem;
+  border: none;
+  background: none;
+  color: var(--texto-suave);
+  font-family: inherit;
+  font-size: 0.95rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
 /* --- Regulador de tamaño de texto --- */
 
 body {
