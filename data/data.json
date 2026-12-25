@@ -1,43 +1,35 @@
 {
-  "generatedAt": "2026-12-24T22:47:56.586Z",
+  "generatedAt": "2026-12-25T03:02:39.857Z",
   "weather": {
-    "obtenidoEn": "2026-12-24T22:47:54.683Z",
+    "obtenidoEn": "2026-12-25T03:02:38.307Z",
     "current": {
-      "temp": 26,
+      "temp": 25,
       "precipitation": 0,
-      "label": "Parcialmente nublado",
-      "emoji": "⛅"
+      "label": "Despejado",
+      "emoji": "☀️"
     },
     "today": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "max": 29,
       "min": 22,
-      "precipProb": 94,
-      "label": "Tormenta",
+      "precipProb": 97,
+      "label": "Tormenta con granizo",
       "emoji": "⛈️"
     },
     "nextDays": [
       {
-        "date": "2026-12-25",
-        "max": 28,
-        "min": 21,
-        "precipProb": 98,
-        "label": "Tormenta con granizo",
-        "emoji": "⛈️"
-      },
-      {
         "date": "2026-12-26",
-        "max": 29,
-        "min": 19,
-        "precipProb": 43,
-        "label": "Llovizna fuerte",
-        "emoji": "🌦️"
+        "max": 28,
+        "min": 20,
+        "precipProb": 82,
+        "label": "Nublado",
+        "emoji": "☁️"
       },
       {
         "date": "2026-12-27",
-        "max": 27,
-        "min": 18,
-        "precipProb": 2,
+        "max": 26,
+        "min": 17,
+        "precipProb": 4,
         "label": "Nublado",
         "emoji": "☁️"
       },
@@ -46,16 +38,24 @@
         "max": 28,
         "min": 19,
         "precipProb": 0,
-        "label": "Mayormente despejado",
-        "emoji": "🌤️"
+        "label": "Despejado",
+        "emoji": "☀️"
       },
       {
         "date": "2026-12-29",
         "max": 31,
-        "min": 23,
+        "min": 22,
         "precipProb": 4,
         "label": "Mayormente despejado",
         "emoji": "🌤️"
+      },
+      {
+        "date": "2026-12-30",
+        "max": 30,
+        "min": 15,
+        "precipProb": 32,
+        "label": "Llovizna leve",
+        "emoji": "🌦️"
       }
     ]
   },
@@ -65,11 +65,46 @@
       "label": "Política",
       "items": [
         {
-          "title": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente",
+          "title": "La PFA detuvo a un policía bonaerense que vendía armas ilegalmente e integraba una banda que robaba vehículos",
           "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
           "summary": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
-          "pubDate": "2026-12-24T22:15:00.000Z",
+          "pubDate": "2026-12-25T02:53:32.000Z",
           "source": "La Nación"
+        },
+        {
+          "title": "El impacto en las redes sociales: la entrevista con Pedro Rosemblat generó el pico más alto de menciones a Javier Milei en 2026",
+          "link": "https://www.lanacion.com.ar/politica/el-impacto-en-las-redes-sociales-la-entrevista-con-pedro-rosemblat-genero-el-pico-mas-alto-de-nid24122026/",
+          "summary": "Si bien el balance de la jornada fue positivo para el Presidente, los comentarios negativos se impusieron durante el reportaje; de…",
+          "pubDate": "2026-12-25T00:49:34.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Milei pasa la Nochebuena y celebrará Navidad en Olivos, sin actos ni agenda oficial",
+          "link": "https://www.infobae.com/politica/2026/12/24/milei-pasara-la-nochebuena-y-la-navidad-en-olivos-sin-actos-ni-agenda-oficial/",
+          "summary": "El Presidente se quedará en su Residencia con un grupo reducido. Los funcionarios tienen vía libre para tomarse un descanso en las fiestas…",
+          "pubDate": "2026-12-25T00:44:44.000Z",
+          "source": "Infobae"
+        },
+        {
+          "title": "Con una frase de León XIV, la Iglesia le envió un mensaje de Navidad a Milei: “Diálogo y encuentro”",
+          "link": "https://www.perfil.com/politica/con-una-frase-de-leon-xiv-la-iglesia-le-envio-un-mensaje-de-navidad-a-milei-dialogo-y-encuentro-aVWBL4k4k8Pa",
+          "summary": "El mensaje llegó después de los cruces entre el Gobierno y la UCA por el informe de pobreza. Leer más",
+          "pubDate": "2026-12-25T00:22:06.000Z",
+          "source": "Perfil"
+        },
+        {
+          "title": "Milei, Bullrich, Villarruel, Macri y Kicillof saludaron a los argentinos por Navidad y dejaron guiños para 2027",
+          "link": "https://www.perfil.com/politica/milei-villarruel-macri-y-kicillof-saludaron-a-los-argentinos-por-navidad-y-dejaron-guinos-para-2027-a3cFM6V511X5",
+          "summary": "En la previa de Nochebuena, dirigentes de distintos espacios compartieron sus deseos para las fiestas. Leer más",
+          "pubDate": "2026-12-24T23:47:04.000Z",
+          "source": "Perfil"
+        },
+        {
+          "title": "Tras las nuevas declaraciones de Milei sobre $LIBRA, Esteban Paulón ampliará el pedido de juicio político",
+          "link": "https://www.perfil.com/politica/esteban-paulon-ampliara-el-pedido-de-juicio-politico-contra-milei-con-sus-nuevas-declaraciones-sobre-libra-aWhsf8Y4wEV5",
+          "summary": "El planteo apunta a investigar el vínculo del Presidente con los impulsores de la criptomoneda y su participación en la difusión del…",
+          "pubDate": "2026-12-24T23:00:27.000Z",
+          "source": "Perfil"
         },
         {
           "title": "Fortalecer el diálogo y los consensos: el mensaje de la Iglesia a Javier Milei en la previa de la Navidad",
@@ -98,41 +133,6 @@
           "summary": "La Cancillería del país vecino envió una nueva nota por el ingreso de gendarmes argentinos a una zona de límites pendientes. Mientras, el…",
           "pubDate": "2026-12-24T21:23:17.000Z",
           "source": "Página/12"
-        },
-        {
-          "title": "El mensaje del primer ministro del Reino Unido a los habitantes de las Islas Malvinas por Navidad: “Seguirán siendo británicas mientras ustedes lo deseen”",
-          "link": "https://www.infobae.com/politica/2026/12/24/el-mensaje-del-primer-ministro-del-reino-unido-a-los-habitantes-de-las-islas-malvinas-por-navidad-seguiran-siendo-britanicas-mientras-ustedes-lo-deseen/",
-          "summary": "Por primera vez desde que asumió el cargo, el premier se dirigió a los malvinenses y a las tropas estacionadas en el archipiélago,…",
-          "pubDate": "2026-12-24T20:27:33.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "En el Gobierno destacan la calma social de diciembre y la atribuyen a la estabilidad económica",
-          "link": "https://www.infobae.com/politica/2026/12/24/en-el-gobierno-destacan-la-calma-social-de-diciembre-y-la-atribuyen-a-la-estabilidad-economica/",
-          "summary": "En el Ministerio de Capital Humano creen que la sociedad le da un “valor agregado” a la paz social. Los cortes de calle cayeron con fuerza…",
-          "pubDate": "2026-12-24T20:27:13.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "De “merecemos algo mejor” a “en 2027 vamos con todo”: los deseos de los políticos para Navidad",
-          "link": "https://tn.com.ar/politica/2026/12/24/del-en-2027-vamos-con-todo-al-merecemos-algo-mejor-los-saludos-del-arco-politico-en-la-vispera-de-navidad/",
-          "summary": "Dirigentes de diversos espacios enviaron mensajes a través de sus redes sociales.",
-          "pubDate": "2026-12-24T20:25:38.000Z",
-          "source": "TN"
-        },
-        {
-          "title": "Germán Giuliani, el argentino preso en Venezuela, pasará la Navidad en huelga de hambre e incomunicado",
-          "link": "https://www.infobae.com/politica/2026/12/24/german-giuliani-el-argentino-preso-en-venezuela-pasara-la-navidad-en-huelga-de-hambre-e-incomunicado/",
-          "summary": "El abogado se sumó a una medida de protesta en la cárcel de Yare II. Según información a la que accedió Infobae, las autoridades…",
-          "pubDate": "2026-12-24T20:25:36.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Los gobernadores de Salta y Jujuy denunciaron ante Nación los apagones masivos que afectaron al NOA",
-          "link": "https://www.infobae.com/politica/2026/12/24/haganse-cargo-un-gobernador-protesto-contra-una-empresa-tras-un-apagon-masivo-en-el-norte/",
-          "summary": "El salteño Gustavo Sáenz criticó con dureza a Transener por advertir que el incidente se produjo por el uso de aires acondicionados. El…",
-          "pubDate": "2026-12-24T20:14:05.000Z",
-          "source": "Infobae"
         }
       ]
     },
@@ -140,6 +140,20 @@
       "key": "economia",
       "label": "Economía",
       "items": [
+        {
+          "title": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este jueves 24 de diciembre",
+          "link": "https://tn.com.ar/economia/2026/12/24/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-jueves-24-de-diciembre/",
+          "summary": "La cotización del dólar minuto a minuto en los bancos, donde desde abril de 2025 se pueden comprar divisas sin límites. También los precios…",
+          "pubDate": "2026-12-25T02:28:35.000Z",
+          "source": "TN"
+        },
+        {
+          "title": "Plazo fijo: cuánto rinde invertir $7.000.000 a 30 días y cuáles son las tasas de interés de los bancos",
+          "link": "https://tn.com.ar/economia/2026/12/24/plazo-fijo-cuanto-rinde-invertir-7000000-a-30-dias-y-cuales-son-las-tasas-de-interes-de-los-bancos/",
+          "summary": "Conocé cuál es el rendimiento que se obtiene al depositar esta suma por un mes, qué intereses paga cada entidad bancaria y cómo hacer la…",
+          "pubDate": "2026-12-24T22:51:21.000Z",
+          "source": "TN"
+        },
         {
           "title": "El Gobierno pagó USD 332 millones al FMI en Navidad y enfrenta vencimientos por más de USD 28.000 millones en 2027",
           "link": "https://www.perfil.com/economia/el-gobierno-pago-usd-332-millones-al-fmi-en-navidad-y-enfrenta-vencimientos-por-mas-de-usd-28.000-millones-en-2027-aOa0i0I6FMaL",
@@ -155,11 +169,18 @@
           "source": "Perfil"
         },
         {
-          "title": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este jueves 24 de diciembre",
-          "link": "https://tn.com.ar/economia/2026/12/24/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-jueves-24-de-diciembre/",
-          "summary": "La cotización del dólar minuto a minuto en los bancos, donde desde abril de 2025 se pueden comprar divisas sin límites. También los precios…",
-          "pubDate": "2026-12-24T22:14:34.000Z",
-          "source": "TN"
+          "title": "Cerró una empresa textil que abastecía a reconocidas marcas y despidió a todos sus empleados",
+          "link": "https://www.clarin.com/economia/cerro-empresa-textil-abastecia-reconocidas-marcas-despidio-empleados_0_qtmvhJPAX6.html",
+          "summary": "La mayoría de los operarios que se quedaron sin trabajo cuentan con más de 20 años de antigüedad en la fábrica. Desde la Asociación Obrera…",
+          "pubDate": "2026-12-24T21:28:09.000Z",
+          "source": "Clarín"
+        },
+        {
+          "title": "Los depósitos privados en dólares superaron los US$ 45.000 millones, el pico más alto desde la convertibilidad",
+          "link": "https://www.clarin.com/economia/depositos-privados-dolares-superaron-us-45000-millones-pico-alto-convertibilidad_0_kmvM2IcPKh.html",
+          "summary": "Así surge del último informe divulgado por el Banco Central que se dio a conocer hoy. Solo en el último mes se sumaron US$ 2.236 millones.",
+          "pubDate": "2026-12-24T21:14:09.000Z",
+          "source": "Clarín"
         },
         {
           "title": "Con el atraso del dólar, el carry trade de Javier Milei sumó su tercer año de ganancias",
@@ -188,27 +209,6 @@
           "summary": "Fue al cabo de una rueda reducida por Nochebuena; las tenencias de la entidad alcanzaron los US$52.978 millones; el Merval subió y acumuló…",
           "pubDate": "2026-12-24T20:26:40.000Z",
           "source": "La Nación"
-        },
-        {
-          "title": "El consumo sigue marcha atrás",
-          "link": "https://www.pagina12.com.ar/2026/12/24/el-consumo-sigue-marcha-atras/",
-          "summary": "Marco la cuarta variación negativa consecutiva.",
-          "pubDate": "2026-12-24T20:13:14.000Z",
-          "source": "Página/12"
-        },
-        {
-          "title": "Las tasas en pesos le volvieron a ganar al dólar por tercer año consecutivo",
-          "link": "https://www.lanacion.com.ar/economia/las-tasas-en-pesos-le-volvieron-a-ganar-al-dolar-por-tercer-ano-consecutivo-nid24122026/",
-          "summary": "La estrategia permitió obtener un retorno de 11,7% en moneda dura durante 2026; acumula una ganancia de 96% desde el inicio del gobierno de…",
-          "pubDate": "2026-12-24T20:00:28.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "Dólar oficial y dólar tarjeta: banco por banco, a cuánto cotizaron este jueves 24 de diciembre",
-          "link": "https://tn.com.ar/economia/2026/12/24/dolar-oficial-y-dolar-tarjeta-banco-por-banco-a-cuanto-cotizan-este-jueves-24-de-diciembre/",
-          "summary": "El dólar oficial se consiguió sin restricciones en los bancos. Pero todavía tiene un recargo de 30% para gastos en bienes y servicios con…",
-          "pubDate": "2026-12-24T19:55:29.000Z",
-          "source": "TN"
         }
       ]
     },
@@ -217,74 +217,74 @@
       "label": "Mundo",
       "items": [
         {
-          "title": "El papa León XIV celebra la misa de Nochebuena en el Vaticano: “Que la paz de la Navidad crezca y se extienda por todo el mundo”",
-          "link": "https://tn.com.ar/internacional/2026/12/24/el-papa-leon-xiv-celebra-la-misa-de-nochebuena-en-el-vaticano/",
-          "summary": "Unos 6000 feligreses y religiosos colmaron la Basílica de San Pedro. Antes de la ceremonia, el Sumo Pontífice salió a saludar a la plaza.",
-          "pubDate": "2026-12-24T22:35:25.000Z",
-          "source": "TN"
-        },
-        {
-          "title": "La Casa Blanca abre un canal de comunicación informal con los demócratas ante la nueva realidad que enfrenta Trump",
-          "link": "https://www.infobae.com/america/mundo/2026/12/24/la-casa-blanca-abre-un-canal-de-comunicacion-informal-con-los-democratas-ante-la-nueva-realidad-que-enfrenta-trump/",
-          "summary": "La administración republicana busca adaptarse a un Congreso dividido y evalúa acuerdos puntuales con la oposición sobre medidas que…",
-          "pubDate": "2026-12-24T22:31:26.000Z",
+          "title": "El Gobierno de Trinidad y Tobago reduce sus relaciones diplomáticas con Cuba y retira personal de La Habana",
+          "link": "https://www.infobae.com/cuba/2026/12/25/el-gobierno-de-trinidad-y-tobago-reduce-sus-relaciones-diplomaticas-con-cuba-y-retira-personal-de-la-habana/",
+          "summary": "La medida, anunciada el 24 de diciembre, conserva la atención consular y contempla la protección de nacionales, incluidos estudiantes…",
+          "pubDate": "2026-12-25T02:47:13.000Z",
           "source": "Infobae"
         },
         {
-          "title": "Tres deportados de Estados Unidos son capturados por homicidio, allanamiento y deserción en Guatemala",
-          "link": "https://www.infobae.com/guatemala/2026/12/24/tres-deportados-de-estados-unidos-son-capturados-por-homicidio-allanamiento-y-desercion-en-guatemala/",
-          "summary": "El detenido David, de 36 años, era requerido en San Marcos por homicidio en grado de tentativa. Un juzgado había librado la orden judicial,…",
-          "pubDate": "2026-12-24T22:15:16.000Z",
+          "title": "Impactante show de drones en Hong Kong y Emiratos Árabes: así celebra la Navidad en el mundo",
+          "link": "https://www.lanacion.com.ar/el-mundo/impactante-show-de-drones-en-hong-kong-y-emiratos-arabes-asi-celebra-la-navidad-en-el-mundo-nid24122026/",
+          "summary": "Los festejos comenzaron en Oceanía, se extendieron a Europa y seguirán en Sudamérica",
+          "pubDate": "2026-12-25T02:09:02.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "La presidente de Costa Rica defiende sus obras en Navidad",
+          "link": "https://www.infobae.com/costa-rica/2026/12/25/la-presidente-de-costa-rica-defiende-sus-obras-en-navidad/",
+          "summary": "Durante su saludo de fin de año, Laura Fernández destacó mejoras viales y planteles educativos, prometiendo que el espíritu decembrino…",
+          "pubDate": "2026-12-25T01:56:14.000Z",
           "source": "Infobae"
         },
         {
-          "title": "Honduras cancela definitivamente la cárcel de máxima seguridad en Islas del Cisne y abre interrogantes sobre los fondos",
-          "link": "https://www.infobae.com/honduras/2026/12/24/honduras-cancela-definitivamente-la-carcel-de-maxima-seguridad-en-islas-del-cisne-y-abre-interrogantes-sobre-los-fondos/",
-          "summary": "El Gobierno de Nasry Asfura descartó retomar el proyecto penitenciario impulsado por Xiomara Castro, mientras el Ministerio Público…",
-          "pubDate": "2026-12-24T22:13:39.000Z",
+          "title": "Los dictadores Ortega y Murillo, sin legitimidad desde 2027: las reformas que convirtieron a Nicaragua en un régimen totalitario y sus consecuencias internacionales",
+          "link": "https://www.infobae.com/nicaragua/2026/12/25/los-dictadores-ortega-y-murillo-sin-legitimidad-desde-2027-las-reformas-que-convirtieron-a-nicaragua-en-un-regimen-totalitario-y-sus-consecuencias-internacionales/",
+          "summary": "Dos constitucionalistas advierten que el mandato nicaragüense vence sin elecciones que lo renueven. Quienes firmen acuerdos con ese…",
+          "pubDate": "2026-12-25T01:55:31.000Z",
           "source": "Infobae"
         },
         {
-          "title": "Confiscan en Nicaragua un asilo de Chinandega y desalojan a quince adultos mayores",
-          "link": "https://www.infobae.com/nicaragua/2026/12/24/confiscan-en-nicaragua-un-asilo-de-chinandega-y-desalojan-a-quince-adultos-mayores/",
-          "summary": "El operativo del martes involucró a policías y funcionarios de la Procuraduría, quienes restringieron la salida de camas, congeladores y…",
-          "pubDate": "2026-12-24T22:13:18.000Z",
+          "title": "El Salvador llega a Nochebuena con 1,480 fallecidos por siniestros viales, 279 más que en 2025",
+          "link": "https://www.infobae.com/el-salvador/2026/12/25/el-salvador-llega-a-nochebuena-con-1480-fallecidos-por-siniestros-viales-279-mas-que-en-2025/",
+          "summary": "El balance del Observatorio Nacional de Seguridad Vial representa 279 víctimas mortales más que en igual lapso de 2025, pese a que los…",
+          "pubDate": "2026-12-25T01:55:08.000Z",
           "source": "Infobae"
         },
         {
-          "title": "La Navidad en Cuba, una fecha que la crisis económica convirtió en un privilegio para pocos",
-          "link": "https://www.infobae.com/america/america-latina/2026/12/24/la-navidad-en-cuba-una-fecha-que-la-crisis-economica-convirtio-en-un-privilegio-para-pocos/",
-          "summary": "Con salarios que no alcanzan el valor de un turrón y la inflación devorando los presupuestos familiares, millones de cubanos deben elegir…",
-          "pubDate": "2026-12-24T22:10:24.000Z",
+          "title": "Muertes bajo custodia, destierro forzado y violencia contra mujeres: lo que revelan los informes sobre Cuba en 2026",
+          "link": "https://www.infobae.com/cuba/2026/12/25/muertes-bajo-custodia-destierro-forzado-y-violencia-contra-mujeres-lo-que-revelan-los-informes-sobre-cuba-en-2026/",
+          "summary": "Amnistía Internacional, Human Rights Watch y la CIDH convergieron en un diagnóstico que incluye desde cercos domiciliarios en fechas…",
+          "pubDate": "2026-12-25T01:44:16.000Z",
           "source": "Infobae"
         },
         {
-          "title": "La CIDH interviene en Nicaragua por una niña cuyo paradero y vínculos familiares permanecen sin respuesta del régimen",
-          "link": "https://www.infobae.com/nicaragua/2026/12/24/la-cidh-interviene-en-nicaragua-por-una-nina-cuyo-paradero-y-vinculos-familiares-permanecen-sin-respuesta-del-regimen/",
-          "summary": "La Comisión Interamericana emitió medidas cautelares ante la ausencia de información oficial sobre el caso, en un país que no ha respondido…",
-          "pubDate": "2026-12-24T22:09:58.000Z",
+          "title": "Siete muertos y 15 heridos en más de 70 accidentes de tránsito durante las últimas 24 horas en Honduras",
+          "link": "https://www.infobae.com/honduras/2026/12/25/siete-muertos-y-15-heridos-en-mas-de-70-accidentes-de-transito-durante-las-ultimas-24-horas-en-honduras/",
+          "summary": "La Dirección Nacional de Vialidad y Transporte atribuye los siniestros a factores como el exceso de velocidad, la distracción y la posible…",
+          "pubDate": "2026-12-25T00:49:43.000Z",
           "source": "Infobae"
         },
         {
-          "title": "Guatemala blinda su espacio aéreo en Nochebuena ante el riesgo de la pirotecnia",
-          "link": "https://www.infobae.com/guatemala/2026/12/24/guatemala-blinda-su-espacio-aereo-en-nochebuena-ante-el-riesgo-de-la-pirotecnia/",
-          "summary": "Los vuelos programados para Nochebuena coinciden con el mayor uso de fuegos artificiales en Guatemala. La terminal capitalina prevé entre…",
-          "pubDate": "2026-12-24T22:08:18.000Z",
+          "title": "El expresidente costarricense Miguel Ángel Rodríguez, entre los galardonados de los Premios Interamericanos a la Libertad y Democracia 2026",
+          "link": "https://www.infobae.com/costa-rica/2026/12/25/el-expresidente-costarricense-miguel-angel-rodriguez-entre-los-galardonados-de-los-premios-interamericanos-a-la-libertad-y-democracia-2026/",
+          "summary": "El político tico recibirá el Premio George Washington, el mismo que antes obtuvieron Álvaro Uribe Vélez y Jamil Mahuad. La ceremonia tendrá…",
+          "pubDate": "2026-12-25T00:48:33.000Z",
           "source": "Infobae"
         },
         {
-          "title": "El binomio presidencial de Guatemala difunde mensajes navideños con llamados a la dignidad, la paz y la solidaridad",
-          "link": "https://www.infobae.com/guatemala/2026/12/24/el-binomio-presidencial-de-guatemala-difunde-mensajes-navidenos-con-llamados-a-la-dignidad-la-paz-y-la-solidaridad/",
-          "summary": "El presidente Arévalo lleva su saludo navideño a una familia beneficiaria del programa Mano a Mano en Chiché. La vivienda de don Tomás y…",
-          "pubDate": "2026-12-24T22:06:59.000Z",
+          "title": "El déficit comercial de El Salvador aumenta 15.8% hasta USD 11,933.8 millones entre enero y noviembre",
+          "link": "https://www.infobae.com/el-salvador/2026/12/24/el-deficit-comercial-de-el-salvador-aumenta-158-hasta-usd-119338-millones-entre-enero-y-noviembre/",
+          "summary": "El Banco Central de Reserva informó que las compras externas crecieron 11,5%, frente al avance de 4,2% de las ventas al exterior, ampliando…",
+          "pubDate": "2026-12-24T23:50:00.000Z",
           "source": "Infobae"
         },
         {
-          "title": "De los shows de drones en Hong Kong a las tradiciones de Europa: así se celebra la Navidad en el mundo",
-          "link": "https://tn.com.ar/internacional/2026/12/24/de-los-shows-de-drones-en-hong-kong-a-las-tradiciones-de-europa-asi-se-celebra-la-navidad-en-el-mundo/",
-          "summary": "Varios países ya celebran con sus costumbres y tradiciones. Este año se destacan los shows realizados con drones.",
-          "pubDate": "2026-12-24T22:05:54.000Z",
-          "source": "TN"
+          "title": "La Navidad en Cienfuegos que ya no es igual: lo que falta en la mesa y en la familia según sus vecinos",
+          "link": "https://www.infobae.com/cuba/2026/12/24/la-navidad-en-cienfuegos-que-ya-no-es-igual-lo-que-falta-en-la-mesa-y-en-la-familia-segun-sus-vecinos/",
+          "summary": "Ausencias, precios inalcanzables y remesas que definen si habrá cena. Los testimonios de residentes revelan cómo la celebración más…",
+          "pubDate": "2026-12-24T23:44:26.000Z",
+          "source": "Infobae"
         }
       ]
     },
@@ -292,6 +292,48 @@
       "key": "sociedad",
       "label": "Sociedad",
       "items": [
+        {
+          "title": "Violenta pelea entre un chofer de colectivo y un pasajero que quiso subir sin pagar en Moreno",
+          "link": "https://www.lanacion.com.ar/sociedad/violenta-pelea-entre-un-chofer-de-colectivo-y-un-pasajero-que-quiso-subir-sin-pagar-en-moreno-nid24122026/",
+          "summary": "El episodio ocurrió este miércoles en una unidad de la línea 501, en la localidad bonaerense de Cuartel V; otras personas que iban a bordo…",
+          "pubDate": "2026-12-25T02:03:03.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "León XIV pidió recuperar la solidaridad en un mundo atravesado por las guerras: \"Compartir con los demás\"",
+          "link": "https://www.perfil.com/sociedad/leon-xiv-pidio-recuperar-la-solidaridad-en-un-mundo-atravesado-por-las-guerras-compartir-con-los-demas-a1NFl2m2hESI",
+          "summary": "En su misa de Nochebuena, el Papa llamó a construir la paz desde la fraternidad y advirtió sobre las heridas que provocan las guerras y las…",
+          "pubDate": "2026-12-25T00:30:22.000Z",
+          "source": "Perfil"
+        },
+        {
+          "title": "Marian Rojas Estapé pone el foco en los matices que perdemos de vista con frecuencia en los vínculos",
+          "link": "https://www.lanacion.com.ar/sociedad/marian-rojas-estape-pone-el-foco-en-los-matices-que-perdemos-de-vista-con-frecuencia-en-los-vinculos-nid24122026/",
+          "summary": "La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que…",
+          "pubDate": "2026-12-25T00:00:00.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "La paradoja de la felicidad según Gabriel Rolón y la idea que resume en una frase: “Podemos alcanzar la faltacidad”",
+          "link": "https://www.lanacion.com.ar/sociedad/la-paradoja-de-la-felicidad-segun-gabriel-rolon-y-la-idea-que-resume-en-una-frase-podemos-alcanzar-nid24122026/",
+          "summary": "En una entrevista para LA NACION, el psicólogo analizó la importancia de esa construcción en el presente; aseguró que las personas deben…",
+          "pubDate": "2026-12-25T00:00:00.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Sigue el calor y se mantienen las alertas por tormentas: cómo estará el tiempo durante la Nochebuena y en Navidad",
+          "link": "https://www.infobae.com/sociedad/2026/12/24/sigue-el-calor-y-se-mantienen-las-alertas-por-tormentas-como-estara-el-tiempo-durante-la-nochebuena-y-en-navidad/",
+          "summary": "La jornada del 25 comenzará estable y cálida, pero desde la tarde aumentará la inestabilidad, con tormentas y ráfagas que podrían alcanzar…",
+          "pubDate": "2026-12-24T23:07:27.000Z",
+          "source": "Infobae"
+        },
+        {
+          "title": "“Callate la boca”: le ofrecieron llevarla a su casa, pero la trasladaron a una zona boscosa y la violaron",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/24/callate-la-boca-le-ofrecieron-llevarla-a-su-casa-pero-la-trasladaron-a-una-zona-boscosa-y-la-violaron/",
+          "summary": "Ocurrió en la localidad chaqueña de San Bernardo. La víctima, de 46 años, denunció que comenzó a sentirse mareada después de beber cerveza…",
+          "pubDate": "2026-12-24T23:05:16.000Z",
+          "source": "Infobae"
+        },
         {
           "title": "Crimen del empresario y piloto de carreras en Misiones: rechazaron la prisión domiciliaria de su exsuegro, el principal sospechoso",
           "link": "https://www.infobae.com/sociedad/policiales/2026/12/24/crimen-del-empresario-y-piloto-en-misiones-rechazaron-la-prision-domiciliaria-de-su-exsuegro-el-principal-sospechoso/",
@@ -319,48 +361,6 @@
           "summary": "Se imponen por su estética, resistencia y facilidad de limpieza. Cada uno ofrece una alternativa para renovar el ambiente y sumar…",
           "pubDate": "2026-12-24T22:07:02.000Z",
           "source": "TN"
-        },
-        {
-          "title": "La respuesta de Hamas a Milei luego de describir a los palestinos como “neonazis”",
-          "link": "https://www.pagina12.com.ar/2026/12/24/la-respuesta-de-hamas-a-milei-luego-de-describir-a-los-palestinos-como-neonazis/",
-          "summary": "El portavoz del movimiento islamista palestino cuestionó las declaraciones del Presidente, quien defendió las acciones militares de Israel…",
-          "pubDate": "2026-12-24T22:05:32.000Z",
-          "source": "Página/12"
-        },
-        {
-          "title": "Comenzaron los controles de alcoholemia por Navidad en la Ciudad de Buenos Aires: cómo será el operativo",
-          "link": "https://www.infobae.com/sociedad/2026/12/24/comenzaron-los-controles-de-alcoholemia-por-navidad-en-la-ciudad-de-buenos-aires-como-sera-el-operativo/",
-          "summary": "El esquema porteño incluye la metodología “embudo” avalada por la OMS. Las sanciones van desde multas de hasta $2.346.160 hasta el acarreo…",
-          "pubDate": "2026-12-24T22:04:51.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Nochebuena solidaria: miles de personas se reúnen para compartir la Navidad",
-          "link": "https://www.perfil.com/sociedad/nochebuena-solidaria-miles-de-personas-se-reunen-para-compartir-la-navidad-apWyi7m4h2BM",
-          "summary": "El santuario de San Cayetano espera a más de 600 personas para su cena de Nochebuena. En La Plata hubo una convocatoria de 4.000 y frente…",
-          "pubDate": "2026-12-24T22:00:38.000Z",
-          "source": "Perfil"
-        },
-        {
-          "title": "Un boxeador argentino atropelló y mató a un vendedor ambulante en Brasil",
-          "link": "https://www.pagina12.com.ar/2026/12/24/un-boxeador-argentino-atropello-y-mato-a-un-vendedor-ambulante-en-brasil/",
-          "summary": "Mariano Agustín Rico, de 29 años, conducía ebrio, sin registro y con la matrícula vencida cuando embistió a un hombre que circulaba en…",
-          "pubDate": "2026-12-24T21:48:27.000Z",
-          "source": "Página/12"
-        },
-        {
-          "title": "“Sin pirotecnia es mejor”",
-          "link": "https://www.pagina12.com.ar/2026/12/24/sin-pirotecnia-es-mejor/",
-          "summary": "El Ministerio Público Tutelar de la Ciudad de Buenos Aires lanzó una campaña para evitar el uso de fuegos artificiales, que representan…",
-          "pubDate": "2026-12-24T21:45:40.000Z",
-          "source": "Página/12"
-        },
-        {
-          "title": "Una mujer de 48 años murió en un choque frontal entre un remis y un camión en la Ruta 3",
-          "link": "https://tn.com.ar/sociedad/2026/12/24/una-mujer-de-48-anos-murio-en-un-choque-frontal-entre-un-remis-y-un-camion-en-la-ruta-3/",
-          "summary": "Ocurrió a la altura del kilómetro 345, entre Azul y Chillar. La víctima viajaba como pasajera en el vehículo que impactó de frente contra…",
-          "pubDate": "2026-12-24T21:35:48.000Z",
-          "source": "TN"
         }
       ]
     },
@@ -369,74 +369,74 @@
       "label": "Deportes",
       "items": [
         {
-          "title": "Faustino Oro rompió el silencio tras la rectificación de los premios Olimpia: qué hará con su distinción",
-          "link": "https://www.lanacion.com.ar/deportes/faustino-oro-rompio-el-silencio-tras-la-rectificacion-de-los-premios-olimpia-que-hara-con-su-nid24122026/",
-          "summary": "El ajedrecista de 13 años publicó un comunicado; su reflexión sobre lo sucedido y el mensaje al deporte argentino",
-          "pubDate": "2026-12-24T22:42:07.000Z",
+          "title": "Leandro Paredes: el viaje circular de aquel adolescente que volvió a su casa para ser feliz",
+          "link": "https://www.lanacion.com.ar/deportes/leandro-paredes-el-viaje-circular-de-aquel-adolescente-que-volvio-a-su-casa-para-ser-feliz-nid24122026/",
+          "summary": "",
+          "pubDate": "2026-12-25T02:55:00.000Z",
           "source": "La Nación"
         },
         {
-          "title": "Valentín Barco y Yaz Jáureguy anunciaron que esperan su segundo hijo: “Nuestro mejor regalo”",
-          "link": "https://www.infobae.com/deportes/2026/12/24/valentin-barco-y-yaz-jaureguy-anunciaron-que-esperan-su-segundo-hijo-nuestro-mejor-regalo/",
-          "summary": "El futbolista y la influencer compartieron la noticia en sus redes sociales junto a imágenes navideñas con su hija Gemma y la ecografía del…",
-          "pubDate": "2026-12-24T22:40:26.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Faustino Oro publicó un mensaje tras el escándalo de los premios Olimpia y anunció que donará la estatuilla",
-          "link": "https://tn.com.ar/deportes/polideportivo/2026/12/24/faustino-oro-publico-un-mensaje-tras-el-escandalo-de-los-premios-olimpia-y-anuncio-que-donara-la-estatuilla/",
-          "summary": "El joven ajedrecista agradeció a la organización por haberlo reconocido con el máximo galardón, aunque deslizó algunas críticas. “Quizás…",
-          "pubDate": "2026-12-24T22:23:24.000Z",
-          "source": "TN"
-        },
-        {
-          "title": "Faustino Oro rompió el silencio tras la polémica en los Premios Olimpia y tomó una contundente decisión: \"Quiero donar la estatuilla\"",
-          "link": "https://www.perfil.com/deportes/faustino-oro-donara-el-olimpia-de-oro-al-club-torre-blanca-que-dijo-tras-la-polemica-a5Qzz3Q4MKm9",
-          "summary": "Luego de que el Círculo de Periodistas Deportivos admitiera su error y confirmara que compartirá el Olimpia de Oro con Leandro Paredes, el…",
-          "pubDate": "2026-12-24T22:21:05.000Z",
-          "source": "Perfil"
-        },
-        {
-          "title": "Frank Darío Kudelka volvió a Talleres tras ocho años, en medio de la polémica por la salida de Omar De Felippe",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/frank-dario-kudelka-volvio-a-talleres-tras-ocho-anos-en-medio-de-la-polemica-por-la-salida-de-omar-nid24122026/",
-          "summary": "El entrenador de 65 años, que llevó al conjunto cordobés del Federal A a Primera División, fue oficializado este jueves",
-          "pubDate": "2026-12-24T22:13:56.000Z",
+          "title": "La agenda de la TV del viernes: la maratón “extra large” de Lavecchia y toda la acción de la NBA",
+          "link": "https://www.lanacion.com.ar/deportes/basquetbol/la-agenda-de-la-tv-del-viernes-la-maraton-extra-large-de-lavecchia-y-toda-la-accion-de-la-nba-nid24122026/",
+          "summary": "La actividad deportiva en el día de la Navidad, disponible a través de las pantallas",
+          "pubDate": "2026-12-25T00:56:15.000Z",
           "source": "La Nación"
         },
         {
-          "title": "El mensaje de Faustino Oro tras la polémica por el Olimpia de Oro: qué hará con el premio que ganó",
-          "link": "https://www.infobae.com/deportes/2026/12/24/el-mensaje-de-faustino-oro-tras-la-polemica-por-el-olimpia-de-oro-que-hara-con-el-premio-que-gano/",
-          "summary": "El joven Gran Maestro de ajedrez se pronunció en sus redes sociales y reveló el destino que tendrá la estatuilla tras la exclusión inicial…",
-          "pubDate": "2026-12-24T22:08:20.000Z",
+          "title": "Qué dijo Mauricio Pochettino en medio de la grave crisis de Manchester United y el crack que le sugirieron",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/que-dijo-mauricio-pochettino-en-medio-de-la-grave-crisis-de-manchester-united-y-el-crack-que-le-nid24122026/",
+          "summary": "El entrenador argentino reafirmó su confianza en revertir la situación del equipo, que pasará la Navidad último en la Premier League; Paul…",
+          "pubDate": "2026-12-25T00:39:32.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "La AFA volvió a aumentar las entradas: ir a la cancha en 2027 le ganó a la inflación",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/la-afa-volvio-a-aumentar-las-entradas-ir-a-la-cancha-en-2027-le-gano-a-la-inflacion-nid24122026/",
+          "summary": "La suba supera ampliamente la marca registrada por el Indec desde el último ajuste, en marzo",
+          "pubDate": "2026-12-25T00:28:40.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Franco Colapinto y el emotivo mensaje a su mentor: “Llegué a ser uno de los pilotos de la Fórmula 1 gracias a vos”",
+          "link": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-y-el-emotivo-mensaje-a-su-mentor-llegue-a-ser-uno-de-los-pilotos-de-la-formula-1-nid24122026/",
+          "summary": "En medio de sus vacaciones en la Argentina, el pilarense participó de los festejos por los diez años de la empresa de su coach",
+          "pubDate": "2026-12-25T00:12:32.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Golpe a la barra de Independiente: detuvieron a su jefe por robo y privación ilegítima de la libertad",
+          "link": "https://www.infobae.com/deportes/2026/12/25/golpe-a-la-barra-de-independiente-detuvieron-a-su-jefe-por-robo-y-privacion-ilegitima-de-la-libertad/",
+          "summary": "Mario Alberto Nadalich, líder de la tribuna Roja desde 2018, fue arrestado junto a otras cinco personas en una causa ajena al fútbol",
+          "pubDate": "2026-12-25T00:08:29.000Z",
           "source": "Infobae"
         },
         {
-          "title": "“A partir de ahora somos cuatro”: Valentín Barco y Yaz Jáureguy anunciaron que esperan su segundo hijo",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/24/a-partir-de-ahora-somos-cuatro-valentin-barco-y-yaz-jaureguy-anunciaron-que-esperan-su-segundo-hijo/",
-          "summary": "El futbolista de la Selección argentina y su pareja ya son papás de Gemma, que nació en marzo de 2025.",
-          "pubDate": "2026-12-24T22:08:06.000Z",
-          "source": "TN"
+          "title": "El regalo de Navidad más especial para el Colo Barco y Yaz Jaureguy: anunciaron que serán padres por segunda vez",
+          "link": "https://www.clarin.com/deportes/regalo-navidad-especial-colo-barco-yaz-jaureguy-anunciaron-padres-segunda-vez_0_rZjUB3TDrM.html",
+          "summary": "El futbolista de la Selección Argentina y la influencer compartieron la noticia a través de Instagram. Las postales familiares junto a su…",
+          "pubDate": "2026-12-24T23:34:05.000Z",
+          "source": "Clarín"
         },
         {
-          "title": "La Conmebol dio a conocer la impactante suma de dinero que obtuvo Boca Juniors por ganar la Copa Sudamericana",
-          "link": "https://www.infobae.com/deportes/2026/12/24/la-conmebol-dio-a-conocer-la-impactante-suma-de-dinero-que-obtuvo-boca-juniors-por-ganar-la-copa-sudamericana/",
-          "summary": "El organismo informó el millonario premio económico que logró el Xeneize por su consagración. El adicional por su participación en la…",
-          "pubDate": "2026-12-24T21:46:17.000Z",
+          "title": "¿Cuánto costará ir a la cancha en el fútbol argentino en 2027?",
+          "link": "https://www.pagina12.com.ar/2026/12/24/cuanto-costara-ir-a-la-cancha-en-el-futbol-argentino-en-2027/",
+          "summary": "Ir a la cancha va a ser más caro en 2027. La Asociación del Fútbol Argentino (AFA) confirmó aumentos de entre el 33 y 66 por ciento en las…",
+          "pubDate": "2026-12-24T23:14:57.000Z",
+          "source": "Página/12"
+        },
+        {
+          "title": "Las piezas clave de River Plate que Matías Biscay se llevó a Huracán tras dejar el cuerpo técnico de Marcelo Gallardo",
+          "link": "https://www.infobae.com/deportes/2026/12/24/las-piezas-clave-de-river-plate-que-matias-biscay-se-llevo-a-huracan-tras-dejar-el-cuerpo-tecnico-de-marcelo-gallardo/",
+          "summary": "El ahora DT del Globo estará acompañado de figuras que se desempeñaron en la estructura del Millonario",
+          "pubDate": "2026-12-24T23:03:51.000Z",
           "source": "Infobae"
         },
         {
-          "title": "Un medio inglés hizo un balance sobre la temporada 2026 de Alpine en la Fórmula 1: “El auto no era lo suficientemente rápido”",
-          "link": "https://tn.com.ar/deportes/formula-1/2026/12/24/un-medio-ingles-hizo-un-balance-sobre-la-temporada-2026-de-alpine-en-la-formula-1-el-auto-no-era-lo-suficientemente-rapido/",
-          "summary": "The Race analizó las actuaciones del equipo en el que corre Franco Colapinto y concluyó que le faltó regularidad pese a haber cambiado su…",
-          "pubDate": "2026-12-24T21:41:51.000Z",
-          "source": "TN"
-        },
-        {
-          "title": "Quién es el deportista olímpico argentino que quedó detenido en la causa de la avioneta que transportaba más de 450 kilos de droga",
-          "link": "https://tn.com.ar/deportes/polideportivo/2026/12/24/quien-es-el-deportista-olimpico-argentino-que-quedo-detenido-en-la-causa-de-la-avioneta-que-transportaba-mas-de-450-kilos-de-droga/",
-          "summary": "Carlos Espeleta es un exatleta de levantamiento de pesas, que representó a la Argentina en los Juegos Olímpicos de Beijing 2008. Fue…",
-          "pubDate": "2026-12-24T21:25:21.000Z",
-          "source": "TN"
+          "title": "Faustino Oro anunció que donará el Olimpia de Oro al club que lo formó",
+          "link": "https://www.pagina12.com.ar/2026/12/24/faustino-oro-anuncio-que-donara-el-olimpia-de-oro-al-club-que-lo-formo/",
+          "summary": "El ajedrecista iba a recibir el premio al deportista del año, que al final se quedó Leandro Paredes. Horas después de que se anunciará que…",
+          "pubDate": "2026-12-24T23:01:27.000Z",
+          "source": "Página/12"
         }
       ]
     },
@@ -444,6 +444,34 @@
       "key": "espectaculos",
       "label": "Espectáculos",
       "items": [
+        {
+          "title": "Maru Botana comentó una foto de Franco Colapinto y reavivó los rumores de romance con su hija Sofía Solá",
+          "link": "https://www.infobae.com/teleshow/2026/12/24/maru-botana-comento-una-foto-de-franco-colapinto-y-reavivo-los-rumores-de-romance-con-su-hija-sofia-sola/",
+          "summary": "La reacción de la cocinera en Instagram, debajo de las postales de vacaciones del piloto argentino, volvió a generar especulaciones por el…",
+          "pubDate": "2026-12-24T23:22:58.000Z",
+          "source": "Infobae"
+        },
+        {
+          "title": "Luisana Lopilato se reunió con sus hermanos y sus papás para adelantar la Navidad: las fotos familiares",
+          "link": "https://tn.com.ar/show/famosos/2026/12/24/luisana-lopilato-se-reunio-con-sus-hermanos-y-sus-papas-para-adelantar-la-navidad-las-fotos-familiares/",
+          "summary": "La actriz compartió imágenes de la cena familiar con decoración temática, looks en rojo y negro y juegos que convocaron a grandes y chicos.",
+          "pubDate": "2026-12-24T23:15:17.000Z",
+          "source": "TN"
+        },
+        {
+          "title": "Silvia Pérez y sus fotos en bikini, belleza natural a los 71 años: “Bendecida y agradecida”",
+          "link": "https://www.infobae.com/teleshow/2026/12/24/silvia-perez-y-sus-fotos-en-bikini-belleza-natural-a-los-71-anos-bendecida-y-agradecida/",
+          "summary": "Desde las playas de Brasil, la actriz disfrutó del sol, el mar y el descanso antes de retomar las funciones de 8 mujeres en la calle…",
+          "pubDate": "2026-12-24T23:01:06.000Z",
+          "source": "Infobae"
+        },
+        {
+          "title": "El hermano de Mauro Icardi rompió el silencio tras el embarazo de la China Suárez: \"Es una buena noticia\"",
+          "link": "https://www.perfil.com/entretenimiento/el-hermano-de-mauro-icardi-rompio-el-silencio-tras-el-embarazo-de-la-china-suarez-es-una-buena-noticia-aeOHZ1X6K9bM",
+          "summary": "Juan Icardi habló con Intrusos sobre el nuevo integrante de la familia que viene en camino. Leer más",
+          "pubDate": "2026-12-24T22:43:14.000Z",
+          "source": "Perfil"
+        },
         {
           "title": "Titi de “Gran Hermano” habló sobre los rumores de romance con Luck Ra y lanzó un inesperado pedido",
           "link": "https://tn.com.ar/show/famosos/2026/12/24/titi-de-gran-hermano-hablo-sobre-los-rumores-de-romance-con-luck-ra-y-lanzo-un-inesperado-pedido/",
@@ -485,34 +513,6 @@
           "summary": "Tras no ser invitada a la boda, la actriz habló sobre el quiebre de su relación. Leer más",
           "pubDate": "2026-12-24T21:46:13.000Z",
           "source": "Perfil"
-        },
-        {
-          "title": "Kamalia Hewitt, bailarina de los Miami Heat, convulsionó durante un show de medio tiempo por Navidad: el video de sus compañeras que indignó",
-          "link": "https://www.perfil.com/entretenimiento/kamalia-hewitt-bailarina-de-los-miami-heat-convulsiono-durante-un-show-de-medio-tiempo-por-navidad-el-video-de-sus-companeras-que-indigno-aJxpQ7i385eq",
-          "summary": "La integrante del cuerpo de baile sufrió una emergencia médica en la mitad de la rutina en el entretiempo ante Chicago Bulls. Mientras…",
-          "pubDate": "2026-12-24T21:44:11.000Z",
-          "source": "Perfil"
-        },
-        {
-          "title": "El emotivo recuerdo a Fernando Confessore y Javier Lozano al aire de TN: “Siempre en nuestros corazones”",
-          "link": "https://tn.com.ar/show/television/2026/12/24/el-emotivo-recuerdo-de-fernando-confessore-y-javier-lozano-al-aire-de-tn-siempre-en-nuestro-corazones/",
-          "summary": "Los integrantes de “Hablemos de esto” hicieron un sentido homenaje a sus compañeros en la previa de la Nochebuena. “Hoy estamos todos en la…",
-          "pubDate": "2026-12-24T21:26:39.000Z",
-          "source": "TN"
-        },
-        {
-          "title": "Los especiales mensajes para Ángel de Brito tras su despedida de LAM",
-          "link": "https://www.perfil.com/entretenimiento/los-especiales-mensajes-para-angel-de-brito-tras-su-despedida-de-lam-apvfA6l0gwS7",
-          "summary": "Su equipo de trabajo destacó su profesionalismo y generosidad, y le dedicó sentidas palabras. Leer más",
-          "pubDate": "2026-12-24T21:17:55.000Z",
-          "source": "Perfil"
-        },
-        {
-          "title": "La familia Lopilato anticipó la Navidad con looks temáticos, afecto y una mesa compartida: “Previando Christmas”",
-          "link": "https://www.infobae.com/teleshow/2026/12/24/la-familia-lopilato-anticipo-la-navidad-con-looks-tematicos-afecto-y-una-mesa-compartida-previando-christmas/",
-          "summary": "Las hermanas Luisana y Daniela compartieron imágenes de la celebración junto a Darío y sus padres, Beatriz y Eduardo, entre decoraciones,…",
-          "pubDate": "2026-12-24T20:59:09.000Z",
-          "source": "Infobae"
         }
       ]
     },
@@ -520,6 +520,13 @@
       "key": "opinion",
       "label": "Opinión",
       "items": [
+        {
+          "title": "De las empresas sin humanos al casamiento de las IA",
+          "link": "https://www.perfil.com/opinion/de-las-empresas-sin-humanos-al-casamiento-de-las-ia-aS3E85W8jwEQ",
+          "summary": "En junio les contaba del proyecto de Milei y Sturzenegger para que los agentes de inteligencia artificial pudieran formar empresas. Seis…",
+          "pubDate": "2026-12-24T22:59:40.000Z",
+          "source": "Perfil"
+        },
         {
           "title": "Festejos de egresados universitarios: una reflexión",
           "link": "https://www.lanacion.com.ar/opinion/festejos-de-egresados-universitarios-una-reflexion-nid24122026/",
@@ -581,13 +588,6 @@
           "link": "https://www.infobae.com/peru/2026/12/24/disfrutar-la-mesa-navidena-sin-descuidar-nuestra-salud/",
           "summary": "La recomendación busca prevenir aumentos nocturnos de glucosa mediante comidas regulares durante el día, prioridad de vegetales sobre…",
           "pubDate": "2026-12-24T10:10:53.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "2026, entre los ciberataques y la singularidad",
-          "link": "https://www.infobae.com/opinion/2026/12/24/2026-entre-los-ciberataques-y-la-singularidad/",
-          "summary": "El 2026 se despide con una inteligencia artificial cada vez más autónoma, ciberataques en aumento y una incertidumbre creciente sobre la…",
-          "pubDate": "2026-12-24T09:54:27.000Z",
           "source": "Infobae"
         }
       ]
