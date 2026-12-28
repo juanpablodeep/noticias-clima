@@ -1,50 +1,42 @@
 {
-  "generatedAt": "2026-12-28T02:50:07.853Z",
+  "generatedAt": "2026-12-28T19:58:34.274Z",
   "weather": {
-    "obtenidoEn": "2026-12-28T02:50:05.915Z",
+    "obtenidoEn": "2026-12-28T19:58:33.105Z",
     "current": {
-      "temp": 22,
+      "temp": 28,
       "precipitation": 0,
       "label": "Despejado",
       "emoji": "☀️"
     },
     "today": {
-      "date": "2026-12-27",
-      "max": 27,
-      "min": 17,
+      "date": "2026-12-28",
+      "max": 29,
+      "min": 19,
       "precipProb": 0,
-      "label": "Despejado",
-      "emoji": "☀️"
+      "label": "Nublado",
+      "emoji": "☁️"
     },
     "nextDays": [
       {
-        "date": "2026-12-28",
-        "max": 29,
-        "min": 19,
-        "precipProb": 0,
-        "label": "Nublado",
-        "emoji": "☁️"
-      },
-      {
         "date": "2026-12-29",
-        "max": 31,
+        "max": 32,
         "min": 22,
-        "precipProb": 2,
-        "label": "Despejado",
-        "emoji": "☀️"
+        "precipProb": 1,
+        "label": "Parcialmente nublado",
+        "emoji": "⛅"
       },
       {
         "date": "2026-12-30",
-        "max": 28,
-        "min": 17,
-        "precipProb": 51,
-        "label": "Llovizna",
-        "emoji": "🌦️"
+        "max": 29,
+        "min": 15,
+        "precipProb": 80,
+        "label": "Tormenta",
+        "emoji": "⛈️"
       },
       {
         "date": "2026-12-31",
         "max": 25,
-        "min": 14,
+        "min": 13,
         "precipProb": 2,
         "label": "Despejado",
         "emoji": "☀️"
@@ -52,10 +44,18 @@
       {
         "date": "2027-01-01",
         "max": 28,
-        "min": 19,
-        "precipProb": 0,
+        "min": 17,
+        "precipProb": 2,
         "label": "Despejado",
         "emoji": "☀️"
+      },
+      {
+        "date": "2027-01-02",
+        "max": 30,
+        "min": 22,
+        "precipProb": 0,
+        "label": "Mayormente despejado",
+        "emoji": "🌤️"
       }
     ]
   },
@@ -65,74 +65,74 @@
       "label": "Política",
       "items": [
         {
-          "title": "Kicillof repasó más de dos décadas de economía argentina y calificó de anacrónico el plan de Milei",
-          "link": "https://www.perfil.com/politica/kicillof-repaso-mas-de-dos-decadas-de-economia-argentina-y-califico-de-anacronico-el-plan-de-milei-azIPl1A7lGqf",
-          "summary": "El gobernador bonaerense cuestionó el programa libertario, lo vinculó con los planes de ajuste del pasado y contrapuso ese rumbo con una…",
-          "pubDate": "2026-12-28T02:10:34.000Z",
+          "title": "Hotesur-Los Sauces: terminó la lectura de la acusación de la UIF y Cristina Kirchner sería indagada desde febrero",
+          "link": "https://www.perfil.com/politica/hotesur-los-sauces-termino-la-lectura-de-la-acusacion-de-la-uif-y-cristina-kirchner-seria-indagada-desde-febrero-ammSs0g74c5U",
+          "summary": "El organismo antilavado sostiene que la expresidenta fue coautora de maniobras con los hoteles familiares. El miércoles será la última…",
+          "pubDate": "2026-12-28T19:52:12.000Z",
           "source": "Perfil"
         },
         {
-          "title": "Diego Santilli dijo que el modelo de Kicillof “es más parecido a Cuba”: “Si esa es la oferta electoral, vamos a ganar”",
-          "link": "https://www.lanacion.com.ar/politica/diego-santilli-dijo-que-el-modelo-de-kicillof-es-mas-parecido-a-cuba-y-advirtio-que-la-provincia-nid27122026/",
-          "summary": "El jefe de gabinete confirmó que si Milei se lo pide será candidato a gobernador; analizó el rol de Patricia Bullrich, la entrevista del…",
-          "pubDate": "2026-12-28T01:43:02.000Z",
+          "title": "Nuevo revés judicial para Grabois en la causa por la toma del Instituto Juan Domingo Perón",
+          "link": "https://www.lanacion.com.ar/politica/nuevo-reves-judicial-para-grabois-en-la-causa-por-la-toma-del-instituto-juan-domingo-peron-nid28122026/",
+          "summary": "La Cámara Federal rechazó medidas de prueba que propuso el diputado, que había sido detenido en la protesta, en junio de 2025",
+          "pubDate": "2026-12-28T19:42:56.000Z",
           "source": "La Nación"
         },
         {
-          "title": "“Milei pone en riesgo la paz en América Latina”",
-          "link": "https://www.pagina12.com.ar/2026/12/28/milei-pone-en-riesgo-la-paz-en-america-latina-2/",
-          "summary": "El tuit del presidente generó repudios. El alineamiento con Estados Unidos y el peligro de transformar a la Argentina en cómplice de un…",
-          "pubDate": "2026-12-28T01:27:54.000Z",
-          "source": "Página/12"
-        },
-        {
-          "title": "Milei dijo que apoyar la liberación de Cuba es una “obligación moral” y viaja a EE.UU. para mostrarse con Trump",
-          "link": "https://www.lanacion.com.ar/politica/convocado-por-trump-milei-analiza-viajar-a-estados-unidos-para-la-cumbre-del-escudo-de-las-americas-nid27122026/",
-          "summary": "Fuentes de la Casa Rosada y la Cancillería confirmaron los preparativos para participar mañana en una cumbre con el republicano, en medio…",
-          "pubDate": "2026-12-28T01:27:07.000Z",
+          "title": "Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía comunista constituye una obligación moral”, dijo el Presidente",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-se-refirio-al-gobierno-de-cuba-como-delincuentes-nid28122026/",
+          "summary": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+          "pubDate": "2026-12-28T19:38:19.000Z",
           "source": "La Nación"
         },
         {
-          "title": "Fuertes críticas a Milei por su respaldo a Estados Unidos ante una posible intervención militar en Cuba: “Repugnante mensaje”",
-          "link": "https://www.lanacion.com.ar/politica/fuertes-criticas-a-milei-por-su-respaldo-a-estados-unidos-ante-una-posible-intervencion-militar-en-nid27122026/",
-          "summary": "Myriam Bregman y Juan Grabois cuestionaron al Presidente por su apoyo a Washington ante las amenazas de Trump; “Ha alcanzado un nuevo nivel…",
-          "pubDate": "2026-12-28T01:03:08.000Z",
+          "title": "Los fiscales piden que el exjuez Salmain vaya a juicio oral por el supuesto cobro de sobornos",
+          "link": "https://www.lanacion.com.ar/politica/los-fiscales-piden-que-el-exjuez-salmain-vaya-a-juicio-oral-por-el-supuesto-cobro-de-sobornos-nid28122026/",
+          "summary": "El requerimiento alcanza al financista Fernando Whpei y al escribano Busaniche; la acusación sostiene que acordaron una coima cercana a los…",
+          "pubDate": "2026-12-28T18:56:08.000Z",
           "source": "La Nación"
         },
         {
-          "title": "En medio de las tensiones con Cuba, Javier Milei volverá a viajar a los Estados Unidos para participar de una cena del Escudo de las Américas",
-          "link": "https://www.infobae.com/politica/2026/12/28/en-medio-de-las-tensiones-con-cuba-javier-milei-volvera-a-viajar-a-los-estados-unidos-para-participar-de-una-cena-del-escudo-de-las-americas/",
-          "summary": "El Presidente decidió asistir al encuentro que Donald Trump encabezará este martes en Mar-a-Lago, luego de que se especulara con la…",
-          "pubDate": "2026-12-28T01:02:58.000Z",
+          "title": "La CGT se reúne mañana con el Gobierno: reclamarán “paritarias libres” y una “mesa de diálogo permanente”",
+          "link": "https://www.infobae.com/politica/2026/12/28/la-cgt-se-reune-manana-con-el-gobierno-reclamaran-paritarias-libres-y-una-mesa-de-dialogo-permanente/",
+          "summary": "El triunvirato cegetista desplegará ante la ministra de Capital Humano, Sandra Pettovello, una agenda de diez puntos y la mira en la…",
+          "pubDate": "2026-12-28T18:49:55.000Z",
           "source": "Infobae"
         },
         {
-          "title": "Santilli comparó el modelo de Kicillof con el de Cuba y habló de su posible candidatura a gobernador bonaerense",
-          "link": "https://tn.com.ar/politica/2026/12/27/santilli-anticipo-que-el-nino-tendra-fuerte-impacto-hasta-febrero-y-explico-como-trabajan-los-equipos-de-emergencia-en-el-litoral/",
-          "summary": "El jefe de Gabinete anticipó la estrategia oficialista para 2027, defendió el rol de Patricia Bullrich y reivindicó el rumbo económico de…",
-          "pubDate": "2026-12-28T00:52:47.000Z",
-          "source": "TN"
-        },
-        {
-          "title": "La UCR sin peluca piensa en un frente opositor más amplio",
-          "link": "https://www.pagina12.com.ar/2026/12/28/la-ucr-sin-peluca-piensa-en-un-frente-opositor-mas-amplio/",
-          "summary": "Lejos de sanjar diferencias, el ala crítica a las políticas de Milei mira nuevos horizontes de acuerdos posibles con la oposición.",
-          "pubDate": "2026-12-28T00:47:00.000Z",
+          "title": "Piden investigar en Argentina a un militar israelí acusado de crímenes de guerra",
+          "link": "https://www.pagina12.com.ar/2026/12/28/piden-investigar-en-argentina-a-un-militar-israeli-acusado-de-crimenes-de-guerra/",
+          "summary": "La Fundación Hind Rajab presentó una denuncia penal contra Matan Werker por su presunta participación en la destrucción de una ciudad del…",
+          "pubDate": "2026-12-28T18:49:25.000Z",
           "source": "Página/12"
         },
         {
-          "title": "Lo que dejó el paso de León XIV por Argentina",
-          "link": "https://www.pagina12.com.ar/2026/12/28/lo-que-dejo-el-paso-de-leon-xiv-por-argentina/",
-          "summary": "La visita papal superó las expectativas, pero expuso diferencias según la orientación política y las creencias religiosas",
-          "pubDate": "2026-12-28T00:33:00.000Z",
-          "source": "Página/12"
+          "title": "La imitación viral que el actor Jerónimo Giocondo Bosia hizo de Milei",
+          "link": "https://www.perfil.com/politica/la-imitacion-viral-que-el-actor-jeronimo-giocondo-bosia-hizo-de-milei-a85lw0O0Olkl",
+          "summary": "El protagonista de la serie sobre Ringo Bonavena llevó la entrevista de Pedro Rosemblat a la mesa de Nochebuena. El dilema entre pan dulce…",
+          "pubDate": "2026-12-28T18:47:03.000Z",
+          "source": "Perfil"
         },
         {
-          "title": "En medio de la tensión por Cuba, Javier Milei viajará a EE.UU. para participar de la cumbre del Escudo de las Américas",
-          "link": "https://tn.com.ar/politica/2026/12/27/en-medio-de-la-tension-por-cuba-javier-milei-viajara-a-eeuu-para-participar-de-la-cumbre-del-escudo-de-las-americas/",
-          "summary": "El Presidente partirá este lunes por la noche. El encuentro, encabezado por Donald Trump, reunirá a otros mandatarios alineados con…",
-          "pubDate": "2026-12-27T23:52:06.000Z",
-          "source": "TN"
+          "title": "Venganza de Wiñazki: reveló la previa de Milei y Rosemblat a pura risa",
+          "link": "https://www.perfil.com/politica/venganza-de-winazki-revelo-la-previa-de-milei-y-rosemblat-a-pura-risa-aZzm95J8Rjbx",
+          "summary": "El periodista de A24 destacó que el streamer y el Presidente se encontraban muy distendido y relajados antes del comienzo del tenso…",
+          "pubDate": "2026-12-28T18:46:35.000Z",
+          "source": "Perfil"
+        },
+        {
+          "title": "Victoria Villarruel se sube a la ola de entrevistas inaugurada por Milei",
+          "link": "https://www.perfil.com/politica/victoria-villarruel-se-sube-a-la-ola-de-entrevistas-inaugurada-por-milei-a9tF55z2z68T",
+          "summary": "La vicepresidenta ofrecerá un reportaje este lunes a las 18 hs en el streaming de Crónica. Leer más",
+          "pubDate": "2026-12-28T18:44:04.000Z",
+          "source": "Perfil"
+        },
+        {
+          "title": "El Gobierno y Torres negocian un acuerdo para que La Libertad Avanza no compita por la gobernación de Chubut",
+          "link": "https://www.infobae.com/politica/2026/12/28/el-gobierno-y-torres-negocian-un-acuerdo-para-que-la-libertad-avanza-no-compita-por-la-gobernacion-de-chubut/",
+          "summary": "El entendimiento contempla el respaldo libertario al mandatario provincial en las elecciones del 21 de marzo y su acompañamiento al…",
+          "pubDate": "2026-12-28T18:43:29.000Z",
+          "source": "Infobae"
         }
       ]
     },
@@ -141,74 +141,74 @@
       "label": "Economía",
       "items": [
         {
-          "title": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este domingo 27 de diciembre",
-          "link": "https://tn.com.ar/economia/2026/12/27/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-domingo-27-de-diciembre/",
-          "summary": "La cotización del dólar minuto a minuto en los bancos, donde desde abril de 2025 se pueden comprar divisas sin límites. También los precios…",
-          "pubDate": "2026-12-28T02:32:34.000Z",
-          "source": "TN"
+          "title": "El dólar se mantuvo estable en un máximo nominal y crece por debajo de la inflación en diciembre",
+          "link": "https://www.infobae.com/economia/2026/12/28/el-dolar-se-mantuvo-estable-en-un-maximo-nominal-y-crece-por-debajo-de-la-inflacion-en-diciembre/",
+          "summary": "La divisa mayorista siguió a $1.630. El billete al público quedó a $1.655 para la venta en el Banco Nación. El BCRA no intervino en el…",
+          "pubDate": "2026-12-28T19:51:51.000Z",
+          "source": "Infobae"
         },
         {
-          "title": "Los precios de venta de los departamentos porteños cayeron 18,4% en pesos, pero subieron en dólares",
-          "link": "https://tn.com.ar/economia/2026/12/27/los-precios-de-venta-de-los-departamentos-portenos-cayeron-184-en-pesos-pero-subieron-en-dolares/",
-          "summary": "El metro cuadrado rondó los US$2667. Buenos Aires registró el mayor retroceso en moneda local entre las 11 ciudades latinoamericanas…",
-          "pubDate": "2026-12-28T00:12:47.000Z",
-          "source": "TN"
+          "title": "Neuquén, la provincia de Vaca Muerta, paga la luz más cara del país",
+          "link": "https://www.perfil.com/economia/neuquen-la-provincia-de-vaca-muerta-paga-la-luz-mas-cara-del-pais-ai5YH3C7gWLr",
+          "summary": "Un informe del IIEP muestra que un hogar neuquino con subsidios paga más electricidad que uno sin asistencia en el área metropolitana. La…",
+          "pubDate": "2026-12-28T19:48:19.000Z",
+          "source": "Perfil"
         },
         {
-          "title": "Los precios de los alimentos se aceleraron pero la inflación cerraría diciembre debajo del 2%",
-          "link": "https://www.clarin.com/economia/precios-alimentos-aceleraron-inflacion-cerraria-diciembre-debajo-2_0_iXlm5REANz.html",
-          "summary": "* Las consultoras privadas proyectan 1,6% mensual. * En noviembre, fue 1,5%. * Los alimentos subieron 1%, por encima de noviembre.",
-          "pubDate": "2026-12-27T23:02:01.000Z",
-          "source": "Clarín"
-        },
-        {
-          "title": "“Que nadie se quede afuera”: por US$60, una empresa ofrece un maíz a quienes perdieron todo por las fuertes tormentas",
-          "link": "https://www.lanacion.com.ar/economia/campo/que-nadie-se-quede-afuera-por-us60-una-empresa-ofrece-un-maiz-a-quienes-perdieron-todo-por-las-nid27122026/",
-          "summary": "La iniciativa, de Stine Semillas, es para que los productores afectados puedan realizar la resiembra",
-          "pubDate": "2026-12-27T23:00:23.000Z",
+          "title": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este lunes 28 de diciembre",
+          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid28122026/",
+          "summary": "La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación; qué pasó con…",
+          "pubDate": "2026-12-28T19:46:14.000Z",
           "source": "La Nación"
         },
         {
-          "title": "Cuáles fueron las cuatro etapas por las que pasó la economía en tres años de gobierno de Milei",
-          "link": "https://www.infobae.com/economia/2026/12/27/cuales-fueron-las-cuatro-etapas-por-las-que-paso-la-economia-en-tres-anos-de-gobierno-de-milei/",
-          "summary": "No hay dos, sino “múltiples velocidades”, dice un informe privado que precisa los resultados por sector de la economía y evolución de los…",
-          "pubDate": "2026-12-27T22:26:47.000Z",
+          "title": "Las ventas en supermercados subieron por primera vez desde mayo, pero cerrarían el año en rojo",
+          "link": "https://www.lanacion.com.ar/economia/las-ventas-en-supermercados-subieron-por-primera-vez-desde-mayo-pero-cerrarian-el-ano-en-rojo-nid28122026/",
+          "summary": "Tuvieron una leve alza de 0,6% respecto del mes previo, pero retrocedieron 2,2% interanual; los autoservicios mayoristas también tuvieron…",
+          "pubDate": "2026-12-28T19:44:53.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Las acciones y los bonos argentinos operan con bajas, en una rueda pendiente de la renovada tensión internacional por Cuba",
+          "link": "https://www.infobae.com/economia/2026/12/28/las-acciones-y-los-bonos-argentinos-operan-con-leves-bajas-en-una-rueda-pendiente-de-la-renovada-tension-internacional-por-cuba/",
+          "summary": "El índice MSCI Merval cae 2,1% y los ADR exhiben cifras mixtas. Los bonos en dólares ceden 0,2% y el riesgo país avanza a 795 puntos básicos",
+          "pubDate": "2026-12-28T19:44:32.000Z",
           "source": "Infobae"
+        },
+        {
+          "title": "Diez profesionales argentinos participaron de una experiencia de formación en Estados Unidos impulsada por PAE",
+          "link": "https://www.perfil.com/economia/diez-profesionales-argentinos-participaron-de-una-experiencia-de-formacion-en-estados-unidos-impulsada-por-pae-aHtpz7t6nOjB",
+          "summary": "La iniciativa, que contó con la participación de CGC y Honeywell Argentina, incluyó una semana de visitas a empresas, centros académicos y…",
+          "pubDate": "2026-12-28T19:40:37.000Z",
+          "source": "Perfil"
+        },
+        {
+          "title": "Herencias y sucesiones: cómo planificar el patrimonio familiar sin conflictos",
+          "link": "https://www.lanacion.com.ar/economia/herencias-y-sucesiones-como-planificar-el-patrimonio-familiar-sin-conflictos-nid28122026/",
+          "summary": "Con hijos, solo se puede disponer libremente de un tercio de los bienes; cómo funcionan el testamento, la donación en vida y el usufructo,…",
+          "pubDate": "2026-12-28T19:40:20.000Z",
+          "source": "La Nación"
         },
         {
           "title": "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de US$1,5 millones",
           "link": "https://www.lanacion.com.ar/economia/campo/empezaron-sin-oficinas-con-dos-camionetas-que-debian-al-banco-y-construyeron-una-fabrica-de-us15-nid26122026/",
           "summary": "Alejandro Capridi, Julián Etchegoyen y Rafael Curia, fundadores de una empresa especializada en el desarrollo y producción de coadyuvantes,…",
-          "pubDate": "2026-12-27T22:22:42.000Z",
+          "pubDate": "2026-12-28T19:33:52.000Z",
           "source": "La Nación"
         },
         {
-          "title": "Se crearon más de 100.000 puestos por la reforma laboral, pero no alcanzó a compensar la caída del empleo privado formal",
-          "link": "https://www.lanacion.com.ar/economia/se-crearon-mas-de-100000-puestos-por-la-reforma-laboral-pero-no-alcanzo-a-compensar-la-caida-del-nid27122026/",
-          "summary": "Casi 31.000 empresas utilizaron el régimen que reduce las contribuciones patronales por cuatro años; la industria y el comercio…",
-          "pubDate": "2026-12-27T22:18:36.000Z",
+          "title": "Postergan los controles con drones en la Ruta 2: cuándo empezarán a funcionar",
+          "link": "https://www.infobae.com/economia/2026/12/28/postergan-los-controles-con-drones-en-la-ruta-2-cuando-empezaran-a-funcionar/",
+          "summary": "Los equipos previstos para vigilar infracciones rumbo a la Costa Atlántica seguirán en etapa de práctica. La Provincia apunta a iniciar los…",
+          "pubDate": "2026-12-28T19:32:30.000Z",
+          "source": "Infobae"
+        },
+        {
+          "title": "La inflación de diciembre podría ser la más baja para ese mes en diez años",
+          "link": "https://www.lanacion.com.ar/economia/la-inflacion-de-diciembre-podria-ser-la-mas-baja-para-ese-mes-en-diez-anos-nid28122026/",
+          "summary": "Las estimaciones de las consultoras privadas oscilan entre 1,5% y 1,8%; los alimentos volverían a contribuir",
+          "pubDate": "2026-12-28T19:30:56.000Z",
           "source": "La Nación"
-        },
-        {
-          "title": "El 2027 empieza con aumentos de tarifas",
-          "link": "https://www.pagina12.com.ar/2026/12/27/el-2027-empieza-con-aumentosde-tarifas/",
-          "summary": "El mes próximo llega un nuevo golpe para los bolsillos. El detalle de los servicios que vuelven a subir.",
-          "pubDate": "2026-12-27T21:55:09.000Z",
-          "source": "Página/12"
-        },
-        {
-          "title": "Menos empleos y menos empleadores",
-          "link": "https://www.pagina12.com.ar/2026/12/27/menos-empleos-y-menos-empleadores/",
-          "summary": "Los números cuentan la historia de su fracaso: 70.400 puestos privados formales menos y 8.425 empresas que bajaron la persiana.",
-          "pubDate": "2026-12-27T21:47:00.000Z",
-          "source": "Página/12"
-        },
-        {
-          "title": "Interna oficial: Bullrich apuntó contra la Aduana por el aumento del contrabando",
-          "link": "https://www.clarin.com/economia/interna-oficial-bullrich-apunto-aduana-aumento-contrabando_0_Sp6uZpjn6Y.html",
-          "summary": "Bullrich se reunió con 140 empresarios de CAME y legisladores aliados. Cuestionó la falta de control del contrabando y la caída del consumo.",
-          "pubDate": "2026-12-27T21:08:02.000Z",
-          "source": "Clarín"
         }
       ]
     },
@@ -217,74 +217,74 @@
       "label": "Mundo",
       "items": [
         {
-          "title": "La exclusión de Halleslevens del relato oficial y lo que revela sobre la lucha por la sucesión en Nicaragua",
-          "link": "https://www.infobae.com/nicaragua/2026/12/28/la-exclusion-de-halleslevens-del-relato-oficial-y-lo-que-revela-sobre-la-lucha-por-la-sucesion-en-nicaragua/",
-          "summary": "La ausencia del exvicepresidente en la conmemoración televisiva de una operación guerrillera que protagonizó expone las tensiones dentro de…",
-          "pubDate": "2026-12-28T02:28:02.000Z",
+          "title": "Detienen a conductor costarricense tras decomiso de 721 kilos de cocaína en Nicaragua",
+          "link": "https://www.infobae.com/nicaragua/2026/12/28/detienen-a-conductor-costarricense-tras-decomiso-de-721-kilos-de-cocaina-en-nicaragua/",
+          "summary": "Las autoridades informaron que detectaron irregularidades en la estructura metálica del remolque durante la inspección en la frontera.",
+          "pubDate": "2026-12-28T19:50:53.000Z",
           "source": "Infobae"
         },
         {
-          "title": "La Policía Nacional Civil de Guatemala rescata a hombre de un intento de linchamiento en Cuyotenango tras señalamiento por supuesta estafa",
-          "link": "https://www.infobae.com/guatemala/2026/12/28/la-policia-nacional-civil-de-guatemala-rescata-a-hombre-de-un-intento-de-linchamiento-en-cuyotenango-tras-senalamiento-por-supuesta-estafa/",
-          "summary": "El Ministerio de Desarrollo Social niega cualquier vínculo con el detenido por supuestas ayudas sociales. Un delegado de la cartera…",
-          "pubDate": "2026-12-28T02:25:23.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Deuda pública de El Salvador creció 6,1% en 2026 y llegó a $35.874 millones",
-          "link": "https://www.infobae.com/el-salvador/2026/12/28/deuda-publica-de-el-salvador-crecio-61-en-2026-y-llego-a-35874-millones/",
-          "summary": "El saldo divulgado por el Banco Central de Reserva aumentó USD 2.065,6 millones frente a diciembre de 2025 e incluye obligaciones externas,…",
-          "pubDate": "2026-12-28T02:24:15.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Fuerzas Armadas de Cuba han advertido que “la orden de alto el fuego no será dada jamás” ante posible intervención de EE.UU.",
-          "link": "https://www.infobae.com/cuba/2026/12/28/fuerzas-armadas-de-cuba-han-advertido-que-la-orden-de-alto-el-fuego-no-sera-dada-jamas-ante-posible-intervencion-de-eeuu/",
-          "summary": "Las fuerzas armadas cubanas emitieron la proclama el día de Navidad en Facebook, un día después de que Donald Trump anunciara que su…",
-          "pubDate": "2026-12-28T02:19:03.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Convocan a una movilización frente a la Embajada de Estados Unidos en rechazo a una eventual intervención en Cuba",
-          "link": "https://www.perfil.com/internacional/convocan-a-una-movilizacion-frente-a-la-embajada-de-estados-unidos-en-rechazo-a-una-eventual-intervencion-en-cuba-aiMc19c07jKC",
-          "summary": "Un grupo de militantes y dirigentes sociales, sindicales, culturales y políticos llamó a reunirse este lunes en la Casa de la Amistad…",
-          "pubDate": "2026-12-28T01:02:57.000Z",
+          "title": "De la captura de Maduro al bombardeo de La Habana: cómo escaló la ofensiva de Trump contra Cuba y qué puede pasar ahora",
+          "link": "https://www.perfil.com/internacional/de-la-captura-de-maduro-al-bombardeo-de-la-habana-como-escalo-la-ofensiva-de-trump-contra-cuba-y-que-puede-pasar-ahora-adVE04C1DLcb",
+          "summary": "Estados Unidos pasó de cortar el suministro energético de la isla y endurecer las sanciones a interceptar embarcaciones, desplegar fuerzas…",
+          "pubDate": "2026-12-28T19:49:04.000Z",
           "source": "Perfil"
         },
         {
-          "title": "Así sintió Victor Glover el despegue de Artemis II: “Es como si te lanzaras de espaldas desde un rascacielos”",
-          "link": "https://www.lanacion.com.ar/el-mundo/asi-sintio-victor-glover-el-despegue-de-artemis-ii-es-como-si-te-lanzaras-de-espaldas-desde-un-nid27122026/",
-          "summary": "El astronauta describió una de las sensaciones más extremas del reingreso a la Tierra; la tripulación también repasó los hitos de una…",
-          "pubDate": "2026-12-28T01:00:00.000Z",
-          "source": "La Nación"
+          "title": "Lula, Sheinbaum y Carney condenaron el ataque contra Cuba, mientras Milei y Colombia respaldaron a Trump",
+          "link": "https://www.perfil.com/internacional/lula-sheinbaum-y-carney-condenaron-el-ataque-contra-cuba-mientras-milei-y-colombia-respaldaron-a-trump-aQ1G01a3T9Yq",
+          "summary": "Brasil, México, Canadá y Uruguay cuestionaron la ofensiva militar estadounidense y reclamaron respeto por el derecho internacional.…",
+          "pubDate": "2026-12-28T19:47:58.000Z",
+          "source": "Perfil"
         },
         {
-          "title": "El presidente de Cuba se mostró dispuesto a negociar con Trump, pero advirtió: “Defenderemos nuestra soberanía si nos agreden”",
-          "link": "https://tn.com.ar/internacional/2026/12/27/tension-entre-estados-unidos-y-cuba-en-vivo-las-ultimas-noticias-sobre-una-inminente-intervencion-militar/",
-          "summary": "Miguel Díaz-Canel agradeció la solidaridad internacional con la isla y reiteró su disposición “invariable” de mantener una relación con…",
-          "pubDate": "2026-12-28T00:45:51.000Z",
+          "title": "El presidente de Cuba repudió el ataque de EE.UU. y adelantó: “Defenderemos nuestra soberanía e independencia”",
+          "link": "https://tn.com.ar/internacional/2026/12/28/tension-entre-estados-unidos-y-cuba-en-vivo-las-ultimas-noticias-de-hoy-lunes-28-de-diciembre/",
+          "summary": "Miguel Díaz-Canel brindó un mensaje al pueblo cubano tras el bombardeo contra el puerto de La Habana. Por su parte, el mandatario…",
+          "pubDate": "2026-12-28T19:46:38.000Z",
           "source": "TN"
         },
         {
-          "title": "La dictadura cubana secuestró al dirigente opositor Fernando Vázquez Guerra: se desconoce su paradero",
-          "link": "https://www.infobae.com/cuba/2026/12/28/agentes-de-seguridad-cubana-habrian-llegado-a-pedir-cervezas-para-enganar-y-arrestar-a-un-activista-cubano/",
-          "summary": "Fernando Vázquez Guerra fue detenido el 27 de diciembre mediante una trampa tendida en la puerta de su propia casa. Su esposa denunció el…",
-          "pubDate": "2026-12-28T00:44:19.000Z",
+          "title": "Putin reconoció que el misil que sobrevoló Finlandia era ruso, pero lo atributó a un “fallo técnico”",
+          "link": "https://www.lanacion.com.ar/el-mundo/putin-reconocio-que-el-misil-que-sobrevolo-finlandia-era-ruso-pero-lo-atributo-a-un-fallo-tecnico-nid28122026/",
+          "summary": "El proyectil, un misil de crucero Kh-101, fue derribado por la fuerza aérea finlandesa el 23 de diciembre",
+          "pubDate": "2026-12-28T19:45:52.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington",
+          "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026/",
+          "summary": "El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos",
+          "pubDate": "2026-12-28T19:40:00.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Quién es Marco Rubio, el hombre detrás de la cruzada de Trump contra el régimen cubano",
+          "link": "https://www.lanacion.com.ar/el-mundo/quien-es-marco-rubio-el-hombre-detras-de-la-cruzada-de-trump-contra-el-regimen-cubano-nid28122026/",
+          "summary": "Hijo de inmigrantes, el exrival del presidente estadounidense ganó influencia hasta convertirse en el primer latino en ocupar la secretaría…",
+          "pubDate": "2026-12-28T19:35:56.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Designada presidencial de Honduras advierte que ministros podrían salir del Gobierno sino cumplen metas y promete generación de empleo en 2027",
+          "link": "https://www.infobae.com/honduras/2026/12/28/designada-presidencial-de-honduras-advierte-que-ministros-podrian-salir-del-gobierno-sino-cumplen-metas-y-promete-generacion-de-empleo-en-2027/",
+          "summary": "María Antonieta Mejía aseguró que los integrantes del gabinete tienen sus renuncias firmadas y que el presidente Nasry Asfura evaluará su…",
+          "pubDate": "2026-12-28T19:25:00.000Z",
           "source": "Infobae"
         },
         {
-          "title": "Amazon Web Services instalará infraestructura tecnológica en Panamá e iniciará operaciones en marzo de 2027",
-          "link": "https://www.infobae.com/panama/2026/12/28/amazon-web-services-instalara-infraestructura-tecnologica-en-panama-e-iniciara-operaciones-en-marzo-de-2027/",
-          "summary": "La mayor proveedora mundial de servicios de computación en la nube participará en la modernización digital del Estado y permitirá almacenar…",
-          "pubDate": "2026-12-28T00:31:28.000Z",
+          "title": "Guatemala roza los 72 mil retornados desde Estados Unidos y México al cierre de 2026",
+          "link": "https://www.infobae.com/guatemala/2026/12/28/guatemala-roza-los-72-mil-retornados-desde-estados-unidos-y-mexico-al-cierre-de-2026/",
+          "summary": "Las personas retornadas ingresaron a Guatemala mayoritariamente en vuelos procedentes de Estados Unidos durante 2026. La vía aérea trasladó…",
+          "pubDate": "2026-12-28T19:20:51.000Z",
           "source": "Infobae"
         },
         {
-          "title": "La red de persecución del régimen de Ortega que siguió a los exiliados nicaragüenses hasta Costa Rica y dejó muertos y heridos",
-          "link": "https://www.infobae.com/costa-rica/2026/12/28/la-red-de-persecucion-del-regimen-de-ortega-que-siguio-a-los-exiliados-nicaraguenses-hasta-costa-rica-y-dejo-muertos-y-heridos/",
-          "summary": "Más de 250 casos documentados, una lista con 15 \"objetivos a eliminar\" y ataques armados en suelo costarricense. Lo que Human Rights Watch…",
-          "pubDate": "2026-12-28T00:30:56.000Z",
-          "source": "Infobae"
+          "title": "Cronología del ataque de Trump a Cuba: ¿el comienzo de una escalada militar o el primer paso hacia una negociación forzada?",
+          "link": "https://tn.com.ar/internacional/2026/12/28/cronologia-del-ataque-de-trump-a-cuba-el-comienzo-de-una-escalada-militar-o-el-primer-paso-hacia-una-negociacion-forzada/",
+          "summary": "La ofensiva llegó luego de meses de amenazas del mandatario republicano. El bombardeo al puerto de La Habana abrió un escenario de…",
+          "pubDate": "2026-12-28T19:12:47.000Z",
+          "source": "TN"
         }
       ]
     },
@@ -293,74 +293,74 @@
       "label": "Sociedad",
       "items": [
         {
-          "title": "Horror en Posadas: discutió con su pareja, arrojó al piso a sus mellizos prematuros de un mes y ambos murieron",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/27/horror-en-posadas-arrojo-al-piso-a-sus-mellizos-prematuros-de-un-mes-mato-a-uno-y-dejo-a-la-otra-en-grave-estado/",
-          "summary": "El acusado tiene 24 años y fue detenido tras la denuncia de su pareja. Según la mujer, el ataque ocurrió durante una discusión por la falta…",
-          "pubDate": "2026-12-28T01:39:27.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Prevén fuertes multas: empiezan este lunes los controles con drones en rutas bonaerenses a la costa",
-          "link": "https://www.lanacion.com.ar/sociedad/preven-fuertes-multas-empiezan-este-lunes-los-controles-con-drones-en-rutas-bonaerenses-a-la-costa-nid27122026/",
-          "summary": "Una falta muy grave puede costar $2,8 millones, equivalente a unos diez y hasta 15 días de alojamiento para una familia tipo en un…",
-          "pubDate": "2026-12-28T01:29:06.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "El mapa de la deuda tiene nombre de mujer",
-          "link": "https://www.pagina12.com.ar/2026/12/28/el-mapa-de-la-deuda-tiene-nombre-de-mujer/",
-          "summary": "Casi 11 millones de mujeres tienen deudas registradas, un 7,5% más que los varones. Los datos de desprenden de un mapa interactivo…",
-          "pubDate": "2026-12-28T01:11:00.000Z",
-          "source": "Página/12"
-        },
-        {
-          "title": "Pasado, deseo y temor en un mismo instante: el momento que Gabriel Rolón considera irrepetible",
-          "link": "https://www.lanacion.com.ar/sociedad/pasado-deseo-y-temor-en-un-mismo-instante-el-momento-que-gabriel-rolon-considera-irrepetible-nid27122026/",
-          "summary": "El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un…",
-          "pubDate": "2026-12-28T01:00:00.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "Un hombre de 34 años murió ahogado tras caer a un río, en Córdoba",
-          "link": "https://www.infobae.com/sociedad/2026/12/28/un-hombre-de-34-anos-murio-ahogado-tras-caer-a-un-rio-en-cordoba/",
-          "summary": "Con esta víctima ya eran 10 las personas que perdieron la vida en ríos de la provincia desde octubre. La Policía provincial informó que…",
-          "pubDate": "2026-12-28T00:44:19.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Un jardinero explica: “Regar las plantas todos los días puede ser el motivo por el que sus hojas se ponen amarillas”",
-          "link": "https://tn.com.ar/sociedad/jardineria/2026/12/27/un-jardinero-explica-regar-las-plantas-todos-los-dias-puede-ser-el-motivo-por-el-que-sus-hojas-se-ponen-amarillas/",
-          "summary": "El exceso de agua puede afectar las raíces e impedir que la planta absorba los nutrientes. Antes de volver a usar la regadera, hay algunas…",
-          "pubDate": "2026-12-28T00:35:43.000Z",
-          "source": "TN"
-        },
-        {
-          "title": "El noreste del país está bajo el agua",
-          "link": "https://www.pagina12.com.ar/2026/12/28/el-noreste-del-pais-esta-bajo-el-agua/",
-          "summary": "La crecida de los ríos Paraná y Paraguay, sumada a las precipitaciones y tormentas intensas que azotaron la región noreste del país,…",
-          "pubDate": "2026-12-28T00:19:05.000Z",
-          "source": "Página/12"
-        },
-        {
-          "title": "La conmovedora carta de una niña a Lionel Messi por las inundaciones en Corrientes y la respuesta del astro",
-          "link": "https://www.lanacion.com.ar/sociedad/la-conmovedora-carta-de-una-nina-a-lionel-messi-por-las-inundaciones-en-corrientes-y-la-respuesta-nid27122026/",
-          "summary": "Antonella García, de 11 años, compartió un mensaje en Facebook antes de Navidad en el que relató las difíciles condiciones en las que…",
-          "pubDate": "2026-12-28T00:17:21.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "Messi respondió el pedido de una nena correntina y enviará ayuda a los afectados por las inundaciones",
-          "link": "https://www.perfil.com/sociedad/messi-respondio-el-pedido-de-una-nena-correntina-y-enviara-ayuda-a-los-afectados-por-las-inundaciones-afA1x5T1sgw4",
-          "summary": "El capitán de la Selección argentina se comunicó con la familia de Antonella García, de 11 años, quien le había escrito para pedir…",
-          "pubDate": "2026-12-28T00:13:16.000Z",
+          "title": "Denuncian la depredación que la pesca de arrastre produce en el Mar Argentino",
+          "link": "https://www.perfil.com/sociedad/denuncian-la-depredacion-que-la-pesca-de-arrastre-produce-en-el-mar-argentino-aEbm90W0Nuna",
+          "summary": "Si bien ocupa el 36 % del territorio nacional, apenas el 12 % tiene alguna categoría de protección. Este método, que aplican muchas…",
+          "pubDate": "2026-12-28T19:54:58.000Z",
           "source": "Perfil"
         },
         {
-          "title": "“Fue un susto enorme”: el relato del papá de la nena de 3 años herida por una bala perdida durante los festejos de Navidad",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/fue-un-susto-enorme-el-relato-del-papa-de-la-nena-de-3-anos-herida-por-una-bala-perdida-durante-los-festejos-de-navidad/",
-          "summary": "Yoseline Ailín Correa continúa internada en terapia intensiva, aunque ya respira por sus propios medios. Su padre, Carlos, recordó los…",
-          "pubDate": "2026-12-28T00:12:51.000Z",
+          "title": "Las claves del fallo contra “La Toretto”: por qué recibió 10 años de prisión y seguirá bajo arresto domiciliario",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/las-claves-del-fallo-contra-la-toretto-por-que-recibio-10-anos-de-prision-y-seguira-bajo-arresto-domiciliario/",
+          "summary": "El tribunal fijó una pena que coincide con la solicitada por la fiscalía y ordenó colocarle una tobillera electrónica. Qué circunstancias…",
+          "pubDate": "2026-12-28T19:44:45.000Z",
           "source": "Infobae"
+        },
+        {
+          "title": "“Se frenó la música y empezaron los gritos”: habló el amigo del joven que desapareció en una fiesta en barco en Tigre",
+          "link": "https://tn.com.ar/sociedad/2026/12/28/se-freno-la-musica-y-empezaron-los-gritos-hablo-el-amigo-del-joven-que-desaparecio-en-una-fiesta-en-barco-en-tigre/",
+          "summary": "Facundo Herrera tiene 22 años y desapareció luego de caer al río durante un festejo con sus compañeros de trabajo.",
+          "pubDate": "2026-12-28T19:38:37.000Z",
+          "source": "TN"
+        },
+        {
+          "title": "Investigan a dos amigos del estudiante de la UTN Córdoba acusado de hackear 1400 cuentas de mujeres jóvenes",
+          "link": "https://www.lanacion.com.ar/sociedad/investigan-a-dos-amigos-del-estudiante-de-la-utn-cordoba-acusado-de-hackear-1400-cuentas-de-mujeres-nid28122026/",
+          "summary": "Todavía no están imputados; el ataque tuvo como víctimas, en su mayoría, a alumnas universitarias; analizan qué pasó con las imágenes",
+          "pubDate": "2026-12-28T19:34:15.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Mariona Fuster, psicóloga: “Las personas que no saben decir ‘no’ son abnegadas y necesitan encajar en la sociedad”",
+          "link": "https://tn.com.ar/sociedad/2026/12/28/mariona-fuster-psicologa-las-personas-que-no-saben-decir-no-son-abnegadas-y-necesitan-encajar-en-la-sociedad/",
+          "summary": "La especialista explicó qué características comparten quienes tienen dificultades para poner límites, cómo afecta este comportamiento a las…",
+          "pubDate": "2026-12-28T19:23:40.000Z",
+          "source": "TN"
+        },
+        {
+          "title": "“La Toretto” fue condenada a 10 años de prisión por atropellar y matar a Walter Armand",
+          "link": "https://www.perfil.com/sociedad/la-toretto-fue-condenada-a-10-anos-de-prision-por-atropellar-y-matar-a-walter-armand-aTFjp0M1RkSD",
+          "summary": "El Tribunal Oral en lo Criminal N° 2 de La Plata encontró a Felicitas Alvite culpable de homicidio simple con dolo eventual por atropellar…",
+          "pubDate": "2026-12-28T19:14:05.000Z",
+          "source": "Perfil"
+        },
+        {
+          "title": "Lo buscaban por un doble crimen sicario en Florencio Varela: cayó por buscar trabajo en blanco",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/lo-buscaban-por-un-doble-crimen-sicario-en-florencio-varela-cayo-por-buscar-trabajo-en-blanco/",
+          "summary": "La División Homicidios de la PFA capturó a Elvio Centurión Sosa, buscado por los asesinatos de Ariel Macchi y Franco Herrera, cometidos en…",
+          "pubDate": "2026-12-28T19:13:04.000Z",
+          "source": "Infobae"
+        },
+        {
+          "title": "Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas severas y acumulados destacados en todas estas provincias de la Argentina",
+          "link": "https://www.lanacion.com.ar/sociedad/llega-un-brusco-cambio-de-tiempo-antes-de-ano-nuevo-alerta-por-inestabilidad-tormentas-severas-y-nid28122026/",
+          "summary": "El avance de un frente frío modificará las condiciones durante los últimos días de diciembre; qué regiones recibirán las lluvias más…",
+          "pubDate": "2026-12-28T19:12:30.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Daniel López Rosetti explicó en detalle por qué llegamos tan cansados a fin de año y cómo podemos atenuar ese desgaste",
+          "link": "https://www.lanacion.com.ar/sociedad/daniel-lopez-rosetti-explico-como-bajar-el-estres-despues-de-una-jornada-intensa-de-trabajo-nid28122026/",
+          "summary": "El especialista en estrés visitó los estudios de LN+, donde explicó las causas del agotamiento y cómo impacta en la vida cotidiana;…",
+          "pubDate": "2026-12-28T19:12:27.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Gabriel Rolón ahonda en el costado menos visible de la esperanza: cuándo confiar en que algo suceda puede dejar en suspenso lo que deseamos",
+          "link": "https://www.lanacion.com.ar/sociedad/gabriel-rolon-examina-el-costado-menos-visible-de-la-esperanza-cuando-confiar-en-que-algo-suceda-nid27122026/",
+          "summary": "En una entrevista para LA NACION, el psicólogo analizó la complejidad de los vínculos, la resignificación del presente y el peligro de…",
+          "pubDate": "2026-12-28T19:10:12.000Z",
+          "source": "La Nación"
         }
       ]
     },
@@ -369,73 +369,73 @@
       "label": "Deportes",
       "items": [
         {
-          "title": "El representante de Álex Arce habló por primera vez del supuesto interés de River Plate por contratarlo",
-          "link": "https://www.infobae.com/deportes/2026/12/28/el-representante-de-alex-arce-hablo-por-primera-vez-del-supuesto-interes-de-river-plate-por-contratarlo/",
-          "summary": "El apoderado del delantero paraguayo se refirió a los rumores que lo vinculan con el Millonario y blanqueó que hubo un llamado informal",
-          "pubDate": "2026-12-28T02:33:38.000Z",
+          "title": "Show de Colapinto en el Festival de Goodwood: el dato clave sobre su futuro y la frase que encendió la previa de Argentina-Inglaterra",
+          "link": "https://www.infobae.com/deportes/2026/07/12/show-de-colapinto-en-el-festival-de-la-velocidad-de-goodwood-de-la-frase-sobre-su-futuro-a-encender-la-previa-de-argentina-inglaterra/",
+          "summary": "El piloto de Alpine deleitó al público en el evento de velocidad más importante del mundo de vehículos clásicos. La sorpresa del jefe de…",
+          "pubDate": "2026-12-28T19:54:32.000Z",
           "source": "Infobae"
         },
         {
-          "title": "Aseguran que la Selección argentina usará una camiseta en homenaje a los campeones del Mundial de 1978 en la próxima Copa América",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/27/aseguran-que-la-seleccion-argentina-usara-una-camiseta-en-homenaje-a-los-campeones-del-mundial-de-1978-en-la-proxima-copa-america/",
-          "summary": "Los rumores llegaron a los fanáticos y los diseños se popularizaron en las redes sociales. Por el momento no hay ninguna confirmación…",
-          "pubDate": "2026-12-28T02:09:36.000Z",
-          "source": "TN"
-        },
-        {
-          "title": "La enérgica arenga en español de Gabriel Heinze a los defensores del Arsenal antes del empate ante Crystal Palace",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/27/la-energica-arenga-en-espanol-de-gabriel-heinze-a-los-defensores-del-arsenal-antes-del-empate-ante-crystal-palace/",
-          "summary": "El Gringo es una parte importante del cuerpo técnico de Mikel Arteta en los Gunners con un rol clave.",
-          "pubDate": "2026-12-28T02:06:03.000Z",
-          "source": "TN"
-        },
-        {
-          "title": "La nueva estrella que compró Palmeiras para reforzar su ataque de cara a la Recopa Sudamericana ante Boca Juniors",
-          "link": "https://www.infobae.com/deportes/2026/12/28/la-nueva-estrella-que-compro-palmeiras-para-reforzar-su-ataque-de-cara-a-la-recopa-sudamericana-ante-boca-juniors/",
-          "summary": "El campeón de la Copa Libertadores sumó a un delantero versátil para afrontar la serie internacional contra el conjunto argentino",
-          "pubDate": "2026-12-28T01:56:12.000Z",
+          "title": "“Hace ruido”: la sentencia de Leandro Paredes sobre la eliminación de Brasil del Mundial y su mensaje para Neymar",
+          "link": "https://www.infobae.com/deportes/2026/07/06/hace-ruido-la-sentencia-de-leandro-paredes-sobre-la-eliminacion-de-brasil-del-mundial-y-su-mensaje-para-neymar/",
+          "summary": "En la previa del choque contra Egipto, el mediocampista de la selección argentina se refirió a la derrota de la Verdeamarela",
+          "pubDate": "2026-12-28T19:51:13.000Z",
           "source": "Infobae"
         },
         {
-          "title": "Manchester United respira: venció a Nottingham Forest, salió del descenso y le dio un alivio a Mauricio Pochettino",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/manchester-united-respira-vencio-a-nottingham-forest-salio-del-descenso-y-le-dio-un-alivio-a-nid27122026/",
-          "summary": "Con goles de Youri Tielemans y Marcus Rashford, el equipo de Old Trafford se impuso por 2 a 0 y abandonó los últimos tres puestos de la…",
-          "pubDate": "2026-12-28T01:54:55.000Z",
+          "title": "El contrato de Mauro Zárate con Lazio, a revisión por la agencia italiana de impuestos",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/el-contrato-de-mauro-zarate-con-lazio-a-revision-por-la-agencia-italiana-de-impuestos-nid28122026/",
+          "summary": "",
+          "pubDate": "2026-12-28T19:50:45.000Z",
           "source": "La Nación"
         },
         {
-          "title": "Un caso insólito: fue subcampeón olímpico, se olvidaron de anotarlo y no jugará el primer Grand Slam de 2027",
-          "link": "https://www.lanacion.com.ar/autos/electricos/un-caso-insolito-fue-subcampeon-olimpico-se-olvidaron-de-anotarlo-y-no-jugara-el-primer-grand-slam-nid25122026/",
-          "summary": "No es la primera vez que ocurre un hecho semejante con un protagonista del ATP Tour",
-          "pubDate": "2026-12-28T01:47:35.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "Lanús rompe la veda de hinchas visitantes: venderá entradas durante todo el torneo Apertura",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/lanus-rompe-la-veda-de-hinchas-visitantes-vendera-entradas-durante-todo-el-torneo-apertura-nid27122026/",
-          "summary": "Lo anunció el presidente Nicolás Russo, para cubrir las pérdidas que le significa abrir el estadio la Fortaleza",
-          "pubDate": "2026-12-28T01:29:03.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "Escándalo en Turquía: fanáticos prendieron bengalas en un estadio cerrado y se suspendió la final del torneo de básquet femenino",
-          "link": "https://tn.com.ar/deportes/basquetbol/2026/12/27/escandalo-en-turquia-fanaticos-prendieron-bengalas-en-un-estadio-cerrado-y-se-suspendio-la-final-del-torneo-de-basquet-femenino/",
-          "summary": "Los hinchas de Galatasaray y Fenerbahce casi prenden fuego el piso de la cancha. Los incidentes obligaron a desalojar el lugar.",
-          "pubDate": "2026-12-28T00:14:17.000Z",
-          "source": "TN"
-        },
-        {
-          "title": "El inesperado “problema a tres bandas” de Franco Mastantuono que lo puede llevar a cambiar de club: el conflicto con su entrenador",
-          "link": "https://www.infobae.com/deportes/2026/12/28/el-inesperado-problema-a-tres-bandas-de-franco-mastantuono-que-lo-puede-llevar-a-cambiar-de-club-el-conflicto-con-su-entrenador/",
-          "summary": "El argentino no encontró el rendimiento que esperaba y el técnico de la Fiorentina le pide más compromiso defensivo",
-          "pubDate": "2026-12-28T00:10:29.000Z",
+          "title": "Los detalles del contrato que Ferrari le ofrece a Christian Horner: las impactantes cifras y su rol en la pelea Leclerc-Hamilton",
+          "link": "https://www.infobae.com/deportes/2026/12/28/los-detalles-del-contrato-que-ferrari-le-ofrece-a-christian-horner-las-impactantes-cifras-y-su-rol-en-la-pelea-leclerc-hamilton/",
+          "summary": "La escudería italiana analiza una propuesta para que el ex jefe de Red Bull asuma la dirección deportiva, mientras se definen las…",
+          "pubDate": "2026-12-28T19:44:24.000Z",
           "source": "Infobae"
         },
         {
-          "title": "Tras el dardo de Lula, Vinícius compartió un álbum con su exigente entrenamiento: el video viral del “picadito” en la playa",
-          "link": "https://www.infobae.com/deportes/2026/12/28/tras-el-dardo-de-lula-vinicius-compartio-un-album-con-su-exigente-entrenamiento-el-video-viral-del-picadito-en-la-playa/",
-          "summary": "La estrella del Real Madrid mantiene su puesta a punto y también se permite compartir momentos distendidos lejos de la competencia oficial",
-          "pubDate": "2026-12-28T00:09:48.000Z",
+          "title": "Una leyenda del fútbol visitó el Glaciar Perito Moreno tras la despedida de Tevez y compartió increíbles fotos del viaje",
+          "link": "https://www.perfil.com/deportes/una-leyenda-del-futbol-visito-el-glaciar-perito-moreno-tras-la-despedida-de-carlos-tevez-a50-aHbzv4e0C1hp",
+          "summary": "El arquero neerlandés Edwin van der Sar visitó el país para sumarse a la despedida y aprovechó su paso por Argentina para realizar turismo.…",
+          "pubDate": "2026-12-28T19:42:17.000Z",
+          "source": "Perfil"
+        },
+        {
+          "title": "El futuro de Franco Mastantuono: sin continuidad en Fiorentina, aparece el posible regreso a Real Madrid",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/el-futuro-de-franco-mastantuono-sin-continuidad-en-fiorentina-aparece-el-posible-regreso-a-real-nid28122026/",
+          "summary": "El director deportivo italiano se refirió al momento del volante argentino",
+          "pubDate": "2026-12-28T19:39:32.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Chapa Retegui reveló que padece cáncer",
+          "link": "https://www.pagina12.com.ar/2026/12/28/chapa-retegui-revelo-que-padece-cancer/",
+          "summary": "El coach campeón del mundo con Las Leonas y olímpico con Los Leones contó que peleará contra la enfermedad: “Para atrás, ni para tomar…",
+          "pubDate": "2026-12-28T19:38:33.000Z",
+          "source": "Página/12"
+        },
+        {
+          "title": "El deporte argentino no para de sorprender",
+          "link": "https://www.pagina12.com.ar/2026/12/28/el-deporte-argentino-no-para-de-sorprender-2/",
+          "summary": "Las Leonas volvieron a lo más alto, el básquet recuperó su lugar mundialista y la natación brilló con múltiples récords y medallas. La…",
+          "pubDate": "2026-12-28T19:36:53.000Z",
+          "source": "Página/12"
+        },
+        {
+          "title": "Un jugador de primera división fue imputado tras un accidente de tránsito: qué pasó y cómo sigue la investigación",
+          "link": "https://www.perfil.com/deportes/un-jugador-de-primera-division-fue-imputado-tras-un-accidente-de-transito-que-paso-y-como-sigue-la-investigacion-aXFTM6p4ChTn",
+          "summary": "El exmediocampista de Unión chocó con su camioneta contra una motocicleta en General Pico. Los dos ocupantes del vehículo menor fueron…",
+          "pubDate": "2026-12-28T19:29:46.000Z",
+          "source": "Perfil"
+        },
+        {
+          "title": "Nacional de Uruguay ofertó por un ex Bayern y PSG que ganó la Euro con Cristiano Ronaldo: “Lo sabíamos cuatro personas y se filtró”",
+          "link": "https://www.infobae.com/deportes/2026/12/28/nacional-de-uruguay-oferto-por-un-ex-bayern-y-psg-que-gano-la-euro-con-cristiano-ronaldo-lo-sabiamos-cuatro-personas-y-se-filtro/",
+          "summary": "El Bolso amenaza con sacudir la ventana de transferencias con una figura de 29 años: “Es más joven que Paredes y mirá la diferencia que…",
+          "pubDate": "2026-12-28T19:25:56.000Z",
           "source": "Infobae"
         }
       ]
@@ -445,73 +445,73 @@
       "label": "Espectáculos",
       "items": [
         {
-          "title": "Brilla en la actuación, pero decidió dar un giro y abrió un restaurant que eligen las figuras en Madrid: el gran paso que dio Matías Mayer",
-          "link": "https://www.perfil.com/entretenimiento/brilla-en-la-actuacion-pero-decidio-dar-un-giro-y-abrio-un-restaurant-que-eligen-las-figuras-en-madrid-el-gran-paso-que-dio-matias-mayer-av9BS1Z7sJkE",
-          "summary": "El actor argentino se asoció con amigos para inaugurar un nuevo emprendimiento. Leer más",
-          "pubDate": "2026-12-28T02:40:42.000Z",
+          "title": "Tras la muerte de su abuela, Manuela Viale la despidió con un desgarrador mensaje: \"Nos dejaste a todos un poco perdidos\"",
+          "link": "https://www.perfil.com/entretenimiento/tras-la-muerte-de-su-abuela-manuela-viale-la-despidio-con-un-desgarrador-mensaje-nos-dejaste-a-todos-un-poco-perdidos-arK0z3z2J1bI",
+          "summary": "Junto a varias imágenes, la actriz le dedicó un conmovedor posteo a su familiar. Leer más",
+          "pubDate": "2026-12-28T19:51:05.000Z",
           "source": "Perfil"
         },
         {
-          "title": "Uma Thurman, a pura belleza al natural en Punta del Este: look relajado, parador y buena compañía",
-          "link": "https://www.infobae.com/teleshow/2026/12/28/uma-thurman-a-pura-belleza-al-natural-en-punta-del-este-look-relajado-parador-y-buena-compania/",
-          "summary": "La actriz de Kill Bill pasó un día en la playa sin escolta ni maquillaje junto a un caballero. Las fotos de Teleshow",
-          "pubDate": "2026-12-28T02:37:21.000Z",
-          "source": "Infobae"
+          "title": "Horóscopo de la última semana de 2026: qué le espera a cada signo antes de empezar el nuevo año",
+          "link": "https://www.perfil.com/entretenimiento/horoscopo-de-la-ultima-semana-de-2026-que-le-espera-a-cada-signo-antes-de-empezar-el-nuevo-ano-aVM5p6R1X8y9",
+          "summary": "Leer más",
+          "pubDate": "2026-12-28T19:39:09.000Z",
+          "source": "Perfil"
         },
         {
-          "title": "Miriam Lanzoni se cansó del contenedor de basura que le dejaban en la puerta y lo corrió con su camioneta: “La gente es mugrienta”",
-          "link": "https://tn.com.ar/show/famosos/2026/12/27/miriam-lanzoni-se-canso-del-contenedor-de-basura-que-le-dejaban-en-la-puerta-y-lo-corrio-con-su-camioneta-la-gente-es-mugrienta/",
-          "summary": "La actriz perdió la paciencia al ver que había residuos en la entrada a su casa y decidió resolver el problema por su cuenta. Descalza y…",
-          "pubDate": "2026-12-28T02:14:33.000Z",
+          "title": "Guido Kaczka habló sobre el trasplante de riñón de Jimena Barón: “Estoy completamente impresionado”",
+          "link": "https://www.lanacion.com.ar/espectaculos/personajes/guido-kaczka-hablo-sobre-el-trasplante-de-rinon-de-jimena-baron-estoy-completamente-impresionado-nid28122026/",
+          "summary": "El conductor, que trabajó este año con la actriz y cantante en Este es mi sueño, se mostró sorprendido por la noticia y reveló que nunca…",
+          "pubDate": "2026-12-28T19:35:17.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Flavio Mendoza paseó a su hijo en un cuatriciclo sin casco, lo grabó y recibió una lluvia de críticas",
+          "link": "https://www.lanacion.com.ar/espectaculos/flavio-mendoza-paseo-a-su-hijo-en-un-cuatriciclo-sin-casco-lo-grabo-y-recibio-una-lluvia-de-criticas-nid28122026/",
+          "summary": "El productor compartió en las redes sociales un video de un paseo por las dunas; se pudo ver cómo Dionisio viajaba en la parte delantera…",
+          "pubDate": "2026-12-28T19:35:11.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Sara Stewart Brown reveló los detalles del encuentro que tuvo con Jimena Barón antes del trasplante de riñón",
+          "link": "https://tn.com.ar/show/famosos/2026/12/28/sara-stewart-brown-revelo-los-detalles-del-encuentro-que-tuvo-con-jimena-baron-antes-del-trasplante-de-rinon/",
+          "summary": "La exesposa de Jorge Lanata contó qué quería saber la cantante antes de operarse. Además, recordó el trasplante cruzado en el que fue…",
+          "pubDate": "2026-12-28T19:09:04.000Z",
           "source": "TN"
         },
         {
-          "title": "Así son las vacaciones de Luly Drozdek en Punta del Este junto a su marido Hernán Nisenbaum y su hija Delfina",
-          "link": "https://www.perfil.com/entretenimiento/asi-son-las-vacaciones-de-luly-drozdek-en-punta-del-este-junto-a-su-marido-hernan-nisenbaum-y-su-hija-delfina-am2PM3A9DzPq",
-          "summary": "La actriz y autora de la película \"La Navidad de la familia García\" disfruta de unos días de descanso, playa y mar en la costa uruguaya…",
-          "pubDate": "2026-12-28T01:55:48.000Z",
-          "source": "Perfil"
-        },
-        {
-          "title": "Las mejores fotos de las vacaciones de Mario Massaccesi en Portugal: de la procesión de la Virgen de Fátima a las casitas a rayas",
-          "link": "https://www.perfil.com/entretenimiento/las-mejores-fotos-de-las-vacaciones-de-mario-massaccesi-en-portugal-de-la-procesion-de-la-virgen-de-fatima-a-las-casitas-a-rayas-aHkBZ1W6LmNh",
-          "summary": "El periodista eligió el país europeo para celebrar la Navidad y recorrer Lisboa, el Santuario de Fátima y los canales de Aveiro entre…",
-          "pubDate": "2026-12-28T01:52:43.000Z",
-          "source": "Perfil"
-        },
-        {
-          "title": "Florencia Lattanzio y Camilota protagonizaron una fuerte pelea en \"Atrapados\"",
-          "link": "https://www.perfil.com/entretenimiento/florencia-lattanzio-y-camilota-protagonizaron-una-fuerte-pelea-en-atrapados-aqtUL9K0Mk4h",
-          "summary": "En las redes piden expulsión para ambas participantes al haberse involucrado en una pelea física. Leer más",
-          "pubDate": "2026-12-28T01:46:21.000Z",
-          "source": "Perfil"
-        },
-        {
-          "title": "Nazarena Vélez contó el problema de salud que sufrió antes del estreno de su obra en Carlos Paz: “Colorada como un tomate”",
-          "link": "https://www.infobae.com/teleshow/2026/12/28/nazarena-velez-conto-el-problema-de-salud-que-sufrio-durante-el-estreno-de-su-obra-en-carlos-paz-ayer-tenia-la-cara-asi/",
-          "summary": "La actriz sufrió una reacción alérgica el mismo día del debut de Vecinos en peligro, su nueva comedia en Villa Carlos Paz. Qué fue lo que…",
-          "pubDate": "2026-12-28T01:43:45.000Z",
+          "title": "Juan Alberto Mateyko contó cómo atraviesa Emanuel Ortega su separación de Julieta Prandi: \"Una etapa maravillosa\"",
+          "link": "https://www.infobae.com/teleshow/2026/12/28/juan-alberto-mateyko-conto-como-atraviesa-emanuel-ortega-su-separacion-de-julieta-prandi-una-etapa-maravillosa/",
+          "summary": "El locutor, amigo íntimo de la familia, reveló lo que le confió Evangelina Salazar sobre el presente del cantante antes de las fiestas y…",
+          "pubDate": "2026-12-28T19:00:13.000Z",
           "source": "Infobae"
         },
         {
-          "title": "“Ya me operaron”: Ana Rosenfeld sufrió una caída en Punta del Este",
-          "link": "https://www.infobae.com/teleshow/2026/12/27/ya-me-operaron-ana-rosenfeld-sufrio-una-caida-en-punta-del-este/",
-          "summary": "La abogada publicó una foto desde el hospital que despertó preocupación entre sus seguidores y, tras la intervención, en diálogo con…",
-          "pubDate": "2026-12-28T00:52:05.000Z",
-          "source": "Infobae"
+          "title": "Así es la familia de Carlos \"Chapa\" Retegui: de los dos hijos que triunfan en el mundo a la mujer que lo acompañó",
+          "link": "https://www.perfil.com/entretenimiento/asi-es-la-familia-de-carlos-chapa-retegui-de-los-dos-hijos-que-triunfan-en-el-mundo-a-la-mujer-que-lo-acompano-aLNAM4n3g04o",
+          "summary": "El entrenador forjó un clan unido por el deporte junto a Mateo y Micaela, quienes brillan en el plano internacional, y a María Grandoli, la…",
+          "pubDate": "2026-12-28T18:59:10.000Z",
+          "source": "Perfil"
         },
         {
-          "title": "La furia de Miriam Lanzoni con sus vecinos por un contenedor de basura: “La gente es muy mugrienta”",
-          "link": "https://www.infobae.com/teleshow/2026/12/28/la-furia-de-miriam-lanzoni-con-sus-vecinos-por-un-contenedor-de-basura-la-gente-es-muy-mugrienta/",
-          "summary": "La actriz explicó que alguien había movido el basurero de su lugar original y que eso dejó sin espacio para reubicarlo. Sin calzado y…",
-          "pubDate": "2026-12-28T00:48:12.000Z",
-          "source": "Infobae"
+          "title": "Laura Laprida, la hija de la Trilliza de Oro, María Eugenia, se fue a Países Bajos y mostró los días con su hijo y su pareja",
+          "link": "https://www.perfil.com/entretenimiento/laura-laprida-la-hija-de-la-trilliza-de-oro-maria-eugenia-se-fue-a-paises-bajos-y-mostro-los-dias-con-su-hijo-y-su-pareja-aR6hw4M9N6lN",
+          "summary": "La actriz pasó unas fiestas íntimas, y enamoró a sus seguidores con las postales. Leer más",
+          "pubDate": "2026-12-28T18:56:37.000Z",
+          "source": "Perfil"
         },
         {
-          "title": "Marta Fort habló sobre la interna familiar que protagoniza con Rocío Marengo",
-          "link": "https://www.perfil.com/entretenimiento/marta-fort-hablo-sobre-la-interna-familiar-que-protagoniza-con-rocio-marengo-aWd8O6b2pfwV",
-          "summary": "La joven estuvo en Puro Show y no dudó en referirse a los rumores que la rodearon. Leer más",
-          "pubDate": "2026-12-28T00:47:28.000Z",
+          "title": "Mora Calabrese, la esposa de Abel Pintos, cumplió 39 años: de la previa con Harry Potter al mate en la cama para festejar",
+          "link": "https://www.perfil.com/entretenimiento/mora-calabrese-la-esposa-de-abel-pintos-cumplio-39-anos-de-la-previa-con-harry-potter-al-mate-en-la-cama-para-festejar-aWwsy7q9yRou",
+          "summary": "Entre actividades cotidianas y mensajes de su entorno, la empresaria disfrutó de una fecha cargada de dedicatorias especiales. Leer más",
+          "pubDate": "2026-12-28T18:56:34.000Z",
+          "source": "Perfil"
+        },
+        {
+          "title": "Sonsoles, la ahijada de Sandra Mihanovich, habló del trasplante de Jimena Barón: \"No es una vida fácil, la verdad\"",
+          "link": "https://www.perfil.com/entretenimiento/sonsoles-la-ahijada-de-sandra-mihanovich-hablo-del-trasplante-de-jimena-baron-no-es-una-vida-facil-la-verdad-aQBvw0F4M2Kc",
+          "summary": "Quien recibió un órgano de su madrina en 2012 contó, tras la cirugía renal de la actriz en la Fundación Favaloro, cómo transita la…",
+          "pubDate": "2026-12-28T18:53:35.000Z",
           "source": "Perfil"
         }
       ]
@@ -521,73 +521,73 @@
       "label": "Opinión",
       "items": [
         {
-          "title": "Qué piden los argentinos para 2027",
-          "link": "https://www.clarin.com/opinion/piden-argentinos-2027_0_iNvuxnsf4q.html",
-          "summary": "“Vivir más tranquilo, sin tantos sobresaltos y cambios” y “estar mejor emocionalmente” son anhelos compartidos a ambos lados de la grieta.…",
-          "pubDate": "2026-12-28T00:11:39.000Z",
-          "source": "Clarín"
+          "title": "Jubilados: los desafíos para 2027 tras un año marcado por la pérdida de ingresos y el vencimiento de la moratoria previsional",
+          "link": "https://tn.com.ar/opinion/2026/12/28/jubilados-los-desafios-para-2027-tras-un-ano-marcado-por-la-perdida-de-ingresos-y-el-vencimiento-de-la-moratoria-previsional/",
+          "summary": "El deterioro del poder adquisitivo, el congelamiento del bono y las restricciones en el acceso a medicamentos marcaron un año complejo para…",
+          "pubDate": "2026-12-28T16:24:39.000Z",
+          "source": "TN"
         },
         {
-          "title": "La debacle sindical y el trienio económico de Milei que culmina con un interrogante",
-          "link": "https://www.clarin.com/opinion/debacle-sindical-trienio-economico-milei-culmina-interrogante_0_4dxMgk0Jww.html",
-          "summary": "Con casi un 75% de los asalariados fuera de las estructuras sindicales, los gremios enfrentan un marcado retroceso en su capacidad de…",
-          "pubDate": "2026-12-27T23:20:01.000Z",
-          "source": "Clarín"
+          "title": "¿Donald Trump o Silvio Rodríguez?: al menos el primero parece aprender de la experiencia",
+          "link": "https://tn.com.ar/opinion/2026/12/28/donald-trump-o-silvio-rodriguez-al-menos-el-primero-parece-aprender-de-la-experiencia/",
+          "summary": "Los ataques en La Habana no anunciarían una escalada bélica ni un intento de cambiar el régimen por la fuerza, sino una apuesta por…",
+          "pubDate": "2026-12-28T15:26:51.000Z",
+          "source": "TN"
         },
         {
-          "title": "La ilusión del 31",
-          "link": "https://www.clarin.com/opinion/ilusion-31_0_WJFmBnbO2X.html",
-          "summary": "Aunque sepamos que una vez traspuesta la medianoche nada definitivo habrá cambiado respecto del día anterior, seguiremos albergando la…",
-          "pubDate": "2026-12-27T23:00:56.000Z",
-          "source": "Clarín"
-        },
-        {
-          "title": "El año en que \"el mundo\" dejó de existir",
-          "link": "https://www.clarin.com/opinion/ano-mundo-dejo-existir_0_5HEUAfWZ4X.html",
-          "summary": "Nada dejó de existir, salvo aquello que lo contenía todo. Lo que se fragmenta es el orden liberal, esa configuración del siglo pasado que…",
-          "pubDate": "2026-12-27T20:33:25.000Z",
-          "source": "Clarín"
-        },
-        {
-          "title": "Proveernos de los mapas adecuados",
-          "link": "https://www.clarin.com/opinion/proveernos-mapas-adecuados_0_so2vfuqymm.html",
-          "summary": "El concepto surgió a fines del siglo XIX como una postura académica e ideológica vinculada a la fuerza militar y al espacio vital.",
-          "pubDate": "2026-12-27T20:28:58.000Z",
-          "source": "Clarín"
-        },
-        {
-          "title": "¿Miedo a que vuelva el otro o miedo a quedarse afuera?",
-          "link": "https://www.infobae.com/opinion/2026/12/27/miedo-a-que-vuelva-el-otro-o-miedo-a-quedarse-afuera/",
-          "summary": "Mientras una parte de la dirigencia argentina justifica su acompañamiento a Milei para impedir el regreso del kirchnerismo y otra respalda…",
-          "pubDate": "2026-12-27T19:11:15.000Z",
+          "title": "En el año de la IA el desafío de poner a las personas en el centro",
+          "link": "https://www.infobae.com/opinion/2026/12/28/en-el-ano-de-la-ia-el-desafio-de-poner-a-las-personas-en-el-centro/",
+          "summary": "En el año de la masividad de la inteligencia artificial, el Diccionario de Cambridge eligió \"humano\" como palabra del año. Una invitación a…",
+          "pubDate": "2026-12-28T14:59:41.000Z",
           "source": "Infobae"
         },
         {
-          "title": "¿Narcoterrorismo o delito complejo?: Una grieta que divide a América",
-          "link": "https://www.clarin.com/opinion/narcoterrorismo-delito-complejo-grieta-divide-america_0_v1Mr06f5M5.html",
-          "summary": "Mientras una alianza liderada por Washington promueve la militarización y sanciones contra organizaciones catalogadas como terroristas,…",
-          "pubDate": "2026-12-27T18:34:08.000Z",
+          "title": "América Latina, el Caribe y la Unión Europea",
+          "link": "https://www.clarin.com/opinion/america-latina-caribe-union-europea_0_y89v9d6yAC.html",
+          "summary": "Una asociación estratégica en tiempos de incertidumbre global",
+          "pubDate": "2026-12-28T13:47:06.000Z",
           "source": "Clarín"
         },
         {
-          "title": "Pirotecnia de Navidad en Córdoba: mucho ruido violeta y pocas nueces",
-          "link": "https://www.pagina12.com.ar/2026/12/27/pirotecnia-de-navidad-en-cordoba-mucho-ruido-violeta-y-pocas-nueces/",
-          "summary": "Entre brindis, pases de factura y encuestas de Excel, la oposición libertaria y sus socios locales se pelean por el cartel mientras en…",
-          "pubDate": "2026-12-27T15:53:29.000Z",
-          "source": "Página/12"
+          "title": "El ataque de EE.UU. a Cuba, ¿otro Irán en el Caribe?",
+          "link": "https://www.clarin.com/mundo/ataque-eeuu-cuba-iran-caribe_0_KUQZFQqEWd.html",
+          "summary": "Donald Trump lanzó el ataque días antes de que asuma la nueva conducción en el Congreso. Busca desestabilizar al régimen castrista y…",
+          "pubDate": "2026-12-28T11:27:53.000Z",
+          "source": "Clarín"
         },
         {
-          "title": "El decálogo",
-          "link": "https://www.infobae.com/opinion/2026/12/27/el-decalogo/",
-          "summary": "Hace miles de años, el judaísmo y el cristianismo encontraron en los Diez Mandamientos una serie de preceptos destinados a orientar la…",
-          "pubDate": "2026-12-27T13:18:31.000Z",
+          "title": "Ya es Navidad de nuevo",
+          "link": "https://www.lanacion.com.ar/opinion/ya-es-navidad-de-nuevo-nid28122026/",
+          "summary": "",
+          "pubDate": "2026-12-28T09:02:00.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Luis Landriscina y la fábula de la liebre",
+          "link": "https://www.clarin.com/opinion/luis-landriscina-fabula-liebre_0_6Inf1lHy0x.html",
+          "summary": "Poco antes de morir, el legendario cuentacuentos confesó la gran clave de su arte. Curiosidades de ese testamento artístico.",
+          "pubDate": "2026-12-28T09:01:07.000Z",
+          "source": "Clarín"
+        },
+        {
+          "title": "Fechas para brindar y resetear",
+          "link": "https://www.clarin.com/opinion/fechas-brindar-resetear_0_CPO2QbAMfc.html",
+          "summary": "Los años nuevos reabren la rueda de la fortuna. Festejarlos es, más que una costumbre, un rito de pasaje que nos enciende en buenos deseos.",
+          "pubDate": "2026-12-28T09:01:04.000Z",
+          "source": "Clarín"
+        },
+        {
+          "title": "El caso Maradona y la doble vara en el derecho penal",
+          "link": "https://www.infobae.com/opinion/2026/12/28/el-caso-maradona-y-la-doble-vara-en-el-derecho-penal/",
+          "summary": "Diez años de prisión para Leopoldo Luque. Nueve para Agustina Cosachov. Ocho para Nancy Forlini. Esas penas por sí solas no alcanzaron para…",
+          "pubDate": "2026-12-28T08:42:21.000Z",
           "source": "Infobae"
         },
         {
-          "title": "La IA ya trabaja sola durante días: en 2027 ¿quién va a notar si se equivoca?",
-          "link": "https://www.infobae.com/opinion/2026/12/27/la-ia-ya-trabaja-sola-durante-dias-en-2027-quien-va-a-notar-si-se-equivoca/",
-          "summary": "La inteligencia artificial ya puede ejecutar tareas durante días sin supervisión constante, pero delegar no equivale a controlar. Qué…",
-          "pubDate": "2026-12-27T10:29:24.000Z",
+          "title": "¿Quién es Argentina?",
+          "link": "https://www.infobae.com/opinion/2026/12/28/quien-es-argentina/",
+          "summary": "El país atraviesa una paradoja que expone las contradicciones del proyecto de Javier Milei: mientras las exportaciones, Vaca Muerta, el…",
+          "pubDate": "2026-12-28T06:51:01.000Z",
           "source": "Infobae"
         }
       ]
