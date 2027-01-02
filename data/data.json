@@ -1,35 +1,27 @@
 {
-  "generatedAt": "2027-01-01T23:31:19.804Z",
+  "generatedAt": "2027-01-02T16:13:01.138Z",
   "weather": {
-    "obtenidoEn": "2027-01-01T23:31:13.892Z",
+    "obtenidoEn": "2027-01-02T16:12:59.279Z",
     "current": {
-      "temp": 26,
+      "temp": 27,
       "precipitation": 0,
+      "label": "Mayormente despejado",
+      "emoji": "🌤️"
+    },
+    "today": {
+      "date": "2027-01-02",
+      "max": 28,
+      "min": 21,
+      "precipProb": 2,
       "label": "Parcialmente nublado",
       "emoji": "⛅"
     },
-    "today": {
-      "date": "2027-01-01",
-      "max": 29,
-      "min": 18,
-      "precipProb": 0,
-      "label": "Nublado",
-      "emoji": "☁️"
-    },
     "nextDays": [
-      {
-        "date": "2027-01-02",
-        "max": 28,
-        "min": 21,
-        "precipProb": 0,
-        "label": "Nublado",
-        "emoji": "☁️"
-      },
       {
         "date": "2027-01-03",
         "max": 29,
-        "min": 22,
-        "precipProb": 18,
+        "min": 21,
+        "precipProb": 20,
         "label": "Nublado",
         "emoji": "☁️"
       },
@@ -37,25 +29,33 @@
         "date": "2027-01-04",
         "max": 30,
         "min": 24,
-        "precipProb": 14,
-        "label": "Nublado",
-        "emoji": "☁️"
-      },
-      {
-        "date": "2027-01-05",
-        "max": 28,
-        "min": 23,
-        "precipProb": 29,
+        "precipProb": 24,
         "label": "Llovizna leve",
         "emoji": "🌦️"
       },
       {
+        "date": "2027-01-05",
+        "max": 28,
+        "min": 24,
+        "precipProb": 51,
+        "label": "Llovizna",
+        "emoji": "🌦️"
+      },
+      {
         "date": "2027-01-06",
+        "max": 29,
+        "min": 24,
+        "precipProb": 22,
+        "label": "Llovizna leve",
+        "emoji": "🌦️"
+      },
+      {
+        "date": "2027-01-07",
         "max": 28,
         "min": 23,
-        "precipProb": 20,
-        "label": "Nublado",
-        "emoji": "☁️"
+        "precipProb": 72,
+        "label": "Tormenta",
+        "emoji": "⛈️"
       }
     ]
   },
@@ -65,74 +65,74 @@
       "label": "Política",
       "items": [
         {
-          "title": "Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”, dijo el Presidente",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/",
-          "summary": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
-          "pubDate": "2027-01-01T23:17:31.000Z",
+          "title": "Miguel Ángel Pires, el exrepresentante de futbolistas que unió a los Báez con el actual jefe de la SIDE y el viceministro de Justicia",
+          "link": "https://www.lanacion.com.ar/politica/miguel-angel-pires-el-exrepresentante-de-futbolistas-que-unio-a-los-baez-con-el-actual-jefe-de-la-nid02012027/",
+          "summary": "Vinculó a Cristian Auguadra con el presunto testaferro de los Kirchner en 2015; acompañó al hijo mayor del empresario kirchnerista a las…",
+          "pubDate": "2027-01-02T16:12:13.000Z",
           "source": "La Nación"
         },
         {
-          "title": "El deseo de Grabois para 2027: que se vaya Milei",
-          "link": "https://www.perfil.com/politica/el-deseo-de-grabois-para-2027-que-se-vaya-milei-a7nCm9U6Wt5L",
-          "summary": "El diputado recibió el año con un insulto al Gobierno en X, en línea con su estrategia de confrontación. Pero llega con cambios: saco, la…",
-          "pubDate": "2027-01-01T23:08:03.000Z",
+          "title": "Milei pacta con al menos cuatro gobernadores aliados para buscar su reelección y tiene disputas abiertas en otros distritos clave",
+          "link": "https://www.perfil.com/politica/milei-pacta-con-al-menos-cuatro-gobernadores-aliados-para-buscar-su-reeleccion-y-tiene-disputas-abiertas-en-otros-distritos-clave-aKfgU3j4RN9H",
+          "summary": "Los casos de Neuquén y Chubut anticipan el criterio oficial para el año electoral. Entre Ríos y Chaco están encaminadas, mientras Mendoza,…",
+          "pubDate": "2027-01-02T16:08:22.000Z",
           "source": "Perfil"
         },
         {
-          "title": "Con una maniobra en el cierre del año, la AFA buscó debilitar la acusación en una de las causas en su contra",
-          "link": "https://www.lanacion.com.ar/politica/con-una-maniobra-en-el-cierre-del-ano-la-afa-busco-debilitar-la-acusacion-en-una-de-las-causas-en-su-nid01012027/",
-          "summary": "La entidad que lidera Claudio Tapia consiguió apartar como querellante al empresario que aportó información clave en la investigación",
-          "pubDate": "2027-01-01T22:21:51.000Z",
+          "title": "El Gobierno refuerza los controles en todo el país tras los ataques de EE.UU. e Israel a Irán",
+          "link": "https://www.lanacion.com.ar/politica/el-gobierno-refuerza-los-controles-en-todo-el-pais-tras-los-ataques-de-eeuu-e-israel-a-iran-nid02012027/",
+          "summary": "El operativo se centra en “la infraestructura crítica, la comunidad judía y las representaciones diplomáticas extranjeras”",
+          "pubDate": "2027-01-02T16:06:13.000Z",
           "source": "La Nación"
         },
         {
-          "title": "Quirno y Carlos Bianco se cruzaron en redes por los drones cubanos: “¿Usted lee y comprende?\"",
-          "link": "https://www.lanacion.com.ar/politica/quirno-y-carlos-bianco-se-cruzaron-en-redes-por-los-drones-cubanos-usted-lee-y-comprende-nid01012027/",
-          "summary": "El ministro de Gobierno bonaerense cuestionó al canciller por el respaldo argentino a los argumentos de Washington para justificar el…",
-          "pubDate": "2027-01-01T22:19:59.000Z",
-          "source": "La Nación"
+          "title": "El Gobierno reforzó los controles de seguridad en todo el país tras la nueva ofensiva de EEUU e Israel contra Irán",
+          "link": "https://www.infobae.com/politica/2027/01/02/el-gobierno-reforzo-los-controles-de-seguridad-en-todo-el-pais-tras-la-nueva-ofensiva-de-eeuu-e-israel-contra-iran/",
+          "summary": "El Ejecutivo anunció que intensificó la presencia de las Fuerzas Federales de Seguridad en objetivos sensibles, infraestructura crítica y…",
+          "pubDate": "2027-01-02T16:06:10.000Z",
+          "source": "Infobae"
         },
         {
-          "title": "Milei empezó el año hablando bien de sí mismo y citando a Crsitina",
-          "link": "https://www.pagina12.com.ar/2027/01/01/milei-empezo-el-ano-hablando-bien-de-si-mismo-y-citando-a-crsitina/",
-          "summary": "El mandatario conversó con el diputado “Tronco” Figliuolo en una trasmisión que duró una hora y reunió pocas personas. Horas más tarde citó…",
-          "pubDate": "2027-01-01T21:59:21.000Z",
-          "source": "Página/12"
+          "title": "El Gobierno reforzó los controles de seguridad en todo el país por la escalada en Medio Oriente",
+          "link": "https://www.perfil.com/politica/el-gobierno-reforzo-los-controles-de-seguridad-en-todo-el-pais-por-la-escalada-en-medio-oriente-aW1Om6u6xfVP",
+          "summary": "La Oficina del Presidente anunció un incremento preventivo de la presencia de las fuerzas federales y de los controles fronterizos. Leer más",
+          "pubDate": "2027-01-02T15:56:47.000Z",
+          "source": "Perfil"
         },
         {
-          "title": "Aumentos en las dietas: los senadores nacionales cobrarán este mes más de $13 millones en bruto",
-          "link": "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/",
-          "summary": "Forman parte de un acuerdo homologado por Villarruel; las actualizaciones fueron de 1,9% en septiembre, 1,8% en octubre, 1,6% en noviembre…",
-          "pubDate": "2027-01-01T21:38:27.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "\"Tengo mi propio tuit firmado por Trump\": la anécdota que contó Milei en un streaming de Año Nuevo sobre su mensaje en defensa de los cubanos",
-          "link": "https://www.clarin.com/politica/propio-tuit-firmado-trump-anecdota-conto-milei-streaming-ano-nuevo-mensaje-defensa-cubanos_0_PGsZl5D4z6.html",
-          "summary": "El mandatario se refirió al posteo que realizó en su cuenta de X en las horas previas a que Estados Unidos ataque Cuba. \"Cuba constituye…",
-          "pubDate": "2027-01-01T21:06:02.000Z",
-          "source": "Clarín"
-        },
-        {
-          "title": "La pelea por la sucesión de Kicillof: los nombres en danza y los cuatro escenarios electorales del peronismo bonaerense",
-          "link": "https://tn.com.ar/politica/2027/01/01/la-pelea-por-la-sucesion-de-kicillof-los-nombres-en-danza-y-los-cuatro-escenarios-electorales-del-peronismo-bonaerense/",
-          "summary": "La continuidad de las PASO provinciales, el eventual desdoblamiento de los comicios y la posibilidad de que los intendentes vuelvan a…",
-          "pubDate": "2027-01-01T21:03:09.000Z",
+          "title": "El Gobierno elevó los controles de seguridad en todo el país y reforzó la protección de “objetivos sensibles”",
+          "link": "https://tn.com.ar/politica/2027/01/02/el-gobierno-elevo-los-controles-de-seguridad-en-todo-el-pais-y-reforzo-la-proteccion-de-objetivos-sensibles/",
+          "summary": "La Oficina del Presidente informó que la medida apunta a objetivos sensibles, infraestructura crítica, la comunidad judía, sedes…",
+          "pubDate": "2027-01-02T15:45:42.000Z",
           "source": "TN"
         },
         {
-          "title": "Según The Washington Post, Milei apuesta a su vínculo con Trump para fortalecer su reclamo “populista” por Malvinas",
-          "link": "https://www.lanacion.com.ar/politica/segun-the-washington-post-milei-apuesta-a-su-vinculo-con-trump-para-fortalecer-su-reclamo-populista-nid01012027/",
-          "summary": "El diario estadounidense dijo que el presidente argentino extremó su postura en un escenario de economía estancada y preelectoral; advirtió…",
-          "pubDate": "2027-01-01T20:56:03.000Z",
-          "source": "La Nación"
+          "title": "Martín Menem: “Milei va a ser el primer presidente no peronista reelecto”",
+          "link": "https://www.infobae.com/politica/2027/01/02/martin-menem-milei-va-a-ser-el-primer-presidente-no-peronista-reelecto/",
+          "summary": "El titular de Diputados se mostró convencido de que La Libertad Avanza ganará los comicios de 2027. También habló de Diego Santilli y del…",
+          "pubDate": "2027-01-02T15:07:51.000Z",
+          "source": "Infobae"
         },
         {
-          "title": "Unos 58 conductores dieron positivo de alcoholemia durante los festejos de Año Nuevo y les retuvieron la licencia",
-          "link": "https://www.lanacion.com.ar/politica/unos-58-conductores-dieron-positivo-de-alcoholemia-durante-los-festejos-de-ano-nuevo-y-les-nid01012027/",
-          "summary": "El Gobierno porteño realizó 5725 testeos y registró una tasa de positividad del 1,01%",
-          "pubDate": "2027-01-01T20:50:14.000Z",
-          "source": "La Nación"
+          "title": "Israel lanzó un ataque \"de gran envergadura\" contra la planta iraní de enriquecimiento de uranio de Natanz",
+          "link": "https://www.perfil.com/politica/israel-lanzo-un-ataque-contra-la-planta-nuclear-irani-de-natanz-aLTe10V6X5Ny",
+          "summary": "Las Fuerzas de Defensa israelíes y la televisión estatal de Irán confirmaron la ofensiva sobre el principal centro de enriquecimiento de…",
+          "pubDate": "2027-01-02T14:54:14.000Z",
+          "source": "Perfil"
+        },
+        {
+          "title": "Trump justificó el ataque \"masivo y devastador\" contra Irán y garantizó que \"nunca tendrán un arma nuclear\"",
+          "link": "https://www.perfil.com/politica/donald-trump-habla-en-conferencia-de-prensa-tras-atacar-iran-aLAi42Q1UBFt",
+          "summary": "Desde Mar-a-Lago, el presidente estadounidense confirmó que el bombardeo fue una operación conjunta con Israel y prometió seguir hasta…",
+          "pubDate": "2027-01-02T14:42:12.000Z",
+          "source": "Perfil"
+        },
+        {
+          "title": "Irán rechazó las acusaciones de Trump sobre una \"campaña de asesinatos\" y denunció una \"guerra ilegal\"",
+          "link": "https://www.perfil.com/politica/iran-rechazo-las-acusaciones-de-trump-sobre-una-campana-de-asesinatos-y-denuncio-una-guerra-ilegal-ahlCr6X4kLNm",
+          "summary": "La Casa Blanca desclasificó parcialmente un informe de Inteligencia sobre presuntos planes de Irán para atentar contra Donald Trump y su…",
+          "pubDate": "2027-01-02T14:16:12.000Z",
+          "source": "Perfil"
         }
       ]
     },
@@ -141,73 +141,73 @@
       "label": "Economía",
       "items": [
         {
-          "title": "Menos retenciones para el campo",
-          "link": "https://www.pagina12.com.ar/2027/01/01/menos-retenciones-para-el-campo/",
-          "summary": "Este viernes entró en vigencia una nueva reducción de los derechos de exportación para los principales cultivos agrícolas . La medida forma…",
-          "pubDate": "2027-01-01T23:26:29.000Z",
-          "source": "Página/12"
-        },
-        {
-          "title": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este viernes 1 de enero",
-          "link": "https://tn.com.ar/economia/2027/01/01/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-viernes-1-de-enero/",
+          "title": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este sábado 2 de enero",
+          "link": "https://tn.com.ar/economia/2027/01/02/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-sabado-2-de-enero/",
           "summary": "La cotización del dólar minuto a minuto en los bancos, donde desde abril de 2025 se pueden comprar divisas sin límites. También los precios…",
-          "pubDate": "2027-01-01T23:22:34.000Z",
+          "pubDate": "2027-01-02T16:02:33.000Z",
           "source": "TN"
         },
         {
-          "title": "Despidos y cierres en textiles",
-          "link": "https://www.pagina12.com.ar/2027/01/01/despidos-y-cierres-en-textiles/",
-          "summary": "Hubo protestas de trabajadores en sucursales de la marca de indumentaria en los shoppings, mientras la firma sanjuanina cerró después de…",
-          "pubDate": "2027-01-01T23:10:04.000Z",
-          "source": "Página/12"
+          "title": "Hackeo de tarjetas de crédito: ya se inició la reimpresión de más de un millón de plásticos",
+          "link": "https://www.infobae.com/economia/2027/01/02/hackeo-de-tarjetas-de-credito-ya-se-inicio-la-reimpresion-de-mas-de-un-millon-de-plasticos/",
+          "summary": "Sin embargo, las tarjetas físicas siguen funcionando, lo que se bloqueó es el e-commerce. Quienes reciban tarjeta nueva, al activarla…",
+          "pubDate": "2027-01-02T15:52:43.000Z",
+          "source": "Infobae"
         },
         {
-          "title": "Del tren al negocio inmobiliario",
-          "link": "https://www.pagina12.com.ar/2027/01/01/del-tren-al-negocio-inmobiliario/",
-          "summary": "Son más de 42 hectáreas pertenecientes al Estado nacional. El último día de 2026 se las desafectaron de su uso original para destinarlas a…",
-          "pubDate": "2027-01-01T22:37:16.000Z",
-          "source": "Página/12"
+          "title": "Petróleo, oro y bitcoin: el impacto inicial del nuevo episodio bélico en el Golfo Pérsico",
+          "link": "https://www.infobae.com/economia/2027/01/02/petroleo-oro-y-bitcoin-el-impacto-inicial-del-nuevo-episodio-belico-en-el-golfo-persico/",
+          "summary": "El precio del crudo fue el más impactado, tras un 2026 en el que entre puntas había aumentado más del 40%. El oro, que había caído 17,5% el…",
+          "pubDate": "2027-01-02T14:45:53.000Z",
+          "source": "Infobae"
         },
         {
-          "title": "Qué deben hacer los afectados por el ciberataque que bloqueó miles de tarjetas de crédito en la Argentina",
-          "link": "https://www.lanacion.com.ar/economia/que-deben-hacer-los-afectados-por-el-ciberataque-que-bloqueo-miles-de-tarjetas-de-credito-en-la-nid01012027/",
-          "summary": "Tras el incidente en Prisma Medios de Pago, los especialistas recomiendan confirmar el estado del plástico solo por canales oficiales,…",
-          "pubDate": "2027-01-01T22:34:48.000Z",
+          "title": "Actualización de la banda cambiaria: a cuánto puede llegar el dólar en enero sin intervención del BCRA",
+          "link": "https://www.lanacion.com.ar/economia/actualizacion-de-la-banda-cambiaria-a-cuanto-puede-llegar-el-dolar-en-enero-sin-intervencion-del-nid02012027/",
+          "summary": "Desde el lunes 4 de enero empiezan a regir nuevos límites del margen de flotación del tipo de cambio oficial, que se ajustan a partir del…",
+          "pubDate": "2027-01-02T13:32:15.000Z",
           "source": "La Nación"
         },
         {
-          "title": "La venta de Metrogas quedó oficializada",
-          "link": "https://www.pagina12.com.ar/2027/01/01/la-venta-de-metrogas-quedo-oficializada/",
-          "summary": "El Gobierno autorizó la compra del 70 por ciento de Metrogas por parte de Edenor a cambio de 780 millones de dólares, en una operación que…",
-          "pubDate": "2027-01-01T22:20:01.000Z",
-          "source": "Página/12"
+          "title": "Las ventas de autos híbridos se dispararon 200% en 2026: cuáles fueron los 10 modelos más elegidos",
+          "link": "https://www.infobae.com/economia/2027/01/02/las-ventas-de-autos-hibridos-se-dispararon-200-en-2026-cuales-fueron-los-10-modelos-mas-elegidos/",
+          "summary": "A pesar de la ola de modelos chinos, dos automotrices tradicionales lideraron un segmento que ya explica un 16% del total de patentamientos…",
+          "pubDate": "2027-01-02T13:24:20.000Z",
+          "source": "Infobae"
         },
         {
-          "title": "¿Cómo aguantar, cómo seguir?",
-          "link": "https://www.pagina12.com.ar/2027/01/01/como-aguantar-como-seguir/",
-          "summary": "Hay una escena que se repite todos los días en el conurbano bonaerense. A las siete de la mañana, un empresario PyME abre la fábrica,…",
-          "pubDate": "2027-01-01T22:09:41.000Z",
-          "source": "Página/12"
+          "title": "Empezaron con pocas vacas, ahora tienen más de 5000 y construyeron una potencia",
+          "link": "https://www.lanacion.com.ar/economia/campo/empezaron-con-pocas-vacas-ahora-tienen-mas-de-5000-y-construyeron-una-potencia-nid02012027/",
+          "summary": "En Entre Ríos, Norberto y Mauricio Mohr y sus cinco hijos trabajan juntos en una empresa familiar; desarrollan un ciclo completo ganadero…",
+          "pubDate": "2027-01-02T12:25:31.000Z",
+          "source": "La Nación"
         },
         {
-          "title": "Con Milei y Caputo, los empleadores caen al nivel más bajo desde 2007 y crecen las empresas con deudas atrasadas",
-          "link": "https://www.perfil.com/economia/con-milei-y-caputo-los-empleadores-caen-al-nivel-mas-bajo-desde-2007-y-crecen-las-empresas-con-deudas-atrasadas-ai5R49H2VnXH",
-          "summary": "En los tres primeros años de gestión libertaria desaparecieron 32.862 empleadores y el 15% de las empresas endeudadas acumula atrasos de…",
-          "pubDate": "2027-01-01T21:59:32.000Z",
-          "source": "Perfil"
+          "title": "Súper Niño: hasta mayo habrá tormentas severas, calores extremos e inundaciones",
+          "link": "https://www.lanacion.com.ar/economia/campo/super-nino-hasta-mayo-habra-tormentas-severas-calores-extremos-e-inundaciones-nid02012027/",
+          "summary": "Según un informe de la Bolsa de Cereales de Buenos Aires, el fenómeno mantendrá una elevada intensidad durante el verano y el inicio del…",
+          "pubDate": "2027-01-02T12:24:38.000Z",
+          "source": "La Nación"
         },
         {
-          "title": "Sigue la crisis en Toledo",
-          "link": "https://www.pagina12.com.ar/2027/01/01/sigue-la-crisis-en-toledo/",
-          "summary": "Supermercados Toledo, una de las cadenas más tradicionales de Mar del Plata, incumplió con la segunda cuota del pago del aguinaldo que…",
-          "pubDate": "2027-01-01T21:58:01.000Z",
-          "source": "Página/12"
+          "title": "Emprendedor: la fórmula para ser un campeón de los quesos en el mundo",
+          "link": "https://www.lanacion.com.ar/economia/campo/emprendedor-la-formula-para-ser-un-campeon-de-los-quesos-en-el-mundo-nid02012027/",
+          "summary": "Miguel Ángel Nucete siguió el espíritu emprendedor de su padre, fundador de Nucete en 1947, pero eligió otro camino y en 2001 abrió una…",
+          "pubDate": "2027-01-02T12:24:00.000Z",
+          "source": "La Nación"
         },
         {
-          "title": "“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una pyme argentina",
-          "link": "https://www.lanacion.com.ar/economia/campo/enorme-potencial-una-cadena-de-alimentos-de-vietnam-empezo-a-comprar-mozzarella-de-una-pyme-nid01012027/",
-          "summary": "También realiza envíos a Dubai. Invirtieron en robotizar el tampo y modernizar el equipamiento",
-          "pubDate": "2027-01-01T21:16:43.000Z",
+          "title": "En 2027 el comercio exterior volverá a generar un récord de dólares, la cuestión es si serán suficientes",
+          "link": "https://www.infobae.com/economia/2027/01/02/en-2027-el-comercio-exterior-volvera-a-generar-un-record-de-dolares-aunque-la-cuestion-es-si-seran-suficientes/",
+          "summary": "En sus primeros tres años, el gobierno de Javier Milei acumuló un superávit comercial de más de USD 60.000 millones, que convivió con una…",
+          "pubDate": "2027-01-02T12:12:45.000Z",
+          "source": "Infobae"
+        },
+        {
+          "title": "Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 2 de enero",
+          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-sabado-2-de-enero-nid02012027/",
+          "summary": "La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los…",
+          "pubDate": "2027-01-02T10:01:00.000Z",
           "source": "La Nación"
         }
       ]
@@ -217,74 +217,74 @@
       "label": "Mundo",
       "items": [
         {
-          "title": "Israel y Estados Unidos lanzaron nuevos ataques contra Irán: hubo explosiones en cinco ciudades",
-          "link": "https://tn.com.ar/internacional/2027/01/01/iran-hubo-tres-explosiones-en-la-segunda-ciudad-mas-grande-del-pais-en-medio-de-la-tension-con-eeuu/",
-          "summary": "Un medio vinculado a la Guardia Revolucionaria iraní aseguró, sin aportar pruebas, que el bombardeo a la ciudad de Mashhad fue un intento…",
-          "pubDate": "2027-01-01T23:29:10.000Z",
-          "source": "TN"
-        },
-        {
-          "title": "Una banda de cumbia cayó por un barranco cuando viajaba a un show de Año Nuevo en Bolivia: hay 10 muertos",
-          "link": "https://tn.com.ar/videos/internacional/2027/01/01/una-banda-de-cumbia-cayo-por-un-barranco-cuando-viajaba-a-un-show-de-ano-nuevo-en-bolivia-hay-10-muertos/",
-          "summary": "Los músicos se dirigían a la localidad minera de Consata cuando el vehículo en el que viajaban se precipitó unos 300 metros. (Foto:…",
-          "pubDate": "2027-01-01T23:29:09.000Z",
-          "source": "TN"
-        },
-        {
-          "title": "Estados Unidos e Israel lanzaron un fuerte bombardeo sobre Irán",
-          "link": "https://www.lanacion.com.ar/el-mundo/se-registraron-explosiones-en-mashhad-iran-tras-la-amenaza-de-trump-nid01012027/",
-          "summary": "Se registraron explosiones en tres ciudades, incluida la capital, Teherán; Trump había advertido que el país “se estaba portando mal”",
-          "pubDate": "2027-01-01T23:28:54.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán",
-          "link": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
-          "summary": "La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de…",
-          "pubDate": "2027-01-01T23:25:36.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en la instalación bombardeada",
-          "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-raul-castro-envio-un-mensaje-al-pueblo-cubano-y-aseguro-que-nid01012027/",
-          "summary": "El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos",
-          "pubDate": "2027-01-01T23:22:54.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "Nuevos ataques de Estados Unidos e Israel contra Irán",
-          "link": "https://www.pagina12.com.ar/2027/01/01/nuevos-ataques-de-estados-unidos-e-israel-contra-iran/",
-          "summary": "Varias explosiones se reportaron en la madrugada de este sábado en Teherán y en varias otras ciudades iraníes. La ofensiva militar se…",
-          "pubDate": "2027-01-01T23:21:31.000Z",
+          "title": "Un nuevo bombardeo de EE.UU. e Israel a Irán",
+          "link": "https://www.pagina12.com.ar/print/2027/01/02/estados-unidos-e-israel-atacaron-a-iran-con-misiles-y-acusaciones-de-conspiraciones/",
+          "summary": "Trump intentó justificar la agresión al denunciar una presunta campaña de “complots y asesinatos” contra él y sus funcionarios. Además,…",
+          "pubDate": "2027-01-03T00:00:00.000Z",
           "source": "Página/12"
         },
         {
-          "title": "Enero en El Salvador: prevén poca lluvia, calor por encima de lo normal y hasta tres Vientos Nortes",
-          "link": "https://www.infobae.com/el-salvador/2027/01/01/enero-en-el-salvador-preven-poca-lluvia-calor-por-encima-de-lo-normal-y-hasta-tres-vientos-nortes/",
-          "summary": "La estación seca continuará marcando las condiciones meteorológicas del país, con precipitaciones ocasionales y concentradas principalmente…",
-          "pubDate": "2027-01-01T23:16:09.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Un bombardeo del Ejército deja 29 muertos de un grupo ilegal armado en Colombia",
-          "link": "https://www.lanacion.com.ar/el-mundo/un-bombardeo-del-ejercito-deja-29-muertos-de-un-grupo-ilegal-armado-en-colombia-nid01012027/",
-          "summary": "Es el mayor número de bajas que sufre un grupo armado en los 16 bombardeos ordenados ​por Abelardo de la Espriella desde ⁠que asumió la…",
-          "pubDate": "2027-01-01T23:14:11.000Z",
+          "title": "Trump aseguró que los ataques continuarán “hasta la destrucción de la maquinaria de guerra de Irán”",
+          "link": "https://www.lanacion.com.ar/el-mundo/trump-destaco-el-ataque-contra-iran-y-aseguro-que-el-regimen-perdio-fuerza-nid02012027/",
+          "summary": "El presidente de Estados Unidos dijo que la operación fue un “éxito” y que la República Islámica resultó “considerablemente dañada”; el…",
+          "pubDate": "2027-01-02T16:10:22.000Z",
           "source": "La Nación"
         },
         {
-          "title": "Ajustes en los salarios mínimos en Costa Rica comienzan a regir este 1 de enero: así quedaron los nuevos montos",
-          "link": "https://www.infobae.com/costa-rica/2027/01/01/ajustes-en-los-salarios-minimos-en-costa-rica-comienzan-a-regir-este-1-de-enero-asi-quedaron-los-nuevos-montos/",
-          "summary": "El incremento general será del 1.70% para los trabajadores del sector privado, mientras que dos categorías ocupacionales recibirán aumentos…",
-          "pubDate": "2027-01-01T23:13:56.000Z",
+          "title": "Agroturismo en expansión: Panamá supera las 138 fincas acreditadas",
+          "link": "https://www.infobae.com/panama/2027/01/02/agroturismo-en-expansion-panama-supera-las-138-fincas-acreditadas/",
+          "summary": "La provincia de Chiriquí lidera la actividad agrícola turística con 45 fincas certificadas",
+          "pubDate": "2027-01-02T16:07:00.000Z",
           "source": "Infobae"
         },
         {
-          "title": "Una banda de cumbia cayó por un barranco cuando viajaba a un show de Año Nuevo en Bolivia: hay 10 muertos",
-          "link": "https://tn.com.ar/internacional/2027/01/01/una-banda-de-cumbia-cayo-por-un-barranco-cuando-viajaba-a-un-show-de-ano-nuevo-en-bolivia-hay-10-muertos/",
-          "summary": "Los músicos se dirigían a la localidad minera de Consata cuando el vehículo en el que viajaban se precipitó unos 300 metros. Uno de los…",
-          "pubDate": "2027-01-01T23:10:57.000Z",
+          "title": "Paula Nicho Cúmez y el Premio Carlos Mérida 2026, el reconocimiento a una obra que llevó la cosmovisión maya al mundo",
+          "link": "https://www.infobae.com/guatemala/2027/01/02/paula-nicho-cumez-y-el-premio-carlos-merida-2026-el-reconocimiento-a-una-obra-que-llevo-la-cosmovision-maya-al-mundo/",
+          "summary": "La distinción concedida a la pintora kaqchikel de San Juan Comalapa consagra más de cuatro décadas de producción artística que transformó…",
+          "pubDate": "2027-01-02T16:06:06.000Z",
+          "source": "Infobae"
+        },
+        {
+          "title": "Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y las últimas noticias de la guerra",
+          "link": "https://www.lanacion.com.ar/el-mundo/ataque-de-estados-unidos-e-israel-a-iran-en-vivo-reporte-de-explosiones-en-plena-tension-y-las-nid01012027/",
+          "summary": "El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes",
+          "pubDate": "2027-01-02T16:05:00.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Guerra en Medio Oriente EN VIVO | El régimen de Irán aseguró que el ayatollah Mojtaba Khamenei está vivo pero Israel dijo que es “demasiado pronto” para saberlo",
+          "link": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
+          "summary": "El comandante del Cuerpo de la Guardia Revolucionaria Islámica, Ahmad Vahidi, desmintió los rumores de fallecimiento. Sin embargo, en…",
+          "pubDate": "2027-01-02T16:04:46.000Z",
+          "source": "Infobae"
+        },
+        {
+          "title": "Quiénes eran los altos funcionarios de Irán que murieron en los ataques de Estados Unidos",
+          "link": "https://www.lanacion.com.ar/el-mundo/quienes-eran-los-altos-funcionarios-de-iran-que-murieron-en-los-ataques-de-estados-unidos-nid02012027/",
+          "summary": "Los exnegociadores nucleares Ali Bagheri Kani y Saeed Jalili, cercanos a Khamenei, fueron confirmados muertos por el régimen; persisten las…",
+          "pubDate": "2027-01-02T15:57:01.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Donald Trump justificó el ataque de EE.UU. e Israel sobre Teherán y aseguró: “Irán perdió su fuerza”",
+          "link": "https://tn.com.ar/internacional/2027/01/01/iran-hubo-tres-explosiones-en-la-segunda-ciudad-mas-grande-del-pais-en-medio-de-la-tension-con-eeuu/",
+          "summary": "El líder republicano aseguró que la Guardia Revolucionaria Islámica “se quedó sin marina y sin armas” y denunció que el régimen sigue…",
+          "pubDate": "2027-01-02T15:51:14.000Z",
           "source": "TN"
+        },
+        {
+          "title": "Cómo es y qué poder destructivo tiene “la madre de todas las bombas”, el arma que Estados Unidos lanzó sobre Irán",
+          "link": "https://www.lanacion.com.ar/el-mundo/como-es-y-que-poder-destructivo-tiene-la-madre-de-todas-las-bombas-el-arma-que-estados-unidos-lanzo-nid01012027/",
+          "summary": "La Fuerza Aérea estadounidense utilizó una GBU-43/B Massive Ordnance Air Blast (MOAB), que fue lanzada desde un avión de transporte militar…",
+          "pubDate": "2027-01-02T15:45:37.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Donald Trump afirmó que los ataques contra Irán eclipsaron a los del año pasado y señaló: “No podemos abandonar esta guerra”",
+          "link": "https://www.infobae.com/america/mundo/2027/01/02/donald-trump-afirmo-que-los-ultimos-ataques-contra-iran-han-eclipsado-los-del-ano-pasado/",
+          "summary": "El presidente de Estados Unidos brindó un primer balance de los operativos realizados junto a Israel. “Destruiremos la maquinaria de guerra…",
+          "pubDate": "2027-01-02T15:40:55.000Z",
+          "source": "Infobae"
         }
       ]
     },
@@ -293,74 +293,74 @@
       "label": "Sociedad",
       "items": [
         {
-          "title": "Chaco: hallaron muerta a una mujer de 28 años en su casa y demoraron a su pareja y otros dos hombres",
-          "link": "https://www.infobae.com/sociedad/policiales/2027/01/01/chaco-hallaron-muerta-a-una-mujer-de-28-anos-en-su-casa-y-demoraron-a-su-pareja-y-otros-dos-hombres/",
-          "summary": "El médico policial constató una asfixia mecánica por ahorcadura. La causa fue caratulada como muerte dudosa y quedó bajo investigación de…",
-          "pubDate": "2027-01-01T23:25:03.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Los tops cortos pasaron de moda: la nueva prenda versátil y sofisticada que se impone para el verano 2027",
-          "link": "https://tn.com.ar/sociedad/2027/01/01/los-tops-cortos-pasaron-de-moda-la-nueva-prenda-versatil-y-sofisticada-que-se-impone-para-el-verano-2027/",
-          "summary": "Las pasarelas internacionales anticipan un cambio en los looks de los días de calor, con diseños de cortes relajados, telas frescas y…",
-          "pubDate": "2027-01-01T23:20:57.000Z",
+          "title": "Cuáles son las ciudades más calurosas de la Argentina hoy, sábado 2 de enero de 2027",
+          "link": "https://tn.com.ar/sociedad/2027/01/02/cuales-son-las-ciudades-mas-calurosas-de-la-argentina-hoy-sabado-2-de-enero-de-2027/",
+          "summary": "Ituzaingó encabeza el ranking del Servicio Meteorológico Nacional con 31,2°C, seguida por Las Lomitas y Posadas. En la Ciudad de Buenos…",
+          "pubDate": "2027-01-02T15:56:55.000Z",
           "source": "TN"
         },
         {
-          "title": "Tres muertos en Brasil por un accidente con pirotecnia",
-          "link": "https://www.pagina12.com.ar/2027/01/01/tres-muertos-en-brasil-por-un-accidente-con-pirotecnia/",
-          "summary": "Un hombre, su hijo y su yerno murieron por la explosión de pirotecnia improvisada. Intentan dilucidar si fue comprada o fabricada por las…",
-          "pubDate": "2027-01-01T23:06:31.000Z",
-          "source": "Página/12"
-        },
-        {
-          "title": "¿Te dormís apenas apoyás la cabeza? La explicación de Conrado Estol sobre la falta de sueño",
-          "link": "https://www.lanacion.com.ar/sociedad/te-dormis-apenas-apoyas-la-cabeza-la-explicacion-de-conrado-estol-sobre-la-falta-de-sueno-nid01012027/",
-          "summary": "El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente",
-          "pubDate": "2027-01-01T23:00:00.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "Primer femicidio de 2027 en Santa Fe: un joven de 18 años mató a su novia de 17 y luego se quitó la vida",
-          "link": "https://www.perfil.com/sociedad/primer-femicidio-de-2027-en-santa-fe-un-joven-de-18-anos-mato-a-su-novia-de-17-y-luego-se-quito-la-vida-axi2S0c8KuVn",
-          "summary": "Ocurrió en la madrugada de Año Nuevo en la ciudad de San Javier, durante los festejos. La provincia cerró 2026 con la tasa de femicidios…",
-          "pubDate": "2027-01-01T22:51:39.000Z",
+          "title": "Quién era el hombre que murió durante sus vacaciones en Mar del Plata",
+          "link": "https://www.perfil.com/sociedad/quien-era-el-hombre-que-murio-durante-sus-vacaciones-en-mar-del-plata-acUIs0X5Wkbp",
+          "summary": "Tenía 42 años y había viajado a la Costa Atlántica para pasar Año Nuevo junto a su pareja y amigos, pero murió tras caer de un paredón en…",
+          "pubDate": "2027-01-02T15:42:52.000Z",
           "source": "Perfil"
         },
         {
-          "title": "Desesperada búsqueda de una beba de 7 meses que cayó a un arroyo y fue arrastrada por la corriente en Misiones",
-          "link": "https://tn.com.ar/sociedad/2027/01/01/desesperada-busqueda-de-una-beba-de-7-meses-que-cayo-a-un-arroyo-y-fue-arrastrada-por-la-corriente-en-misiones/",
-          "summary": "La nena estaba en brazos de un adolescente de 17 años que intentaba cruzar el cauce en una zona no habilitada de la localidad de Wanda. La…",
-          "pubDate": "2027-01-01T22:47:56.000Z",
-          "source": "TN"
-        },
-        {
-          "title": "La primera bebé argentina de 2027 nació apenas pasada la medianoche, se llama Delfina y pesó más de 4 kilos",
-          "link": "https://www.infobae.com/sociedad/2027/01/01/la-primera-bebe-argentina-de-2027-nacio-en-el-primer-minuto-del-ano-se-llama-delfina-y-peso-mas-de-4-kilos/",
-          "summary": "La niña nació por cesárea en Santiago del Estero, después de que se detuviera el trabajo de parto. En Quilmes también informaron una beba…",
-          "pubDate": "2027-01-01T22:35:04.000Z",
+          "title": "La estación Ángel Gallardo de la Línea B cierra por obras: qué reformas tendrá y cuándo reabrirá",
+          "link": "https://www.infobae.com/sociedad/2027/01/02/la-estacion-angel-gallardo-de-la-linea-b-cierra-por-obras-que-reformas-tendra-y-cuando-reabrira/",
+          "summary": "Los trabajos de renovación que se iniciarán este lunes abarcarán accesos, vestíbulos, galerías de escaleras y andenes, con el objetivo de…",
+          "pubDate": "2027-01-02T14:25:44.000Z",
           "source": "Infobae"
         },
         {
-          "title": "Mar del Plata: cómo es la zona de parques y pendientes en la que, en tres veranos, ya murieron varios turistas",
-          "link": "https://www.lanacion.com.ar/sociedad/mar-del-plata-como-es-la-zona-de-parques-y-pendientes-en-la-que-en-tres-veranos-ya-murieron-varios-nid01012027/",
-          "summary": "Se trata del Paseo Guillermo Volpe, en Playa Grande; entre 2023 y esta mañana, al menos tres jóvenes se cayeron y fallecieron por las…",
-          "pubDate": "2027-01-01T22:27:14.000Z",
+          "title": "El Superniño golpea a Chaco: el drama de las familias que viven al costado de la ruta para cuidar sus casas del agua",
+          "link": "https://tn.com.ar/videos/sociedad/2027/01/02/el-supernino-golpea-a-chaco-el-drama-de-las-familias-que-viven-al-costado-de-la-ruta-para-cuidar-sus-casas-del-agua/",
+          "summary": "El Superniño obligó a cientos de familias chaqueñas a abandonar sus hogares. (Foto: captura TN)",
+          "pubDate": "2027-01-02T14:04:28.000Z",
+          "source": "TN"
+        },
+        {
+          "title": "El Superniño golpea a Chaco: el drama de las familias que viven al costado de la ruta para cuidar sus casas del agua",
+          "link": "https://tn.com.ar/sociedad/2027/01/02/el-supernino-golpea-a-chaco-el-drama-de-las-familias-que-viven-al-costado-de-la-ruta-para-cuidar-sus-casas-del-agua/",
+          "summary": "En Puerto Vilelas, cientos de vecinos debieron abandonar sus hogares por las inundaciones. Algunos llevan tres meses en viviendas…",
+          "pubDate": "2027-01-02T14:04:25.000Z",
+          "source": "TN"
+        },
+        {
+          "title": "Estación Ángel Gallardo de la Línea B: desde cuándo cierra y cuándo reabriría, en enero de 2027",
+          "link": "https://www.lanacion.com.ar/sociedad/estacion-angel-gallardo-de-la-linea-b-desde-cuando-cierra-y-cuando-reabriria-en-enero-de-2027-nid02012027/",
+          "summary": "La parada dejará de funcionar el lunes 4 de enero por unos tres meses, lo que lleva la reapertura a comienzos de abril; será la quinta…",
+          "pubDate": "2027-01-02T13:45:30.000Z",
           "source": "La Nación"
         },
         {
-          "title": "Brutal choque entre dos motos en Córdoba: un joven de 19 años murió y un hombre sufrió la amputación de una pierna",
-          "link": "https://tn.com.ar/sociedad/2027/01/01/brutal-choque-entre-dos-motos-en-cordoba-un-joven-de-19-anos-murio-y-un-hombre-sufrio-la-amputacion-de-una-pierna/",
-          "summary": "Ocurrió este viernes 1 de enero en el noroeste de la provincia de Córdoba. Hay dos adolescentes internados.",
-          "pubDate": "2027-01-01T22:11:54.000Z",
+          "title": "Encontraron sin vida a la beba de 7 meses que había caído al arroyo Tupicuá en Misiones",
+          "link": "https://www.infobae.com/sociedad/2027/01/02/encontraron-sin-vida-a-la-beba-de-7-meses-que-habia-caido-al-arroyo-tupicua-en-misiones/",
+          "summary": "La pequeña fue encontrada durante la madrugada de este sábado, después de varias horas de búsqueda. Había desaparecido el viernes cuando su…",
+          "pubDate": "2027-01-02T13:22:13.000Z",
+          "source": "Infobae"
+        },
+        {
+          "title": "Quién era el turista que murió tras caer por la pendiente de Playa Grande en Mar del Plata",
+          "link": "https://www.lanacion.com.ar/sociedad/quien-era-el-turista-que-murio-tras-caer-por-la-pendiente-de-playa-grande-en-mar-del-plata-nid02012027/",
+          "summary": "La víctima había viajado a la costa para pasar año nuevo junto a sus amigos, quienes lo perdieron de vista a la salida de una fiesta",
+          "pubDate": "2027-01-02T13:16:18.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Halle Berry, actriz de 60 años: “Desayuno claras de huevo, las cocino con aceite de palta y les agrego tomate”",
+          "link": "https://tn.com.ar/sociedad/2027/01/02/halle-berry-actriz-de-60-anos-desayuno-claras-de-huevo-las-cocino-con-aceite-de-palta-y-les-agrego-tomate/",
+          "summary": "La ganadora del Oscar contó cuál era uno de sus desayunos favoritos en un video de 2020 y explicó cómo lo preparaba. La receta incluye…",
+          "pubDate": "2027-01-02T12:23:35.000Z",
           "source": "TN"
         },
         {
-          "title": "“Nuestra última foto, minutos antes de que el mundo se me cayera”: la despedida de la novia del policía asesinado en La Matanza",
-          "link": "https://www.infobae.com/sociedad/policiales/2027/01/01/nuestra-ultima-foto-minutos-antes-de-que-el-mundo-se-me-cayera-la-despedida-de-la-novia-del-policia-asesinado-en-la-matanza/",
-          "summary": "La joven, que también es policía, compartió una imagen que se habían tomado previo al ataque en San Justo y un extenso mensaje. Una prima…",
-          "pubDate": "2027-01-01T21:18:57.000Z",
-          "source": "Infobae"
+          "title": "Hay alerta naranja y amarilla por tormentas y vientos fuertes para este sábado 2 de enero: las provincias afectadas",
+          "link": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-vientos-para-este-sabado-2-de-enero-las-provincias-nid02012027/",
+          "summary": "El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 30°C",
+          "pubDate": "2027-01-02T12:04:32.000Z",
+          "source": "La Nación"
         }
       ]
     },
@@ -369,74 +369,74 @@
       "label": "Deportes",
       "items": [
         {
-          "title": "Mundial femenino 2027: el desafío histórico de la Argentina, que se medirá con España, la gran candidata",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/mundial-femenino-2027-el-desafio-historico-de-la-argentina-que-se-medira-con-espana-la-gran-nid01012027/",
-          "summary": "El seleccionado de Germán Portanova disputará su quinta Copa del Mundo y buscará superar por primera vez la etapa de grupos; Brasil será el…",
-          "pubDate": "2027-01-01T23:06:37.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "Barcelona confirma que Lamine Yamal podrá jugar el clásico ante Espanyol por la Liga de España",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/barcelona-confirma-que-lamine-yamal-podra-jugar-el-clasico-ante-espanyol-por-la-liga-de-espana-nid01012027/",
-          "summary": "El delantero superó una molestia muscular, aunque no se sabe si será titular",
-          "pubDate": "2027-01-01T23:02:05.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "Conmoción en el fútbol africano: mataron a puñaladas a un joven arquero en los festejos de Año Nuevo",
-          "link": "https://tn.com.ar/deportes/futbol/2027/01/01/conmocion-en-el-futbol-africano-mataron-a-punaladas-a-un-joven-arquero-en-los-festejos-de-ano-nuevo/",
-          "summary": "Xolani Sithole integraba el Manzini Sea Birds y había sido convocado a la selección Sub-23 de Eswatini. El club lo despidió con un emotivo…",
-          "pubDate": "2027-01-01T23:01:28.000Z",
+          "title": "Boca arrancó la pretemporada en un año lleno de objetivos: los desafíos que tiene por delante Arruabarrena",
+          "link": "https://tn.com.ar/deportes/futbol/2027/01/02/boca-arranco-la-pretemporada-en-un-ano-lleno-de-objetivos-los-desafios-que-tiene-por-delante-arruabarrena/",
+          "summary": "El Xeneize inició la puesta a punto para 2027 en Boca Predio en Ezeiza. Los jugadores fueron citados a las 7:00 de la mañana y afrontarán…",
+          "pubDate": "2027-01-02T16:07:49.000Z",
           "source": "TN"
         },
         {
-          "title": "Agenda de TV y streaming del sábado: Premier League, el regreso de las ligas de España e Italia y el Top 14 de Francia",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/agenda-de-tv-y-streaming-del-sabado-premier-league-el-regreso-de-las-ligas-de-espana-e-italia-y-el-nid01012027/",
-          "summary": "La actividad deportiva en el inicio del fin de semana, disponible a través de las pantallas",
-          "pubDate": "2027-01-01T23:00:00.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "Leeds le ganó a Everton 3 a 1 por la fecha 19 de la Premier League",
-          "link": "https://tn.com.ar/deportes/futbol/2027/01/01/leeds-vs-everton-en-vivo-por-la-fecha-19-de-la-premier-league-hora-donde-ver-y-formaciones/",
-          "summary": "Los goles para Leeds fueron de Noah Okafor, Sean Longstaff y Dominic Calvert-Lewin, mientras que para Everton convirtió Carlos Alcaraz.",
-          "pubDate": "2027-01-01T22:56:26.000Z",
+          "title": "En vivo - Sunderland vs. Hull City: 0 - 0, por la fecha 19 de la Premier League",
+          "link": "https://tn.com.ar/deportes/futbol/2027/01/02/sunderland-vs-hull-city-en-vivo-por-la-fecha-19-de-la-premier-league-hora-donde-ver-y-formaciones/",
+          "summary": "Sunderland enfrenta a Hull City desde las 12:00 horas. Seguilo minuto a minuto por la web de TN.",
+          "pubDate": "2027-01-02T16:07:30.000Z",
           "source": "TN"
         },
         {
-          "title": "Se conoció el primer refuerzo del 2027 en la Primera División del fútbol argentino",
-          "link": "https://www.infobae.com/deportes/2027/01/01/se-conocio-el-primer-refuerzo-del-2027-en-la-primera-division-del-futbol-argentino/",
-          "summary": "El arquero César Rigamonti firmó con Instituto de Córdoba, que jugará Copa Sudamericana",
-          "pubDate": "2027-01-01T22:54:30.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "El mercado de refuerzos 2027, entre muy activos y remolones",
-          "link": "https://www.pagina12.com.ar/2027/01/01/el-mercado-de-refuerzos-2027-entre-muy-activos-y-remolones/",
-          "summary": "Talleres se lleva por ahora el movimiento del receso. En Avellaneda esperan novedades por estos días. En Boedo, complicados. Riestra, como…",
-          "pubDate": "2027-01-01T22:48:31.000Z",
-          "source": "Página/12"
-        },
-        {
-          "title": "Los cinco futbolistas que vuelven de sus préstamos a Boca y deberán definir su futuro",
-          "link": "https://tn.com.ar/deportes/futbol/2027/01/01/los-cinco-futbolistas-que-vuelven-de-sus-prestamos-a-boca-y-deberan-definir-su-futuro/",
-          "summary": "Lucas Blondel, Mateo Mendia, Jabes Saralegui, Brian Aguirre y Norberto Briasco deberán presentarse en el predio el 9 de enero. La…",
-          "pubDate": "2027-01-01T22:43:59.000Z",
+          "title": "San Lorenzo comenzó la pretemporada con un refuerzo y nuevo manager",
+          "link": "https://tn.com.ar/deportes/futbol/2027/01/02/san-lorenzo-comenzo-la-pretemporada-con-un-refuerzo-y-nuevo-manager/",
+          "summary": "El Ciclón volvió a los entrenamientos en la Ciudad Deportiva tras las vacaciones. Facundo Bruera, que estaba a préstamo en Barracas…",
+          "pubDate": "2027-01-02T16:07:18.000Z",
           "source": "TN"
         },
         {
-          "title": "Asistencia de pecho, doble enganche y zurdazo demoledor: la Premier League recibió el año a lo grande",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/asistencia-de-pecho-doble-enganche-y-zurdazo-demoledor-la-premier-league-recibe-el-ano-a-lo-grande-nid01012027/",
-          "summary": "Leeds le ganó a Everton en el único partido que se jugó el 1° de enero en las cinco principales ligas de Europa; un grito de Charly Alcaraz",
-          "pubDate": "2027-01-01T22:32:11.000Z",
-          "source": "La Nación"
+          "title": "En vivo - Liverpool vs. Coventry: 0 - 1, por la fecha 19 de la Premier League",
+          "link": "https://tn.com.ar/deportes/futbol/2027/01/02/liverpool-vs-coventry-en-vivo-por-la-fecha-19-de-la-premier-league-hora-donde-ver-y-formaciones/",
+          "summary": "Liverpool enfrenta a Coventry desde las 12:00 horas. Seguilo minuto a minuto por la web de TN.",
+          "pubDate": "2027-01-02T16:06:30.000Z",
+          "source": "TN"
         },
         {
-          "title": "Extraña situación en la Premier League: un futbolista dejó de entrenarse hace 13 días y el técnico confesó que no sabe dónde está",
-          "link": "https://www.infobae.com/deportes/2027/01/01/extrana-situacion-en-la-premier-league-un-futbolista-dejo-de-entrenarse-hace-13-dias-y-el-tecnico-confeso-que-no-sabe-donde-esta/",
-          "summary": "La ausencia del delantero generó preocupación dentro del club inglés, que todavía no brindó detalles oficiales sobre la situación del…",
-          "pubDate": "2027-01-01T22:13:05.000Z",
-          "source": "Infobae"
+          "title": "En vivo - Levante vs. Valencia: 0 - 0, por la fecha 18 de La Liga de España",
+          "link": "https://tn.com.ar/deportes/futbol/2027/01/02/levante-vs-valencia-en-vivo-por-la-fecha-18-de-la-liga-de-espana-hora-donde-ver-y-formaciones/",
+          "summary": "Levante enfrenta a Valencia desde las 12:15 horas. Seguilo minuto a minuto por la web de TN.",
+          "pubDate": "2027-01-02T16:04:31.000Z",
+          "source": "TN"
+        },
+        {
+          "title": "En vivo - Nottingham vs. Fulham: 0 - 0, por la fecha 19 de la Premier League",
+          "link": "https://tn.com.ar/deportes/futbol/2027/01/02/nottingham-vs-fulham-en-vivo-por-la-fecha-19-de-la-premier-league-hora-donde-ver-y-formaciones/",
+          "summary": "Nottingham enfrenta a Fulham desde las 12:00 horas. Seguilo minuto a minuto por la web de TN.",
+          "pubDate": "2027-01-02T16:04:31.000Z",
+          "source": "TN"
+        },
+        {
+          "title": "En vivo - Brentford vs. Crystal Palace: 1 - 2, por la fecha 19 de la Premier League",
+          "link": "https://tn.com.ar/deportes/futbol/2027/01/02/brentford-vs-crystal-palace-en-vivo-por-la-fecha-19-de-la-premier-league-hora-donde-ver-y-formaciones/",
+          "summary": "Brentford enfrenta a Crystal Palace desde las 12:00 horas. Seguilo minuto a minuto por la web de TN.",
+          "pubDate": "2027-01-02T16:04:31.000Z",
+          "source": "TN"
+        },
+        {
+          "title": "En vivo - Arsenal vs. Ipswich: 0 - 0, por la fecha 19 de la Premier League",
+          "link": "https://tn.com.ar/deportes/futbol/2027/01/02/arsenal-vs-ipswich-en-vivo-por-la-fecha-19-de-la-premier-league-hora-donde-ver-y-formaciones/",
+          "summary": "Arsenal enfrenta a Ipswich desde las 12:00 horas. Seguilo minuto a minuto por la web de TN.",
+          "pubDate": "2027-01-02T16:03:29.000Z",
+          "source": "TN"
+        },
+        {
+          "title": "Pellegrino le hizo tres goles al líder de la Serie A, le sacó el invicto y superó a Lautaro Martínez en la tabla de goleadores",
+          "link": "https://tn.com.ar/deportes/futbol/2027/01/02/pellegrino-le-hizo-tres-goles-al-lider-de-la-serie-a-le-saco-el-invicto-y-supero-a-lautaro-martinez-en-la-tabla-de-goleadores/",
+          "summary": "El delantero argentino tuvo una actuación impresionante ante la Lazio en el inicio del año y quedó como el cuarto máximo artillero del…",
+          "pubDate": "2027-01-02T15:59:39.000Z",
+          "source": "TN"
+        },
+        {
+          "title": "Fiorentina le ganó a Lazio 5 a 2 por la fecha 17 de la Serie A de Italia",
+          "link": "https://tn.com.ar/deportes/futbol/2027/01/02/fiorentina-vs-lazio-en-vivo-por-la-fecha-17-de-la-serie-a-de-italia-hora-donde-ver-y-formaciones/",
+          "summary": "Los goles para Fiorentina fueron de Mateo Pellegrino en 3 ocasiones, Wilfried Gnonto y Cher Ndour, mientras que para Lazio convirtieron…",
+          "pubDate": "2027-01-02T15:57:30.000Z",
+          "source": "TN"
         }
       ]
     },
@@ -445,74 +445,74 @@
       "label": "Espectáculos",
       "items": [
         {
-          "title": "Jimena Barón enfrentó los rumores sobre el consumo de suplementos que podrían haber dañado su riñón y mostró su recuperación",
-          "link": "https://www.infobae.com/teleshow/2027/01/01/jimena-baron-enfrento-los-rumores-sobre-el-consumo-de-suplementos-que-podrian-haber-danado-su-rinon-y-mostro-su-recuperacion/",
-          "summary": "A través de ocho historias de Instagram, la actriz respondió a las versiones que circularon en redes, exhibió la exigencia de su…",
-          "pubDate": "2027-01-01T23:24:00.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "La primera foto de Wanda Nara tras el compromiso de Mauro Icardi y la China Suárez",
-          "link": "https://www.infobae.com/teleshow/2027/01/01/la-primera-foto-de-wanda-nara-tras-el-compromiso-de-mauro-icardi-y-la-china-suarez/",
-          "summary": "La empresaria se encuentra en Uruguay junto a sus cinco hijos y en sus historias compartió una postal minutos despúes de que el delantero y…",
-          "pubDate": "2027-01-01T22:55:44.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Nicki Nicole blanqueó su romance con un músico: la foto",
-          "link": "https://tn.com.ar/show/famosos/2027/01/01/nicki-nicole-blanqueo-su-romance-con-un-musico-la-foto/",
-          "summary": "La cantante rosarina publicó una imagen de Facundo Agustín Pelontrí, conocido artísticamente como Frozouda.",
-          "pubDate": "2027-01-01T22:41:37.000Z",
+          "title": "Se formó en Londres, creó una escuela de circo en Tigre y hoy sus alumnos trabajan por todo el mundo",
+          "link": "https://tn.com.ar/show/redes-sociales/2027/01/02/se-formo-en-londres-creo-una-escuela-de-circo-en-tigre-y-hoy-sus-alumnos-trabajan-por-todo-el-mundo/",
+          "summary": "La bailarina Ana Hepner fundó Circo de las Artes en 2009 y desarrolló un método de entrenamiento que combina técnicas de danza y gimnasia.",
+          "pubDate": "2027-01-02T16:07:31.000Z",
           "source": "TN"
         },
         {
-          "title": "Cuánto cuesta y cómo es el anillo con el que Mauro Icardi le propuso casamiento a la China Suárez",
-          "link": "https://www.infobae.com/teleshow/2027/01/01/cuanto-cuesta-y-como-es-el-anillo-con-el-que-mauro-icardi-le-propuso-casamiento-a-la-china-suarez/",
-          "summary": "La joya de la línea Destinée luce una esmeralda ovalada rodeada de pavé de diamantes sobre platino y su valor estimado en el mercado es tan…",
-          "pubDate": "2027-01-01T22:33:56.000Z",
-          "source": "Infobae"
+          "title": "Agustín, el hijo de Maru Botana que gana protagonismo en redes y acompaña a la pastelera en la temporada de Punta del Este",
+          "link": "https://www.lanacion.com.ar/espectaculos/agustin-el-hijo-de-maru-botana-que-gana-protagonismo-en-redes-y-acompana-a-la-pastelera-en-la-nid30122026/",
+          "summary": "El primogénito de la jurado de MasterChef Celebrity tiene 27 años, es licenciado en Administración y la rompe en la cocina como asistente…",
+          "pubDate": "2027-01-02T16:07:12.000Z",
+          "source": "La Nación"
         },
         {
-          "title": "Zaira Nara compartió la intimidad de su Año Nuevo con Jakob Von Plessen tras la reconciliación",
-          "link": "https://www.infobae.com/teleshow/2027/01/01/zaira-nara-compartio-la-intimidad-de-su-ano-nuevo-con-jakob-von-plessen-tras-la-reconciliacion/",
-          "summary": "La modelo celebró el final del 2026 en Uruguay junto a su familia y compartió un carrete de fotos en el que su pareja fue protagonista",
-          "pubDate": "2027-01-01T22:10:22.000Z",
-          "source": "Infobae"
+          "title": "Murió el actor Raúl Cimas a los 50 años",
+          "link": "https://www.lanacion.com.ar/espectaculos/murio-el-actor-raul-cimas-a-los-50-anos-nid02012027/",
+          "summary": "El humorista español, reconocido por sus trabajos en Poquita fe y La hora chanante, falleció este sábado 2 de enero",
+          "pubDate": "2027-01-02T16:06:35.000Z",
+          "source": "La Nación"
         },
         {
-          "title": "Mirtha Legrand recibió el Año Nuevo con la música de Los Totora: \"Son fantásticos, animan a todo el mundo\"",
-          "link": "https://www.infobae.com/teleshow/2027/01/01/mirtha-legrand-recibio-el-ano-nuevo-con-la-musica-de-los-totora-son-fantasticos-animan-a-todo-el-mundo/",
-          "summary": "La conductora disfrutó del conjunto platense en el Hotel Costa Galana y protagonizó un intercambio memorable con el grupo, que le dedicó…",
-          "pubDate": "2027-01-01T21:34:52.000Z",
-          "source": "Infobae"
+          "title": "Los días de Benjamín Vicuña en Chile con sus hijos y su novia: juegos en la playa, tiempo de relax y atardeceres soñados",
+          "link": "https://www.lanacion.com.ar/espectaculos/los-dias-de-benjamin-vicuna-en-chile-con-sus-hijos-y-su-novia-juegos-en-la-playa-tiempo-de-relax-y-nid02012027/",
+          "summary": "El actor recibió el Año Nuevo en su país natal con Bautista, Benicio, Magnolia y Amancio y su pareja Anita Espasandin y mostró las mejores…",
+          "pubDate": "2027-01-02T16:05:44.000Z",
+          "source": "La Nación"
         },
         {
-          "title": "Luck Ra compartió una foto llorando y emocionó a todos con una profunda reflexión sobre su año: “Me salvaron la vida”",
-          "link": "https://tn.com.ar/show/famosos/2027/01/01/luck-ra-compartio-una-foto-llorando-y-emociono-a-todos-con-una-profunda-reflexion-sobre-su-ano-me-salvaron-la-vida/",
-          "summary": "El cantante publicó un sentido mensaje en sus redes sociales para agradecer el acompañamiento de sus seguidores.",
-          "pubDate": "2027-01-01T21:29:33.000Z",
-          "source": "TN"
+          "title": "Las mejores fotos del cumpleaños de Lando, el hijo de Maxi López y Daniela Christiansson: “El regalo más hermoso”",
+          "link": "https://www.lanacion.com.ar/espectaculos/las-mejores-fotos-del-cumpleanos-de-lando-el-hijo-de-maxi-lopez-y-daniela-christiansson-el-regalo-nid02012027/",
+          "summary": "El pequeño, nacido el 31 de diciembre de 2025 en Ginebra, cumplió un año y sus padres organizaron un íntimo festejo en su casa",
+          "pubDate": "2027-01-02T16:05:16.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Nicki Nicole confirmó su romance con un joven trapero y compartió las primeras fotos juntos",
+          "link": "https://www.lanacion.com.ar/espectaculos/nicki-nicole-confirmo-su-romance-con-un-joven-trapero-y-compartio-las-primeras-fotos-juntos-nid02012027/",
+          "summary": "Tras varias semanas de rumores, la artista decidió hacer público su noviazgo; las imágenes que compartió en Instagram",
+          "pubDate": "2027-01-02T16:05:12.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Tras separarse de Franco Colapinto, aseguran que Maia Reficco habría iniciado un romance con otro deportista",
+          "link": "https://www.lanacion.com.ar/espectaculos/tras-separarse-de-franco-colapinto-aseguran-que-maia-reficco-habria-iniciado-un-romance-con-otro-nid02012027/",
+          "summary": "La actriz habría estado muy cerca de un tenista argentino durante los festejos de Año Nuevo; en octubre confirmó el final de su relación…",
+          "pubDate": "2027-01-02T16:04:39.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Quién es Murilo Tartaglia, el empresario brasileño al que vinculan con Pampita en Punta del Este",
+          "link": "https://www.lanacion.com.ar/espectaculos/quien-es-murilo-tartaglia-el-empresario-brasileno-al-que-vinculan-con-pampita-en-punta-del-este-nid01012027/",
+          "summary": "A casi un mes de su separación de Martín Pepa, la coincidencia en un evento en la costa esteña desató rumores de romance",
+          "pubDate": "2027-01-02T16:04:35.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Cuánto sale el anillo con el que Mauro Icardi le propuso casamiento a la China Suárez",
+          "link": "https://www.lanacion.com.ar/espectaculos/cuanto-sale-el-anillo-con-el-que-mauro-icardi-le-propuso-casamiento-a-la-china-suarez-nid01012027/",
+          "summary": "La pieza pertenece a la línea Cartier Destinée con esmeralda ovalada y pavé de diamantes, pero la maison no publica su precio en la web y…",
+          "pubDate": "2027-01-02T16:03:55.000Z",
+          "source": "La Nación"
         },
         {
           "title": "De brillar en Cantaniño a cantar ante el papa León XIV: la historia de Athenas y el llamado de Dios que cambió su vida",
           "link": "https://www.lanacion.com.ar/espectaculos/de-brillar-en-cantanino-a-cantar-ante-el-papa-leon-xiv-la-historia-de-athenas-venica-y-el-llamado-de-nid01012027/",
           "summary": "La artista de 34 años dialogó con LA NACION y se refirió a su experiencia en la visita del sumo pontífice, sus inicios en la música y los…",
-          "pubDate": "2027-01-01T21:23:41.000Z",
+          "pubDate": "2027-01-02T16:03:53.000Z",
           "source": "La Nación"
-        },
-        {
-          "title": "La desopilante crítica de Darío Barassi a los balances de fin de año: “¿No tuvieron náuseas?”",
-          "link": "https://www.infobae.com/teleshow/2027/01/01/la-desopilante-critica-de-dario-barassi-a-los-balances-de-fin-de-ano-no-tuvieron-nauseas/",
-          "summary": "Fiel a su estilo ácido e irónico, el conductor grabó un video en sus redes sociales para cuestionar la ola de publicaciones perfectas que…",
-          "pubDate": "2027-01-01T21:21:49.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Así recibieron el 2027 los famosos argentinos: de blanco, con sus seres queridos y desde distintos rincones del mundo",
-          "link": "https://www.infobae.com/teleshow/2027/01/01/asi-recibieron-el-2027-los-famosos-vistieron-de-blanco-abrazaron-a-sus-seres-queridos-y-celebraron-el-comienzo-del-ano-desde-distintos-rincones-del-mundo/",
-          "summary": "De las costas uruguayas y las terrazas porteñas hasta un crucero bajo los fuegos artificiales en Europa, las celebridades inundaron las…",
-          "pubDate": "2027-01-01T21:00:32.000Z",
-          "source": "Infobae"
         }
       ]
     },
@@ -521,74 +521,74 @@
       "label": "Opinión",
       "items": [
         {
-          "title": "Orgullosas por las canas: ¿serán una nueva minifalda?",
-          "link": "https://www.clarin.com/opinion/orgullosas-canas-nueva-minifalda_0_BEeU6cVrCg.html",
-          "summary": "Las de + 50 ya no esconden el pelo gris como si fuera una falla. Cómo se emparenta con la prenda que creó de Mary Quant en los años sesenta.",
-          "pubDate": "2027-01-01T15:25:08.000Z",
-          "source": "Clarín"
-        },
-        {
-          "title": "Panorama Internacional: Las bombas de Donald Trump no solo golpean en Cuba",
-          "link": "https://www.clarin.com/mundo/panorama-internacional-bombas-donald-trump-solo-golpean-cuba_0_zKCUV2cziT.html",
-          "summary": "La exhibición de poder apunta a su frente interno. Está urgido porque enfrenta varias explosivas vulnerabilidades: los archivos Epstein, el…",
-          "pubDate": "2027-01-01T09:00:05.000Z",
-          "source": "Clarín"
-        },
-        {
-          "title": "Empezó el año electoral: Milei apuesta a la continuidad, el PJ sigue buscando un candidato y crecen las dudas sobre la economía",
-          "link": "https://tn.com.ar/opinion/2027/01/01/empieza-el-ano-electoral-milei-apuesta-a-la-continuidad-el-pj-sigue-buscando-un-candidato-y-crecen-las-dudas-sobre-la-economia/",
-          "summary": "El Gobierno llega a 2027 con la inflación estabilizada y la expectativa de consolidar la recuperación, pero todavía enfrenta dificultades…",
-          "pubDate": "2027-01-01T08:50:00.000Z",
+          "title": "Javier Milei en el año electoral: falla la economía, pero los votantes aprecian el fin de los piquetes",
+          "link": "https://tn.com.ar/opinion/2027/01/02/javier-milei-en-el-ano-electoral-falla-la-economia-pero-los-votantes-aprecian-el-fin-de-los-piquetes/",
+          "summary": "Las encuestas no le sonríen al Gobierno en el arranque del período preelectoral, pero ahora que logró eliminar las PASO podría terminar…",
+          "pubDate": "2027-01-02T14:52:13.000Z",
           "source": "TN"
         },
         {
-          "title": "El poder de la tradición en tiempos de guerras cognitivas",
-          "link": "https://www.infobae.com/opinion/2027/01/01/el-poder-de-la-tradicion-en-tiempos-de-guerras-cognitivas/",
-          "summary": "Mientras los Estados multiplican presupuestos en comunicación estratégica y los algoritmos premian la estridencia de corto plazo, existen…",
-          "pubDate": "2027-01-01T04:54:39.000Z",
-          "source": "Infobae"
+          "title": "Iceberg, Goldberg… (Odiar es pertenecer, otra vez)",
+          "link": "https://www.pagina12.com.ar/2027/01/02/iceberg-goldberg-odiar-es-pertenecer-otra-vez/",
+          "summary": "“Se encuentran dos amigos en un café:",
+          "pubDate": "2027-01-02T13:29:13.000Z",
+          "source": "Página/12"
         },
         {
-          "title": "La política del trueque",
-          "link": "https://www.infobae.com/opinion/2027/01/01/la-politica-del-trueque/",
-          "summary": "Los intereses electorales y de supervivencia generan una cadena en la que el Gobierno canjea apoyo a Estados Unidos por asistencia…",
-          "pubDate": "2027-01-01T04:54:13.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Las diez cosas que deberíamos mirar en la Argentina en 2027 (además de las elecciones)",
-          "link": "https://www.infobae.com/opinion/2027/01/01/las-diez-cosas-que-deberiamos-mirar-en-la-argentina-en-2027-ademas-de-las-elecciones/",
-          "summary": "Mientras los argentinos discutimos quién gobernará el país durante los próximos cuatro años, el mundo está modificando la naturaleza del…",
-          "pubDate": "2027-01-01T04:23:12.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "La paradoja del “outsider”: llegar desde afuera, gobernar desde adentro",
-          "link": "https://www.lanacion.com.ar/opinion/la-paradoja-del-outsider-llegar-desde-afuera-gobernar-desde-adentro-nid01012027/",
-          "summary": "La democracia no debería juzgar a sus gobernantes por el lugar del que vienen, sino por el poder que ejercen y los límites que aceptan. No…",
-          "pubDate": "2027-01-01T03:05:00.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "Nunca tuvimos tantos datos en educación. ¿Y ahora, qué hacemos con todo lo que sabemos?",
-          "link": "https://www.lanacion.com.ar/opinion/nunca-tuvimos-tantos-datos-en-educacion-y-ahora-que-hacemos-con-todo-lo-que-sabemos-nid01012027/",
-          "summary": "",
-          "pubDate": "2027-01-01T03:05:00.000Z",
-          "source": "La Nación"
-        },
-        {
-          "title": "El Niño: tres décadas de gasto y una deuda de gobernanza",
-          "link": "https://www.infobae.com/peru/2026/12/31/el-nino-tres-decadas-de-gasto-y-una-deuda-de-gobernanza/",
-          "summary": "Los recursos movilizados desde 1997 no se han traducido en una medición clara de riesgo evitado; nueve millones de personas siguen…",
-          "pubDate": "2026-12-31T23:21:05.000Z",
-          "source": "Infobae"
-        },
-        {
-          "title": "Guerras, crédito caro y urnas: el 2027 pondrá a prueba a la Argentina",
-          "link": "https://www.clarin.com/opinion/guerras-credito-caro-urnas-2027-pondra-prueba-argentina_0_RYwECddfU1.html",
-          "summary": "Bancos, calificadoras y centros estratégicos de todo el mundo coinciden en un año de conflictos, dinero caro y amenazas crecientes. Los…",
-          "pubDate": "2026-12-31T18:57:53.000Z",
+          "title": "Cuba en el corazón",
+          "link": "https://www.clarin.com/opinion/cuba-corazon_0_zGMQojJzWf.html",
+          "summary": "La verdad es que allí me sentí enseguida entre ellos. Cantaba y hablaba como ellos, me sentí cubano a todas horas. Hasta que me di cuenta…",
+          "pubDate": "2027-01-02T09:20:38.000Z",
           "source": "Clarín"
+        },
+        {
+          "title": "Los tangos del “Intocable” Nicolino",
+          "link": "https://www.clarin.com/opinion/tangos-intocable-nicolino_0_ShiznFwEkh.html",
+          "summary": "",
+          "pubDate": "2027-01-02T09:04:20.000Z",
+          "source": "Clarín"
+        },
+        {
+          "title": "Los revolucionarios de café de la Argentina",
+          "link": "https://www.clarin.com/opinion/revolucionarios-cafe-argentina_0_q0XZwMHd1P.html",
+          "summary": "Se defiende la Cuba castrista desde un bar de Palermo, con luz, con agua, con internet y con la libertad de decir cualquier cosa. Allá en…",
+          "pubDate": "2027-01-02T09:00:22.000Z",
+          "source": "Clarín"
+        },
+        {
+          "title": "Hace falta bajar un cambio",
+          "link": "https://www.lanacion.com.ar/opinion/hace-falta-bajar-un-cambio-nid02012027/",
+          "summary": "",
+          "pubDate": "2027-01-02T09:00:00.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "La democracia, la IA y el big bang",
+          "link": "https://www.lanacion.com.ar/opinion/la-democracia-la-ia-y-el-big-bang-nid02012027/",
+          "summary": "Si no intervenimos inmediatamente y no pensamos un nuevo constitucionalismo digital que asuma los desafíos de nuestro tiempo, la…",
+          "pubDate": "2027-01-02T03:15:00.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "El futuro de Cuba y su dictadura",
+          "link": "https://www.lanacion.com.ar/editoriales/el-futuro-de-cuba-y-su-dictadura-nid02012027/",
+          "summary": "Es inmoral defender la legitimidad de la soberanía cubana, sin considerar la ilegitimidad de sus gobernantes y su violación de los derechos…",
+          "pubDate": "2027-01-02T03:11:00.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "FOBO: el miedo a volverse obsoleto",
+          "link": "https://www.lanacion.com.ar/opinion/fobo-el-miedo-a-volverse-obsoleto-nid02012027/",
+          "summary": "",
+          "pubDate": "2027-01-02T03:05:00.000Z",
+          "source": "La Nación"
+        },
+        {
+          "title": "Infancia y discapacidad",
+          "link": "https://www.lanacion.com.ar/editoriales/infancia-discapacidad-e-inclusion-nid02012027/",
+          "summary": "",
+          "pubDate": "2027-01-02T03:05:00.000Z",
+          "source": "La Nación"
         }
       ]
     }
